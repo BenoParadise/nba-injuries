@@ -58,9 +58,9 @@
         {
           "name": "Moritz Wagner",
           "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Knee — Wagner (knee) won't be available for Friday's game against Toronto.",
-          "returnDate": "2026-11-28"
+          "status": "Out",
+          "detail": "Knee — Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
+          "returnDate": "2026-11-30"
         },
         {
           "name": "Nolan Traore",
@@ -78,14 +78,14 @@
           "name": "Grayson Allen",
           "position": "G",
           "status": "Out",
-          "detail": "Concussion — Allen (concussion) is questionable for Saturday's game against the Nets.",
+          "detail": "Concussion — Allen (concussion) has been upgraded to probable for Saturday's game against the Nets.",
           "returnDate": "2026-11-28"
         },
         {
-          "name": "Ryan Kalkbrenner",
-          "position": "C",
+          "name": "Michael Ajayi",
+          "position": "F",
           "status": "Day-To-Day",
-          "detail": "Hip — Kalkbrenner (hip) is probable for Saturday's matchup with Brooklyn.",
+          "detail": "Lower Leg — Charlotte transferred Ajayi to the G League on Tuesday.",
           "returnDate": "2026-11-28"
         },
         {
@@ -107,6 +107,13 @@
     {
       "name": "Chicago Bulls",
       "players": [
+        {
+          "name": "Josh Giddey",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports.",
+          "returnDate": "2026-11-28"
+        },
         {
           "name": "Norman Powell",
           "position": "G",
@@ -207,17 +214,17 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "name": "Cade Cunningham",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — Cunningham (knee) is out for Friday's game against the Bucks.",
+          "returnDate": "2026-11-29"
+        },
+        {
           "name": "Duncan Robinson",
           "position": "F",
           "status": "Out",
           "detail": "Quadriceps — Robinson (quadriceps) is out for Friday's game against the Bucks.",
-          "returnDate": "2026-11-29"
-        },
-        {
-          "name": "Cade Cunningham",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Cunningham (knee) is out for Friday's game against the Bucks.",
           "returnDate": "2026-11-29"
         },
         {
@@ -249,7 +256,7 @@
         {
           "name": "Gui Santos",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Knee — Santos exited Friday's game against the Trail Blazers with a knee injury in the second half and won't return.",
           "returnDate": "2026-11-29"
         },
@@ -289,9 +296,9 @@
         {
           "name": "Steven Adams",
           "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Knee — Adams (knee) is questionable for Saturday's game against the 76ers.",
-          "returnDate": "2026-11-28"
+          "status": "Out",
+          "detail": "Knee — Adams (knee) has been ruled out for Saturday's game against the 76ers.",
+          "returnDate": "2026-11-30"
         }
       ]
     },
@@ -299,17 +306,24 @@
       "name": "Indiana Pacers",
       "players": [
         {
+          "name": "Quenton Jackson",
+          "position": "G",
+          "status": "Out",
+          "detail": "Personal — Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons.",
+          "returnDate": "2026-12-01"
+        },
+        {
           "name": "T.J. McConnell",
           "position": "G",
           "status": "Out",
-          "detail": "Hamstring — McConnell (hamstring) has been ruled out for Friday's game against the 76ers, Alex Golden of SI.com reports.",
+          "detail": "Hamstring — McConnell (hamstring) is listed as questionable for Saturday's game against Chicago.",
           "returnDate": "2026-11-28"
         },
         {
           "name": "Tyrese Haliburton",
           "position": "G",
           "status": "Out",
-          "detail": "Hamstring — Haliburton (hamstring) has been ruled out per Scott Agness of FieldhouseFiles.com for Friday's game against the 76ers. The guard participated in practice activities earlier this week as he continues working toward his return.",
+          "detail": "Hamstring — The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
           "returnDate": "2026-12-13"
         },
         {
@@ -353,7 +367,7 @@
         {
           "name": "Isaiah Stewart",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Hip — Stewart (hip) is out for Friday's game against the Timberwolves, Jon Krawczynski of The Athletic reports.",
           "returnDate": "2026-11-29"
         },
@@ -400,9 +414,30 @@
         {
           "name": "Kasparas Jakucionis",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Jakucionis (ankle) won't play Friday's game against the Pistons.",
-          "returnDate": "2026-11-28"
+          "status": "Out",
+          "detail": "Ankle — Jakucionis (ankle) is out for Saturday's game against the Thunder.",
+          "returnDate": "2026-11-30"
+        },
+        {
+          "name": "Jaime Jaquez Jr.",
+          "position": "F",
+          "status": "Out",
+          "detail": "Ankle — Jaquez has been ruled out for Saturday's game against Oklahoma City due to a right ankle impingement.",
+          "returnDate": "2026-11-30"
+        },
+        {
+          "name": "Tyler Herro",
+          "position": "G",
+          "status": "Out",
+          "detail": "Foot — Herro (foot) has been ruled out for Saturday's game against the Thunder.",
+          "returnDate": "2026-11-30"
+        },
+        {
+          "name": "Kyle Kuzma",
+          "position": "F",
+          "status": "Out",
+          "detail": "Foot — Kuzma has been ruled out for Saturday's game against the Thunder due to left foot soreness.",
+          "returnDate": "2026-11-30"
         }
       ]
     },
@@ -412,7 +447,7 @@
         {
           "name": "LaMelo Ball",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Ankle — Ball (ankle) has been ruled out for Friday's game against the Grizzlies. The guard was previously questionable after spraining his left ankle during Wednesday's win over Oklahoma City.",
           "returnDate": "2026-11-29"
         },
@@ -556,10 +591,10 @@
       "name": "Orlando Magic",
       "players": [
         {
-          "name": "Colin Castleton",
-          "position": "C",
+          "name": "Anthony Black",
+          "position": "G",
           "status": "Out",
-          "detail": "Calf — Castleton totaled five points (2-4 FG, 1-1 3Pt) and four rebounds in seven minutes during Tuesday's 132-116 preseason win over the Cavaliers.",
+          "detail": "Back — Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
           "returnDate": "2026-11-29"
         },
         {
@@ -568,13 +603,6 @@
           "status": "Out",
           "detail": "Not Injury Related — Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
           "returnDate": "2026-11-29"
-        },
-        {
-          "name": "Anthony Black",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Back — Black (back) is questionable for Saturday's game against the Wizards.",
-          "returnDate": "2026-11-28"
         },
         {
           "name": "Jonathan Isaac",
@@ -612,15 +640,29 @@
         {
           "name": "Dean Wade",
           "position": "F",
+          "status": "Out",
+          "detail": "Hamstring — Wade (hamstring) has been ruled out for Saturday's game against Houston.",
+          "returnDate": "2026-12-01"
+        },
+        {
+          "name": "Kentavious Caldwell-Pope",
+          "position": "G",
           "status": "Day-To-Day",
-          "detail": "Hamstring — Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
+          "detail": "Hand — Caldwell-Pope (hand) is listed as questionable for Saturday's game against the Rockets.",
           "returnDate": "2026-11-28"
+        },
+        {
+          "name": "Dominick Barlow",
+          "position": "F",
+          "status": "Out",
+          "detail": "Back — Barlow is out for Saturday's game against the Rockets due to lower-back injury management.",
+          "returnDate": "2026-12-01"
         },
         {
           "name": "Joel Embiid",
           "position": "C",
           "status": "Out",
-          "detail": "Foot — Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports.",
+          "detail": "Foot — Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
           "returnDate": "2026-12-01"
         },
         {
@@ -664,7 +706,7 @@
         {
           "name": "Damian Lillard",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Calf — Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness.",
           "returnDate": "2026-11-29"
         },
@@ -761,13 +803,6 @@
           "returnDate": "2026-12-03"
         },
         {
-          "name": "Nate Bittle",
-          "position": "C",
-          "status": "Out",
-          "detail": "Foot — Bittle (foot) has been ruled out for Monday's game against the Bucks, Blake Murphy of Sportsnet.ca reports.",
-          "returnDate": "2026-11-27"
-        },
-        {
           "name": "RJ Barrett",
           "position": "F",
           "status": "Out",
@@ -782,7 +817,7 @@
         {
           "name": "Mo Bamba",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Bamba (illness) has been ruled out for Friday's game against the Nuggets.",
           "returnDate": "2026-11-29"
         },
@@ -805,6 +840,13 @@
     {
       "name": "Washington Wizards",
       "players": [
+        {
+          "name": "Anthony Davis",
+          "position": "F",
+          "status": "Out",
+          "detail": "Illness — Davis (illness) has been ruled out for Saturday's game against Orlando.",
+          "returnDate": "2026-11-30"
+        },
         {
           "name": "Tristan Vukcevic",
           "position": "F",
@@ -838,71 +880,35 @@
   ],
   "games": [
     {
-      "date": "2026-11-28T00:00Z",
-      "status": "Final",
-      "home": "New York Knicks",
-      "away": "Miami Heat"
+      "date": "2026-11-28T22:00Z",
+      "status": "11/28 - 5:00 PM EST",
+      "home": "Washington Wizards",
+      "away": "Orlando Magic"
     },
     {
-      "date": "2026-11-28T00:30Z",
-      "status": "Final",
-      "home": "Detroit Pistons",
-      "away": "Milwaukee Bucks"
-    },
-    {
-      "date": "2026-11-28T00:30Z",
-      "status": "Final",
-      "home": "Indiana Pacers",
-      "away": "Philadelphia 76ers"
-    },
-    {
-      "date": "2026-11-28T00:30Z",
-      "status": "Final",
-      "home": "Toronto Raptors",
+      "date": "2026-11-28T23:00Z",
+      "status": "11/28 - 6:00 PM EST",
+      "home": "Charlotte Hornets",
       "away": "Brooklyn Nets"
     },
     {
-      "date": "2026-11-28T01:00Z",
-      "status": "Final",
-      "home": "Boston Celtics",
-      "away": "Atlanta Hawks"
+      "date": "2026-11-29T01:00Z",
+      "status": "11/28 - 8:00 PM EST",
+      "home": "Chicago Bulls",
+      "away": "Indiana Pacers"
     },
     {
-      "date": "2026-11-28T01:30Z",
-      "status": "Final",
-      "home": "Minnesota Timberwolves",
-      "away": "Memphis Grizzlies"
+      "date": "2026-11-29T01:00Z",
+      "status": "11/28 - 8:00 PM EST",
+      "home": "Milwaukee Bucks",
+      "away": "Oklahoma City Thunder"
     },
     {
-      "date": "2026-11-28T02:00Z",
-      "status": "Final",
-      "home": "Phoenix Suns",
-      "away": "Dallas Mavericks"
-    },
-    {
-      "date": "2026-11-28T02:30Z",
-      "status": "Final",
-      "home": "San Antonio Spurs",
-      "away": "Los Angeles Lakers"
-    },
-    {
-      "date": "2026-11-28T02:30Z",
-      "status": "Final",
-      "home": "Utah Jazz",
-      "away": "Denver Nuggets"
-    },
-    {
-      "date": "2026-11-28T02:30Z",
-      "status": "Final",
-      "home": "LA Clippers",
-      "away": "New Orleans Pelicans"
-    },
-    {
-      "date": "2026-11-28T02:30Z",
-      "status": "Final",
-      "home": "Portland Trail Blazers",
-      "away": "Golden State Warriors"
+      "date": "2026-11-29T01:30Z",
+      "status": "11/28 - 8:30 PM EST",
+      "home": "Houston Rockets",
+      "away": "Philadelphia 76ers"
     }
   ],
-  "fetchedAt": 1795877317303
+  "fetchedAt": 1795903060890
 }
