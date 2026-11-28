@@ -58,7 +58,7 @@
         {
           "name": "Moritz Wagner",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Knee — Wagner (knee) won't be available for Friday's game against Toronto.",
           "returnDate": "2026-11-28"
         },
@@ -159,6 +159,13 @@
     {
       "name": "Dallas Mavericks",
       "players": [
+        {
+          "name": "Caleb Martin",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Martin didn't return for the second half of Friday's win over the Suns due to a left ankle sprain, Grant Afseth of DallasHoopsJournal.com reports.",
+          "returnDate": "2026-11-30"
+        },
         {
           "name": "Kyrie Irving",
           "position": "G",
@@ -320,7 +327,7 @@
         {
           "name": "Yanic Konan Niederhauser",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Toe — Niederhauser suffered a right toe injury during Friday's game against the Pelicans and won't return, Joey Linn of SI.com reports.",
           "returnDate": "2026-11-29"
         },
@@ -393,7 +400,7 @@
         {
           "name": "Kasparas Jakucionis",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Ankle — Jakucionis (ankle) won't play Friday's game against the Pistons.",
           "returnDate": "2026-11-28"
         }
@@ -605,9 +612,23 @@
         {
           "name": "Dean Wade",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Hamstring — Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
           "returnDate": "2026-11-28"
+        },
+        {
+          "name": "Joel Embiid",
+          "position": "C",
+          "status": "Out",
+          "detail": "Foot — Embiid has been ruled out for Saturday's game against the Rockets due to right foot plantar fasciitis management, Kris Rhim of ESPN.com reports.",
+          "returnDate": "2026-12-01"
+        },
+        {
+          "name": "LeBron James",
+          "position": "F",
+          "status": "Out",
+          "detail": "Back — James (back injury management) won't be available for Saturday's game against the Rockets, according to Kris Rhim of ESPN.",
+          "returnDate": "2026-12-01"
         },
         {
           "name": "Jaylen Brown",
@@ -728,7 +749,7 @@
         {
           "name": "Ja'Kobe Walter",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Quadriceps — Walter won't return to Friday's game against Brooklyn due to a right quad contusion, Josh Lewenberg of TSN.ca reports.",
           "returnDate": "2026-11-29"
         },
@@ -883,5 +904,5 @@
       "away": "Golden State Warriors"
     }
   ],
-  "fetchedAt": 1795844425065
+  "fetchedAt": 1795877317303
 }
