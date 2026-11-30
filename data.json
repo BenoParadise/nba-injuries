@@ -188,7 +188,7 @@
         {
           "name": "Spencer Jones",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Thumb — Jones (thumb) has been ruled out for the remainder of Sunday's game against the Raptors, Bennett Durando of The Denver Post reports.",
           "returnDate": "2026-11-30"
         }
@@ -241,8 +241,8 @@
           "name": "Stephen Curry",
           "position": "G",
           "status": "Out",
-          "detail": "Abdomen — Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports",
-          "returnDate": "2026-12-12"
+          "detail": "Abdomen — Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.",
+          "returnDate": "2026-12-07"
         },
         {
           "name": "Kristaps Porzingis",
@@ -872,22 +872,22 @@
     },
     {
       "date": "2026-11-29T23:00Z",
-      "status": "31.8 - 4th",
+      "status": "Final",
       "home": "Portland Trail Blazers",
       "away": "New Orleans Pelicans"
     },
     {
       "date": "2026-11-30T01:30Z",
-      "status": "10:18 - 1st",
+      "status": "Final",
       "home": "Golden State Warriors",
       "away": "LA Clippers"
     },
     {
       "date": "2026-11-30T02:00Z",
-      "status": "11/29 - 9:00 PM EST",
+      "status": "Final",
       "home": "Sacramento Kings",
       "away": "Minnesota Timberwolves"
     }
   ],
-  "fetchedAt": 1796002995289
+  "fetchedAt": 1796035812562
 }
