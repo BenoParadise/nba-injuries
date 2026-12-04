@@ -75,13 +75,6 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "name": "Leonard Miller",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
-          "returnDate": "2026-12-03"
-        },
-        {
           "name": "Norman Powell",
           "position": "G",
           "status": "Out",
@@ -100,13 +93,6 @@
     {
       "name": "Cleveland Cavaliers",
       "players": [
-        {
-          "name": "James Harden",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Illness — Harden (illness) is questionable for Thursday's game against Chicago.",
-          "returnDate": "2026-12-03"
-        },
         {
           "name": "Norchad Omier",
           "position": "C",
@@ -137,22 +123,22 @@
           "name": "Marcus Sasser",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Leg — Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+          "detail": "Leg — Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
           "returnDate": "2026-12-04"
         },
         {
           "name": "Caleb Martin",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Ankle — Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
+          "detail": "Ankle — Martin (ankle) is doubtful for Friday's game against the Spurs.",
           "returnDate": "2026-12-04"
         },
         {
           "name": "Tobi Lawal",
           "position": "F",
           "status": "Out",
-          "detail": "Groin — Lawal (groin) won't play Wednesday versus the Magic.",
-          "returnDate": "2026-12-14"
+          "detail": "Groin — Lawal (groin) is questionable for Friday's game against San Antonio.",
+          "returnDate": "2026-12-04"
         },
         {
           "name": "Tarik Biberovic",
@@ -414,13 +400,25 @@
       ]
     },
     {
+      "name": "Miami Heat",
+      "players": [
+        {
+          "name": "Pelle Larsson",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
+          "returnDate": "2026-12-07"
+        }
+      ]
+    },
+    {
       "name": "Milwaukee Bucks",
       "players": [
         {
           "name": "Kasparas Jakucionis",
           "position": "G",
           "status": "Out",
-          "detail": "Coach's Decision — Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
+          "detail": "Coach's Decision — Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
           "returnDate": "2026-12-06"
         },
         {
@@ -502,13 +500,6 @@
           "status": "Day-To-Day",
           "detail": "Illness — Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
           "returnDate": "2026-12-07"
-        },
-        {
-          "name": "Malik Dia",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Hip — Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
-          "returnDate": "2026-12-02"
         },
         {
           "name": "Julian Reese",
@@ -629,39 +620,18 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
-          "name": "Joel Embiid",
-          "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Foot — Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-          "returnDate": "2026-12-04"
-        },
-        {
-          "name": "Dominick Barlow",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-          "returnDate": "2026-12-04"
-        },
-        {
-          "name": "LeBron James",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-          "returnDate": "2026-12-04"
-        },
-        {
           "name": "Dean Wade",
           "position": "F",
           "status": "Out",
-          "detail": "Hamstring — Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
-          "returnDate": "2026-12-04"
+          "detail": "Hamstring — Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
+          "returnDate": "2026-12-08"
         },
         {
           "name": "Jaylen Brown",
           "position": "G",
           "status": "Out",
-          "detail": "Hamstring — Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
-          "returnDate": "2026-12-04"
+          "detail": "Hamstring — Brown (hamstring) is out for Friday's game against Atlanta.",
+          "returnDate": "2026-12-08"
         },
         {
           "name": "Ariel Hukporti",
@@ -695,18 +665,11 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
-          "name": "Chris Youngblood",
-          "position": "G",
-          "status": "Out",
-          "detail": "Heel — Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
-          "returnDate": "2026-12-03"
-        },
-        {
           "name": "Robert Williams III",
           "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Illness — Williams (illness) is questionable for Thursday's game against the Jazz.",
-          "returnDate": "2026-12-03"
+          "status": "Out",
+          "detail": "Illness — Williams (illness) has been ruled out for Thursday's game against the Jazz.",
+          "returnDate": "2026-12-05"
         },
         {
           "name": "Yang Hansen",
@@ -761,25 +724,18 @@
       "name": "San Antonio Spurs",
       "players": [
         {
-          "name": "Stephon Castle",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hip — Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-          "returnDate": "2026-12-04"
+          "name": "Jayden Quaintance",
+          "position": "F",
+          "status": "Out",
+          "detail": "Knee — Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+          "returnDate": "2026-12-13"
         },
         {
           "name": "Tobias Harris",
           "position": "F",
           "status": "Out",
-          "detail": "Calf — Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
-          "returnDate": "2026-12-04"
-        },
-        {
-          "name": "Jayden Quaintance",
-          "position": "F",
-          "status": "Out",
-          "detail": "Knee — Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-          "returnDate": "2026-12-04"
+          "detail": "Calf — Harris (calf) is out for Friday's game against the Mavericks.",
+          "returnDate": "2026-12-13"
         }
       ]
     },
@@ -836,7 +792,7 @@
         {
           "name": "Josh Green",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Ankle — Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
           "returnDate": "2026-12-06"
         },
@@ -899,71 +855,23 @@
   ],
   "games": [
     {
-      "date": "2026-12-03T00:00Z",
+      "date": "2026-12-04T00:30Z",
       "status": "Final",
-      "home": "Detroit Pistons",
-      "away": "Memphis Grizzlies"
+      "home": "Miami Heat",
+      "away": "Washington Wizards"
     },
     {
-      "date": "2026-12-03T00:00Z",
+      "date": "2026-12-04T01:00Z",
       "status": "Final",
-      "home": "Philadelphia 76ers",
-      "away": "Denver Nuggets"
+      "home": "Chicago Bulls",
+      "away": "Cleveland Cavaliers"
     },
     {
-      "date": "2026-12-03T00:30Z",
+      "date": "2026-12-04T03:00Z",
       "status": "Final",
-      "home": "Boston Celtics",
-      "away": "Charlotte Hornets"
-    },
-    {
-      "date": "2026-12-03T01:00Z",
-      "status": "Final",
-      "home": "Dallas Mavericks",
-      "away": "Orlando Magic"
-    },
-    {
-      "date": "2026-12-03T01:00Z",
-      "status": "Final",
-      "home": "Milwaukee Bucks",
-      "away": "New York Knicks"
-    },
-    {
-      "date": "2026-12-03T01:00Z",
-      "status": "Final",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers"
-    },
-    {
-      "date": "2026-12-03T01:00Z",
-      "status": "Final",
-      "home": "Oklahoma City Thunder",
-      "away": "Brooklyn Nets"
-    },
-    {
-      "date": "2026-12-03T01:00Z",
-      "status": "Final",
-      "home": "Atlanta Hawks",
-      "away": "Indiana Pacers"
-    },
-    {
-      "date": "2026-12-03T01:00Z",
-      "status": "Final",
-      "home": "San Antonio Spurs",
-      "away": "Toronto Raptors"
-    },
-    {
-      "date": "2026-12-03T02:00Z",
-      "status": "Final",
-      "home": "Phoenix Suns",
-      "away": "Sacramento Kings"
-    },
-    {
-      "date": "2026-12-03T03:30Z",
-      "status": "Final",
-      "home": "LA Clippers",
-      "away": "Minnesota Timberwolves"
+      "home": "Portland Trail Blazers",
+      "away": "Utah Jazz"
     }
   ],
-  "fetchedAt": 1796311564975
+  "fetchedAt": 1796374087086
 }
