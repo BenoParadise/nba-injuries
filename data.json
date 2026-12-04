@@ -230,7 +230,7 @@
           "position": "G",
           "status": "Out",
           "detail": "Knee — Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-          "returnDate": "2026-12-07"
+          "returnDate": "2026-12-30"
         },
         {
           "name": "Jimmy Butler III",
@@ -514,6 +514,13 @@
       "name": "New York Knicks",
       "players": [
         {
+          "name": "Andre Drummond",
+          "position": "C",
+          "status": "Out",
+          "detail": "Concussion — Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
+          "returnDate": "2026-12-06"
+        },
+        {
           "name": "Karl-Anthony Towns",
           "position": "C",
           "status": "Day-To-Day",
@@ -525,13 +532,6 @@
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Foot — Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
-          "returnDate": "2026-12-06"
-        },
-        {
-          "name": "Andre Drummond",
-          "position": "C",
-          "status": "Out",
-          "detail": "Concussion — Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
           "returnDate": "2026-12-06"
         }
       ]
@@ -590,8 +590,8 @@
           "name": "Paolo Banchero",
           "position": "F",
           "status": "Out",
-          "detail": "Ankle — Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports.",
-          "returnDate": "2026-12-06"
+          "detail": "Ankle — Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+          "returnDate": "2026-12-14"
         },
         {
           "name": "Izaiyah Nelson",
@@ -724,17 +724,17 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "name": "Tobias Harris",
+          "position": "F",
+          "status": "Out",
+          "detail": "Calf — Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+          "returnDate": "2026-12-13"
+        },
+        {
           "name": "Jayden Quaintance",
           "position": "F",
           "status": "Out",
           "detail": "Knee — Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
-          "returnDate": "2026-12-13"
-        },
-        {
-          "name": "Tobias Harris",
-          "position": "F",
-          "status": "Out",
-          "detail": "Calf — Harris (calf) is out for Friday's game against the Mavericks.",
           "returnDate": "2026-12-13"
         }
       ]
@@ -855,23 +855,17 @@
   ],
   "games": [
     {
-      "date": "2026-12-04T00:30Z",
-      "status": "Final",
-      "home": "Miami Heat",
-      "away": "Washington Wizards"
+      "date": "2026-12-05T00:00Z",
+      "status": "12/4 - 7:00 PM EST",
+      "home": "Atlanta Hawks",
+      "away": "Philadelphia 76ers"
     },
     {
-      "date": "2026-12-04T01:00Z",
-      "status": "Final",
-      "home": "Chicago Bulls",
-      "away": "Cleveland Cavaliers"
-    },
-    {
-      "date": "2026-12-04T03:00Z",
-      "status": "Final",
-      "home": "Portland Trail Blazers",
-      "away": "Utah Jazz"
+      "date": "2026-12-05T02:30Z",
+      "status": "12/4 - 9:30 PM EST",
+      "home": "Dallas Mavericks",
+      "away": "San Antonio Spurs"
     }
   ],
-  "fetchedAt": 1796374087086
+  "fetchedAt": 1796405684181
 }
