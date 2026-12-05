@@ -4,6 +4,13 @@
       "name": "Atlanta Hawks",
       "players": [
         {
+          "name": "Luguentz Dort",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Shoulder — Dort (shoulder) won't return to Friday's game against the 76ers.",
+          "returnDate": "2026-12-12"
+        },
+        {
           "name": "Asa Newell",
           "position": "F",
           "status": "Out",
@@ -122,23 +129,16 @@
         {
           "name": "Marcus Sasser",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Leg — Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-          "returnDate": "2026-12-04"
+          "status": "Out",
+          "detail": "Leg — Sasser (leg) won't play Friday against the Spurs.",
+          "returnDate": "2026-12-14"
         },
         {
           "name": "Caleb Martin",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Martin (ankle) is doubtful for Friday's game against the Spurs.",
-          "returnDate": "2026-12-04"
-        },
-        {
-          "name": "Tobi Lawal",
-          "position": "F",
           "status": "Out",
-          "detail": "Groin — Lawal (groin) is questionable for Friday's game against San Antonio.",
-          "returnDate": "2026-12-04"
+          "detail": "Ankle — Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+          "returnDate": "2026-12-14"
         },
         {
           "name": "Tarik Biberovic",
@@ -646,25 +646,32 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
-          "name": "Robert Williams III",
-          "position": "C",
-          "status": "Out",
-          "detail": "Illness — Williams (illness) has been ruled out for Thursday's game against the Jazz.",
-          "returnDate": "2026-12-05"
-        },
-        {
           "name": "Yang Hansen",
           "position": "C",
           "status": "Out",
-          "detail": "Ankle — Hansen (ankle) is listed as out for Thursday's game versus Utah.",
+          "detail": "Ankle — Hansen (ankle) is out for Saturday's game against the Grizzlies.",
+          "returnDate": "2026-12-12"
+        },
+        {
+          "name": "Robert Williams III",
+          "position": "C",
+          "status": "Out",
+          "detail": "Illness — Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.",
+          "returnDate": "2026-12-05"
+        },
+        {
+          "name": "Jrue Holiday",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Shoulder — Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.",
           "returnDate": "2026-12-05"
         },
         {
           "name": "Damian Lillard",
           "position": "G",
           "status": "Out",
-          "detail": "Calf — Lillard (calf) is listed as out for Thursday's game against Utah.",
-          "returnDate": "2026-12-05"
+          "detail": "Calf — Lillard (calf) has been ruled out for Saturday's game against Memphis.",
+          "returnDate": "2026-12-12"
         },
         {
           "name": "Vit Krejci",
@@ -837,16 +844,16 @@
   "games": [
     {
       "date": "2026-12-05T00:00Z",
-      "status": "6:49 - 1st",
+      "status": "Final",
       "home": "Atlanta Hawks",
       "away": "Philadelphia 76ers"
     },
     {
       "date": "2026-12-05T02:30Z",
-      "status": "12/4 - 9:30 PM EST",
+      "status": "Final",
       "home": "Dallas Mavericks",
       "away": "San Antonio Spurs"
     }
   ],
-  "fetchedAt": 1796430267097
+  "fetchedAt": 1796459930060
 }
