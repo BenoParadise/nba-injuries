@@ -179,24 +179,24 @@
       "name": "Detroit Pistons",
       "players": [
         {
-          "name": "Jalen Duren",
-          "position": "C",
+          "name": "Ebuka Okorie",
+          "position": "G",
           "status": "Out",
-          "detail": "Ankle — Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
-          "returnDate": "2026-12-13"
+          "detail": "Oblique — Okorie (oblique) is questionable for Saturday's game versus Boston.",
+          "returnDate": "2026-12-05"
         },
         {
           "name": "Cade Cunningham",
           "position": "G",
           "status": "Out",
-          "detail": "Knee — Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
-          "returnDate": "2026-12-05"
+          "detail": "Knee — Cunningham (knee) won't play Saturday against the Celtics.",
+          "returnDate": "2026-12-13"
         },
         {
-          "name": "Ebuka Okorie",
-          "position": "G",
+          "name": "Jalen Duren",
+          "position": "C",
           "status": "Out",
-          "detail": "Oblique — The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",
+          "detail": "Ankle — Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
           "returnDate": "2026-12-13"
         },
         {
@@ -242,33 +242,14 @@
       ]
     },
     {
-      "name": "Houston Rockets",
-      "players": [
-        {
-          "name": "Fred VanVleet",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Rest — VanVleet (rest) is out for Tuesday's game against Toronto.",
-          "returnDate": "2026-12-06"
-        },
-        {
-          "name": "Isaiah Crawford",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Knee — Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-          "returnDate": "2026-12-06"
-        }
-      ]
-    },
-    {
       "name": "Indiana Pacers",
       "players": [
         {
           "name": "Quenton Jackson",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Foot — Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
-          "returnDate": "2026-12-07"
+          "status": "Out",
+          "detail": "Foot — Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+          "returnDate": "2027-02-26"
         },
         {
           "name": "T.J. McConnell",
@@ -304,6 +285,13 @@
       "name": "LA Clippers",
       "players": [
         {
+          "name": "Yanic Konan Niederhauser",
+          "position": "C",
+          "status": "Out",
+          "detail": "Toe — Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+          "returnDate": "2026-12-10"
+        },
+        {
           "name": "Darius Garland",
           "position": "G",
           "status": "Day-To-Day",
@@ -322,13 +310,6 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Hamstring — Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-          "returnDate": "2026-12-06"
-        },
-        {
-          "name": "Yanic Konan Niederhauser",
-          "position": "C",
-          "status": "Out",
-          "detail": "Toe — Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
           "returnDate": "2026-12-06"
         },
         {
@@ -743,6 +724,13 @@
       "name": "Toronto Raptors",
       "players": [
         {
+          "name": "Kawhi Leonard",
+          "position": "F",
+          "status": "Out",
+          "detail": "Knee — Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+          "returnDate": "2026-12-13"
+        },
+        {
           "name": "Collin Murray-Boyles",
           "position": "F",
           "status": "Day-To-Day",
@@ -768,13 +756,6 @@
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Foot — Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-          "returnDate": "2026-12-07"
-        },
-        {
-          "name": "Kawhi Leonard",
-          "position": "F",
-          "status": "Out",
-          "detail": "Knee — Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
           "returnDate": "2026-12-07"
         },
         {
@@ -856,7 +837,7 @@
   "games": [
     {
       "date": "2026-12-05T00:00Z",
-      "status": "12/4 - 7:00 PM EST",
+      "status": "6:49 - 1st",
       "home": "Atlanta Hawks",
       "away": "Philadelphia 76ers"
     },
@@ -867,5 +848,5 @@
       "away": "San Antonio Spurs"
     }
   ],
-  "fetchedAt": 1796405684181
+  "fetchedAt": 1796430267097
 }
