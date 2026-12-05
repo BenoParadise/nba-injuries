@@ -8,7 +8,7 @@
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Shoulder — Dort (shoulder) won't return to Friday's game against the 76ers.",
-          "returnDate": "2026-12-12"
+          "returnDate": "2026-12-08"
         },
         {
           "name": "Asa Newell",
@@ -29,7 +29,7 @@
           "position": "F",
           "status": "Out",
           "detail": "Foot — Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-          "returnDate": "2026-12-12"
+          "returnDate": "2026-12-19"
         },
         {
           "name": "Henri Veesaar",
@@ -266,13 +266,6 @@
           "returnDate": "2026-12-07"
         },
         {
-          "name": "Johnny Furphy",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-          "returnDate": "2026-12-13"
-        },
-        {
           "name": "Ben Sheppard",
           "position": "G",
           "status": "Out",
@@ -487,13 +480,20 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Knee — The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
-          "returnDate": "2026-12-04"
+          "returnDate": "2026-12-06"
         }
       ]
     },
     {
       "name": "New York Knicks",
       "players": [
+        {
+          "name": "Jaden Akins",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle",
+          "returnDate": "2026-12-06"
+        },
         {
           "name": "Andre Drummond",
           "position": "C",
@@ -568,32 +568,32 @@
       "name": "Orlando Magic",
       "players": [
         {
-          "name": "Paolo Banchero",
-          "position": "F",
-          "status": "Out",
-          "detail": "Ankle — Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
-          "returnDate": "2026-12-14"
-        },
-        {
           "name": "Izaiyah Nelson",
           "position": "F",
           "status": "Out",
-          "detail": "Ankle — Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
-          "returnDate": "2026-12-06"
-        },
-        {
-          "name": "Jonathan Isaac",
-          "position": "F",
-          "status": "Out",
-          "detail": "Knee — Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
-          "returnDate": "2026-12-06"
+          "detail": "Ankle — Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
+          "returnDate": "2026-12-14"
         },
         {
           "name": "Noah Penda",
           "position": "F",
           "status": "Out",
-          "detail": "Hamstring — Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
-          "returnDate": "2026-12-06"
+          "detail": "Hamstring — Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
+          "returnDate": "2026-12-14"
+        },
+        {
+          "name": "Jonathan Isaac",
+          "position": "F",
+          "status": "Out",
+          "detail": "Knee — Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+          "returnDate": "2026-12-14"
+        },
+        {
+          "name": "Paolo Banchero",
+          "position": "F",
+          "status": "Out",
+          "detail": "Ankle — Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+          "returnDate": "2026-12-14"
         }
       ]
     },
@@ -605,14 +605,14 @@
           "position": "F",
           "status": "Out",
           "detail": "Hamstring — Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
-          "returnDate": "2026-12-08"
+          "returnDate": "2026-12-12"
         },
         {
           "name": "Jaylen Brown",
           "position": "G",
           "status": "Out",
           "detail": "Hamstring — Brown (hamstring) is out for Friday's game against Atlanta.",
-          "returnDate": "2026-12-08"
+          "returnDate": "2026-12-12"
         },
         {
           "name": "Ariel Hukporti",
@@ -716,7 +716,7 @@
           "position": "F",
           "status": "Out",
           "detail": "Calf — Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
-          "returnDate": "2026-12-13"
+          "returnDate": "2026-12-08"
         },
         {
           "name": "Jayden Quaintance",
@@ -843,17 +843,17 @@
   ],
   "games": [
     {
-      "date": "2026-12-05T00:00Z",
-      "status": "Final",
-      "home": "Atlanta Hawks",
-      "away": "Philadelphia 76ers"
+      "date": "2026-12-06T00:30Z",
+      "status": "12/5 - 7:30 PM EST",
+      "home": "Detroit Pistons",
+      "away": "Boston Celtics"
     },
     {
-      "date": "2026-12-05T02:30Z",
-      "status": "Final",
-      "home": "Dallas Mavericks",
-      "away": "San Antonio Spurs"
+      "date": "2026-12-06T03:00Z",
+      "status": "12/5 - 10:00 PM EST",
+      "home": "Portland Trail Blazers",
+      "away": "Memphis Grizzlies"
     }
   ],
-  "fetchedAt": 1796459930060
+  "fetchedAt": 1796492258770
 }
