@@ -70,11 +70,11 @@
       "name": "Charlotte Hornets",
       "players": [
         {
-          "name": "Dennis Schroder",
+          "name": "Coby White",
           "position": "G",
-          "status": "Out",
-          "detail": "Hamstring — Schroder (hamstring) is out for Wednesday's game the Bulls.",
-          "returnDate": "2026-12-12"
+          "status": "Day-To-Day",
+          "detail": "Back — White (back) is listed as questionable for Monday's game in Toronto.",
+          "returnDate": "2026-12-07"
         },
         {
           "name": "Kon Knueppel",
@@ -111,8 +111,8 @@
           "name": "Meleek Thomas",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Illness — Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
-          "returnDate": "2026-12-06"
+          "detail": "Illness — Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
+          "returnDate": "2026-12-10"
         },
         {
           "name": "Norchad Omier",
@@ -266,25 +266,18 @@
       "name": "Indiana Pacers",
       "players": [
         {
+          "name": "Johnny Furphy",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — Furphy (reconditioning) has been ruled out for Monday's game against the Heat.",
+          "returnDate": "2026-12-10"
+        },
+        {
           "name": "Quenton Jackson",
           "position": "G",
           "status": "Out",
           "detail": "Foot — Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
           "returnDate": "2027-02-26"
-        },
-        {
-          "name": "T.J. McConnell",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-          "returnDate": ""
-        },
-        {
-          "name": "Tyrese Haliburton",
-          "position": "G",
-          "status": "Out",
-          "detail": "Hamstring — Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
-          "returnDate": "2026-12-07"
         },
         {
           "name": "Ben Sheppard",
@@ -399,8 +392,8 @@
           "name": "Jaden McDaniels",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Illness — McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
-          "returnDate": "2026-12-06"
+          "detail": "Illness — McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
+          "returnDate": "2026-12-10"
         },
         {
           "name": "LaMelo Ball",
@@ -464,7 +457,7 @@
         {
           "name": "OG Anunoby",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Hamstring — Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
           "returnDate": "2026-12-10"
         },
@@ -745,7 +738,7 @@
         {
           "name": "Deandre Ayton",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
           "returnDate": "2026-12-10"
         },
@@ -783,46 +776,46 @@
   "games": [
     {
       "date": "2026-12-06T20:30Z",
-      "status": "3:31 - 3rd",
+      "status": "Final",
       "home": "Houston Rockets",
       "away": "Phoenix Suns"
     },
     {
       "date": "2026-12-06T22:00Z",
-      "status": "11:01 - 1st",
+      "status": "Final",
       "home": "Utah Jazz",
       "away": "Milwaukee Bucks"
     },
     {
       "date": "2026-12-06T23:00Z",
-      "status": "12/6 - 6:00 PM EST",
+      "status": "Final",
       "home": "Cleveland Cavaliers",
       "away": "Orlando Magic"
     },
     {
       "date": "2026-12-06T23:00Z",
-      "status": "12/6 - 6:00 PM EST",
+      "status": "Final",
       "home": "New York Knicks",
       "away": "Washington Wizards"
     },
     {
       "date": "2026-12-07T00:00Z",
-      "status": "12/6 - 7:00 PM EST",
+      "status": "Final",
       "home": "Minnesota Timberwolves",
       "away": "LA Clippers"
     },
     {
       "date": "2026-12-07T00:00Z",
-      "status": "12/6 - 7:00 PM EST",
+      "status": "Final",
       "home": "Oklahoma City Thunder",
       "away": "Los Angeles Lakers"
     },
     {
       "date": "2026-12-07T02:00Z",
-      "status": "12/6 - 9:00 PM EST",
+      "status": "8:40 - 4th",
       "home": "Denver Nuggets",
       "away": "Sacramento Kings"
     }
   ],
-  "fetchedAt": 1796595157309
+  "fetchedAt": 1796615651995
 }
