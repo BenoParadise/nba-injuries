@@ -66,8 +66,8 @@
           "name": "Kon Knueppel",
           "position": "G",
           "status": "Out",
-          "detail": "Hamstring — Knueppel (hamstring) was diagnosed with a left hamstring strain Sunday and will be re-evaluated in four weeks.",
-          "returnDate": "2026-12-12"
+          "detail": "Hamstring — Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
+          "returnDate": "2026-12-16"
         }
       ]
     },
@@ -177,7 +177,7 @@
           "name": "Jamal Murray",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Ankle — Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
+          "detail": "Ankle — Murray (ankle) did not participate in Tuesday's practice, per Bennett Durando of The Denver Post",
           "returnDate": "2026-12-10"
         },
         {
@@ -235,7 +235,7 @@
         {
           "name": "Gary Payton II",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Knee — Payton (knee) has been ruled out for Monday's game against the Pelicans.",
           "returnDate": "2026-12-10"
         },
@@ -315,8 +315,34 @@
       ]
     },
     {
+      "name": "Los Angeles Lakers",
+      "players": [
+        {
+          "name": "Luka Doncic",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Calf — Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.",
+          "returnDate": "2026-12-10"
+        },
+        {
+          "name": "Austin Reaves",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Heel — Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.",
+          "returnDate": "2026-12-10"
+        }
+      ]
+    },
+    {
       "name": "Memphis Grizzlies",
       "players": [
+        {
+          "name": "Ty Jerome",
+          "position": "G",
+          "status": "Out",
+          "detail": "Hamstring — Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+          "returnDate": "2026-12-11"
+        },
         {
           "name": "Cedric Coward",
           "position": "F",
@@ -336,13 +362,6 @@
           "position": "G",
           "status": "Out",
           "detail": "Back — Pippen (back) is questionable for Tuesday's game against the Spurs.",
-          "returnDate": "2026-12-08"
-        },
-        {
-          "name": "Ty Jerome",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
           "returnDate": "2026-12-08"
         },
         {
@@ -445,14 +464,14 @@
         {
           "name": "Karlo Matkovic",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Achilles — Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
           "returnDate": "2026-12-10"
         },
         {
           "name": "Bennedict Mathurin",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Foot — Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
           "returnDate": "2026-12-10"
         },
@@ -469,18 +488,18 @@
       "name": "New York Knicks",
       "players": [
         {
+          "name": "OG Anunoby",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Hamstring — Anunoby practiced Tuesday and is also expected to practice Wednesday, per Ian Begley of SportsNet New York.",
+          "returnDate": "2026-12-10"
+        },
+        {
           "name": "Dalton Knecht",
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Knee — Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
           "returnDate": "2026-12-08"
-        },
-        {
-          "name": "OG Anunoby",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
-          "returnDate": "2026-12-10"
         },
         {
           "name": "Jordan Clarkson",
@@ -571,14 +590,14 @@
           "name": "Dean Wade",
           "position": "F",
           "status": "Out",
-          "detail": "Illness — Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
+          "detail": "Hamstring — Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
           "returnDate": "2026-12-10"
         },
         {
           "name": "Jaylen Brown",
           "position": "G",
           "status": "Out",
-          "detail": "Hamstring — Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
+          "detail": "Hamstring — Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
           "returnDate": "2026-12-10"
         },
         {
@@ -597,7 +616,7 @@
           "name": "Dejounte Murray",
           "position": "G",
           "status": "Out",
-          "detail": "Not Injury Related — Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",
+          "detail": "Not Injury Related — Murray (reconditioning) is trending toward making his Suns debut in Thursday's game against Oklahoma City, Duane Rankin of The Arizona Republic reports",
           "returnDate": "2026-12-10"
         },
         {
@@ -672,6 +691,13 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "name": "Luke Kornet",
+          "position": "C",
+          "status": "Out",
+          "detail": "Personal — Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+          "returnDate": "2026-12-13"
+        },
+        {
           "name": "Tobias Harris",
           "position": "F",
           "status": "Out",
@@ -717,6 +743,20 @@
       "name": "Utah Jazz",
       "players": [
         {
+          "name": "Lauri Markkanen",
+          "position": "F",
+          "status": "Out",
+          "detail": "Hand — Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
+          "returnDate": "2027-01-04"
+        },
+        {
+          "name": "Jaren Jackson Jr.",
+          "position": "F",
+          "status": "Out",
+          "detail": "Knee — Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
+          "returnDate": "2026-12-23"
+        },
+        {
           "name": "Svi Mykhailiuk",
           "position": "G",
           "status": "Out",
@@ -729,20 +769,6 @@
           "status": "Out",
           "detail": "Ankle — Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
           "returnDate": "2026-12-16"
-        },
-        {
-          "name": "Lauri Markkanen",
-          "position": "F",
-          "status": "Out",
-          "detail": "Hand — Markkanen has been diagnosed with a non-displaced fracture in his right hand and will be sidelined for at least one month, Shams Charania of ESPN reports.",
-          "returnDate": "2027-01-04"
-        },
-        {
-          "name": "Jaren Jackson Jr.",
-          "position": "F",
-          "status": "Out",
-          "detail": "Knee — Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
-          "returnDate": "2026-12-14"
         }
       ]
     },
@@ -789,29 +815,17 @@
   ],
   "games": [
     {
-      "date": "2026-12-08T00:00Z",
-      "status": "Final",
-      "home": "Indiana Pacers",
-      "away": "Miami Heat"
+      "date": "2026-12-09T00:00Z",
+      "status": "9:36 - 3rd",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics"
     },
     {
-      "date": "2026-12-08T00:30Z",
-      "status": "Final",
-      "home": "Toronto Raptors",
-      "away": "Charlotte Hornets"
-    },
-    {
-      "date": "2026-12-08T01:00Z",
-      "status": "Final",
-      "home": "Chicago Bulls",
-      "away": "Brooklyn Nets"
-    },
-    {
-      "date": "2026-12-08T01:00Z",
-      "status": "Final",
-      "home": "New Orleans Pelicans",
-      "away": "Golden State Warriors"
+      "date": "2026-12-09T02:30Z",
+      "status": "12/8 - 9:30 PM EST",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs"
     }
   ],
-  "fetchedAt": 1796742158100
+  "fetchedAt": 1796779931876
 }
