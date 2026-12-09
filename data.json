@@ -339,30 +339,16 @@
         {
           "name": "Ty Jerome",
           "position": "G",
-          "status": "Out",
-          "detail": "Hamstring — Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-          "returnDate": "2026-12-11"
-        },
-        {
-          "name": "Cedric Coward",
-          "position": "F",
           "status": "Day-To-Day",
-          "detail": "Calf — Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-          "returnDate": "2026-12-08"
+          "detail": "Hamstring — Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+          "returnDate": "2026-12-12"
         },
         {
           "name": "Jerami Grant",
           "position": "F",
           "status": "Out",
-          "detail": "Calf — Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
-          "returnDate": "2026-12-08"
-        },
-        {
-          "name": "Scotty Pippen Jr.",
-          "position": "G",
-          "status": "Out",
-          "detail": "Back — Pippen (back) is questionable for Tuesday's game against the Spurs.",
-          "returnDate": "2026-12-08"
+          "detail": "Calf — Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
+          "returnDate": "2026-12-12"
         },
         {
           "name": "Cameron Boozer",
@@ -499,7 +485,7 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Knee — Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
-          "returnDate": "2026-12-08"
+          "returnDate": "2026-12-11"
         },
         {
           "name": "Jordan Clarkson",
@@ -693,16 +679,30 @@
         {
           "name": "Luke Kornet",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Personal — Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-          "returnDate": "2026-12-13"
+          "returnDate": "2026-12-11"
+        },
+        {
+          "name": "Keldon Johnson",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Hamstring — Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+          "returnDate": "2026-12-11"
+        },
+        {
+          "name": "Dylan Harper",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+          "returnDate": "2026-12-11"
         },
         {
           "name": "Tobias Harris",
           "position": "F",
           "status": "Out",
           "detail": "Calf — Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-          "returnDate": "2026-12-13"
+          "returnDate": "2026-12-11"
         },
         {
           "name": "Jayden Quaintance",
@@ -816,16 +816,16 @@
   "games": [
     {
       "date": "2026-12-09T00:00Z",
-      "status": "9:36 - 3rd",
+      "status": "Final",
       "home": "Atlanta Hawks",
       "away": "Boston Celtics"
     },
     {
       "date": "2026-12-09T02:30Z",
-      "status": "12/8 - 9:30 PM EST",
+      "status": "Final",
       "home": "Memphis Grizzlies",
       "away": "San Antonio Spurs"
     }
   ],
-  "fetchedAt": 1796779931876
+  "fetchedAt": 1796824732986
 }
