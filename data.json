@@ -75,18 +75,11 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "name": "Josh Giddey",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Giddey (hamstring) is probable for Thursday's game against Orlando.",
-          "returnDate": "2026-12-10"
-        },
-        {
           "name": "Caleb Wilson",
           "position": "F",
           "status": "Out",
-          "detail": "Hand — Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-          "returnDate": "2026-12-13"
+          "detail": "Hand — Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+          "returnDate": "2026-12-21"
         }
       ]
     },
@@ -94,18 +87,18 @@
       "name": "Cleveland Cavaliers",
       "players": [
         {
+          "name": "Meleek Thomas",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Illness — Thomas (illness) is doubtful for Thursday's game in Miami.",
+          "returnDate": "2026-12-10"
+        },
+        {
           "name": "Craig Porter Jr.",
           "position": "G",
           "status": "Out",
           "detail": "Illness — Porter has been ruled out for Thursday's game in Miami due to an illness.",
           "returnDate": "2026-12-12"
-        },
-        {
-          "name": "Meleek Thomas",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Illness — Thomas (illness) is questionable for Thursday's game in Miami.",
-          "returnDate": "2026-12-10"
         },
         {
           "name": "Evan Mobley",
@@ -311,13 +304,6 @@
       "name": "Los Angeles Lakers",
       "players": [
         {
-          "name": "Adou Thiero",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Illness — Thiero (illness) is listed as questionable for Thursday's game against Utah.",
-          "returnDate": "2026-12-10"
-        },
-        {
           "name": "Luka Doncic",
           "position": "G",
           "status": "Out",
@@ -332,9 +318,9 @@
         {
           "name": "Ty Jerome",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-          "returnDate": "2026-12-12"
+          "status": "Out",
+          "detail": "Hamstring — Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+          "returnDate": "2027-01-03"
         },
         {
           "name": "Jerami Grant",
@@ -370,13 +356,6 @@
       "name": "Miami Heat",
       "players": [
         {
-          "name": "Klay Thompson",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-          "returnDate": "2026-12-10"
-        },
-        {
           "name": "Giannis Antetokounmpo",
           "position": "F",
           "status": "Day-To-Day",
@@ -403,16 +382,9 @@
         {
           "name": "Joan Beringer",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Knee — Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
-          "returnDate": "2026-12-10"
-        },
-        {
-          "name": "Terrence Shannon Jr.",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Knee — Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
-          "returnDate": "2026-12-10"
+          "status": "Out",
+          "detail": "Knee — Beringer (knee) is listed as out for Thursday's game against the Kings.",
+          "returnDate": "2026-12-12"
         },
         {
           "name": "Jaylen Clark",
@@ -448,17 +420,24 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
-          "name": "Bennedict Mathurin",
-          "position": "G",
+          "name": "DeAndre Jordan",
+          "position": "C",
           "status": "Day-To-Day",
-          "detail": "Foot — Mathurin (foot) is questionable for Thursday's game against the Nets.",
+          "detail": "Illness — Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
           "returnDate": "2026-12-10"
         },
         {
           "name": "Karlo Matkovic",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Achilles — Matkovic (Achilles) is probable for Thursday's game against the Nets.",
+          "detail": "Achilles — Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+          "returnDate": "2026-12-10"
+        },
+        {
+          "name": "Bennedict Mathurin",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Foot — Mathurin (foot) is questionable for Thursday's game against the Nets.",
           "returnDate": "2026-12-10"
         },
         {
@@ -577,7 +556,7 @@
           "position": "F",
           "status": "Out",
           "detail": "Hamstring — Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
-          "returnDate": "2026-12-10"
+          "returnDate": "2026-12-12"
         },
         {
           "name": "Adem Bona",
@@ -632,13 +611,6 @@
           "returnDate": "2026-12-12"
         },
         {
-          "name": "Yang Hansen",
-          "position": "C",
-          "status": "Out",
-          "detail": "Ankle — Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-          "returnDate": "2026-12-11"
-        },
-        {
           "name": "Vit Krejci",
           "position": "G",
           "status": "Out",
@@ -679,30 +651,37 @@
         {
           "name": "Luke Kornet",
           "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Personal — Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-          "returnDate": "2026-12-11"
-        },
-        {
-          "name": "Keldon Johnson",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
-          "returnDate": "2026-12-11"
-        },
-        {
-          "name": "Dylan Harper",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
-          "returnDate": "2026-12-11"
+          "status": "Out",
+          "detail": "Personal — Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston.",
+          "returnDate": "2026-12-13"
         },
         {
           "name": "Tobias Harris",
           "position": "F",
           "status": "Out",
-          "detail": "Calf — Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
+          "detail": "Calf — Harris (calf) has been ruled out for Friday's game against Boston.",
+          "returnDate": "2026-12-13"
+        },
+        {
+          "name": "Dylan Harper",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Harper (ankle) is listed as questionable for Friday's game against Boston.",
           "returnDate": "2026-12-11"
+        },
+        {
+          "name": "Victor Wembanyama",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Knee — Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
+          "returnDate": "2026-12-11"
+        },
+        {
+          "name": "Keldon Johnson",
+          "position": "F",
+          "status": "Out",
+          "detail": "Hamstring — Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+          "returnDate": "2027-01-01"
         },
         {
           "name": "Jayden Quaintance",
@@ -775,6 +754,13 @@
     {
       "name": "Washington Wizards",
       "players": [
+        {
+          "name": "AJ Dybantsa",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Illness — Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
+          "returnDate": "2026-12-10"
+        },
         {
           "name": "Tristan Vukcevic",
           "position": "F",
@@ -886,5 +872,5 @@
       "away": "Houston Rockets"
     }
   ],
-  "fetchedAt": 1796878591526
+  "fetchedAt": 1796934681577
 }
