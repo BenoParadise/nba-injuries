@@ -79,7 +79,7 @@
         {
           "name": "Grant Nelson",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Ankle — Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
           "returnDate": "2026-12-14"
         },
@@ -306,13 +306,6 @@
           "returnDate": "2026-12-16"
         },
         {
-          "name": "Johnny Furphy",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Furphy (knee) is out for Sunday's game against the Pistons.",
-          "returnDate": "2026-12-16"
-        },
-        {
           "name": "Quenton Jackson",
           "position": "G",
           "status": "Out",
@@ -360,9 +353,9 @@
         {
           "name": "Luka Doncic",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Calf — Doncic (calf) has been ruled out for Thursday's game against the Jazz.",
-          "returnDate": "2026-12-14"
+          "status": "Out",
+          "detail": "Calf — Doncic (calf) is out for Monday's game against the Pelicans.",
+          "returnDate": "2026-12-16"
         }
       ]
     },
@@ -488,24 +481,31 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
-          "name": "Karlo Matkovic",
-          "position": "F",
-          "status": "Out",
-          "detail": "Achilles — Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento.",
-          "returnDate": "2026-12-13"
-        },
-        {
           "name": "Bennedict Mathurin",
           "position": "G",
           "status": "Out",
-          "detail": "Foot — Mathurin (foot) is questionable for Sunday's game in Sacramento.",
-          "returnDate": "2026-12-13"
+          "detail": "Foot — Mathurin (foot) is out for Sunday's game against the Kings.",
+          "returnDate": "2026-12-14"
+        },
+        {
+          "name": "Karlo Matkovic",
+          "position": "F",
+          "status": "Out",
+          "detail": "Achilles — Matkovic (Achilles) has been ruled out for Sunday's game against the Kings.",
+          "returnDate": "2026-12-14"
         }
       ]
     },
     {
       "name": "New York Knicks",
       "players": [
+        {
+          "name": "Jalen Brunson",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Wrist — Brunson is questionable for Monday's game against the Rockets due to left wrist soreness.",
+          "returnDate": "2026-12-14"
+        },
         {
           "name": "Miles McBride",
           "position": "G",
@@ -642,7 +642,14 @@
           "name": "Luke Kennard",
           "position": "G",
           "status": "Out",
-          "detail": "Back — Kennard (back) won't play in Saturday's game against Minnesota.",
+          "detail": "Back — Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
+          "returnDate": "2026-12-16"
+        },
+        {
+          "name": "Khaman Maluach",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports.",
           "returnDate": "2026-12-14"
         },
         {
@@ -750,13 +757,6 @@
           "returnDate": "2026-12-14"
         },
         {
-          "name": "Kawhi Leonard",
-          "position": "F",
-          "status": "Out",
-          "detail": "Knee — Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports.",
-          "returnDate": "2026-12-22"
-        },
-        {
           "name": "Trayce Jackson-Davis",
           "position": "F",
           "status": "Out",
@@ -773,7 +773,7 @@
           "position": "F",
           "status": "Out",
           "detail": "Knee — Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves.",
-          "returnDate": "2026-12-23"
+          "returnDate": "2026-12-14"
         },
         {
           "name": "Josh Green",
@@ -833,28 +833,28 @@
     },
     {
       "date": "2026-12-13T22:00Z",
-      "status": "2:53 - 4th",
+      "status": "Final",
       "home": "Indiana Pacers",
       "away": "Detroit Pistons"
     },
     {
       "date": "2026-12-13T23:00Z",
-      "status": "10:25 - 3rd",
+      "status": "Final",
       "home": "Chicago Bulls",
       "away": "Houston Rockets"
     },
     {
       "date": "2026-12-14T00:00Z",
-      "status": "7:01 - 1st",
+      "status": "Final/OT",
       "home": "San Antonio Spurs",
       "away": "LA Clippers"
     },
     {
       "date": "2026-12-14T02:00Z",
-      "status": "12/13 - 9:00 PM EST",
+      "status": "Final",
       "home": "Sacramento Kings",
       "away": "New Orleans Pelicans"
     }
   ],
-  "fetchedAt": 1797207679023
+  "fetchedAt": 1797260638296
 }
