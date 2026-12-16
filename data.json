@@ -4,6 +4,13 @@
       "name": "Atlanta Hawks",
       "players": [
         {
+          "name": "Mouhamed Gueye",
+          "position": "F",
+          "status": "Out",
+          "detail": "Foot — Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+          "returnDate": "2027-01-07"
+        },
+        {
           "name": "CJ McCollum",
           "position": "G",
           "status": "Out",
@@ -16,13 +23,6 @@
           "status": "Out",
           "detail": "Ankle — Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
           "returnDate": "2026-12-26"
-        },
-        {
-          "name": "Mouhamed Gueye",
-          "position": "F",
-          "status": "Out",
-          "detail": "Foot — Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
-          "returnDate": "2027-01-07"
         },
         {
           "name": "Asa Newell",
@@ -101,13 +101,6 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "name": "Leonard Miller",
-          "position": "F",
-          "status": "Out",
-          "detail": "Illness — Miller (illness) is questionable for Wednesday's game against the Jazz.",
-          "returnDate": "2026-12-16"
-        },
-        {
           "name": "Caleb Wilson",
           "position": "F",
           "status": "Out",
@@ -143,13 +136,6 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Hand — Washington (finger) is doubtful for Wednesday's game against the Nets.",
-          "returnDate": "2026-12-16"
-        },
-        {
-          "name": "Kyrie Irving",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Thumb — Irving (thumb) is questionable for Wednesday's game against the Nets.",
           "returnDate": "2026-12-16"
         },
         {
@@ -231,6 +217,13 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "name": "Stephen Curry",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Elbow — Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+          "returnDate": "2026-12-16"
+        },
+        {
           "name": "Draymond Green",
           "position": "F",
           "status": "Day-To-Day",
@@ -279,7 +272,7 @@
           "name": "Johnny Furphy",
           "position": "G",
           "status": "Out",
-          "detail": "Knee — Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
+          "detail": "Knee — Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
           "returnDate": "2026-12-17"
         },
         {
@@ -312,7 +305,7 @@
           "name": "Yanic Konan Niederhauser",
           "position": "C",
           "status": "Out",
-          "detail": "Toe — Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
+          "detail": "Toe — The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
           "returnDate": "2026-12-18"
         },
         {
@@ -365,7 +358,7 @@
           "position": "C",
           "status": "Day-To-Day",
           "detail": "Toe — Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-          "returnDate": "2026-12-15"
+          "returnDate": "2026-12-27"
         },
         {
           "name": "Ty Jerome",
@@ -398,20 +391,15 @@
       ]
     },
     {
-      "name": "Miami Heat",
-      "players": [
-        {
-          "name": "Nikola Jovic",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Elbow — Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-          "returnDate": "2026-12-16"
-        }
-      ]
-    },
-    {
       "name": "Milwaukee Bucks",
       "players": [
+        {
+          "name": "Kasparas Jakucionis",
+          "position": "G",
+          "status": "Out",
+          "detail": "Not Injury Related — Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+          "returnDate": "2026-12-18"
+        },
         {
           "name": "Nate Ament",
           "position": "F",
@@ -485,6 +473,13 @@
     {
       "name": "New Orleans Pelicans",
       "players": [
+        {
+          "name": "AJ Johnson",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
+          "returnDate": "2026-12-27"
+        },
         {
           "name": "Karlo Matkovic",
           "position": "F",
@@ -729,17 +724,17 @@
       "name": "San Antonio Spurs",
       "players": [
         {
-          "name": "Dylan Harper",
-          "position": "G",
-          "status": "Out",
-          "detail": "Ankle — Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+          "name": "Luke Kornet",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Personal — Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
           "returnDate": "2026-12-16"
         },
         {
-          "name": "Luke Kornet",
-          "position": "C",
-          "status": "Out",
-          "detail": "Personal — Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+          "name": "Dylan Harper",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
           "returnDate": "2026-12-16"
         },
         {
@@ -814,13 +809,6 @@
       "name": "Washington Wizards",
       "players": [
         {
-          "name": "Alex Sarr",
-          "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Foot — Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-          "returnDate": "2026-12-16"
-        },
-        {
           "name": "Tristan Vukcevic",
           "position": "F",
           "status": "Out",
@@ -846,17 +834,83 @@
   ],
   "games": [
     {
-      "date": "2026-12-16T01:00Z",
-      "status": "Final",
-      "home": "Cleveland Cavaliers",
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": "Boston Celtics",
+      "away": "Washington Wizards"
+    },
+    {
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": "Charlotte Hornets",
+      "away": "LA Clippers"
+    },
+    {
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": "Detroit Pistons",
+      "away": "Phoenix Suns"
+    },
+    {
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": "Indiana Pacers",
+      "away": "Golden State Warriors"
+    },
+    {
+      "date": "2026-12-17T00:00Z",
+      "status": "12/16 - 7:00 PM EST",
+      "home": "Orlando Magic",
+      "away": "Cleveland Cavaliers"
+    },
+    {
+      "date": "2026-12-17T00:30Z",
+      "status": "12/16 - 7:30 PM EST",
+      "home": "Brooklyn Nets",
+      "away": "Dallas Mavericks"
+    },
+    {
+      "date": "2026-12-17T00:30Z",
+      "status": "12/16 - 7:30 PM EST",
+      "home": "Toronto Raptors",
       "away": "San Antonio Spurs"
     },
     {
-      "date": "2026-12-16T04:00Z",
-      "status": "11:09 - 4th",
-      "home": "Portland Trail Blazers",
-      "away": "Denver Nuggets"
+      "date": "2026-12-17T01:00Z",
+      "status": "12/16 - 8:00 PM EST",
+      "home": "Chicago Bulls",
+      "away": "Utah Jazz"
+    },
+    {
+      "date": "2026-12-17T01:00Z",
+      "status": "12/16 - 8:00 PM EST",
+      "home": "Memphis Grizzlies",
+      "away": "Miami Heat"
+    },
+    {
+      "date": "2026-12-17T01:00Z",
+      "status": "12/16 - 8:00 PM EST",
+      "home": "New Orleans Pelicans",
+      "away": "New York Knicks"
+    },
+    {
+      "date": "2026-12-17T01:00Z",
+      "status": "12/16 - 8:00 PM EST",
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings"
+    },
+    {
+      "date": "2026-12-17T01:30Z",
+      "status": "12/16 - 8:30 PM EST",
+      "home": "Houston Rockets",
+      "away": "Milwaukee Bucks"
+    },
+    {
+      "date": "2026-12-17T02:30Z",
+      "status": "12/16 - 9:30 PM EST",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers"
     }
   ],
-  "fetchedAt": 1797401634414
+  "fetchedAt": 1797442897388
 }
