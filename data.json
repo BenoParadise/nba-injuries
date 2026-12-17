@@ -531,7 +531,7 @@
           "name": "Alex Caruso",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Ankle — Caruso exited to the locker room in the third quarter of Wednesday's game against the Kings due to an apparent left ankle injury, Justin Martinez of The Oklahoman reports.",
+          "detail": "Ankle — Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
           "returnDate": "2026-12-16"
         },
         {
@@ -917,16 +917,16 @@
     },
     {
       "date": "2026-12-17T01:30Z",
-      "status": "30.8 - 4th",
+      "status": "Final",
       "home": "Houston Rockets",
       "away": "Milwaukee Bucks"
     },
     {
       "date": "2026-12-17T02:47Z",
-      "status": "Halftime",
+      "status": "Final",
       "home": "Minnesota Timberwolves",
       "away": "Los Angeles Lakers"
     }
   ],
-  "fetchedAt": 1797480046819
+  "fetchedAt": 1797506488876
 }
