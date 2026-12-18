@@ -70,10 +70,10 @@
       "name": "Brooklyn Nets",
       "players": [
         {
-          "name": "Moritz Wagner",
-          "position": "C",
-          "status": "Out",
-          "detail": "Knee — Wagner (left knee injury management) is probable for Friday's game against the Magic.",
+          "name": "Egor Demin",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Illness — Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
           "returnDate": "2026-12-18"
         },
         {
@@ -226,24 +226,24 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "name": "Javonte Green",
+          "position": "G",
+          "status": "Out",
+          "detail": "Groin — Green (adductor) has been ruled out for Friday's game against the Cavaliers.",
+          "returnDate": "2026-12-20"
+        },
+        {
           "name": "Paul Reed",
           "position": "F",
           "status": "Out",
-          "detail": "Ankle — Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
-          "returnDate": "2026-12-18"
+          "detail": "Ankle — Reed (ankle) has been ruled out for Friday's game against the Cavaliers.",
+          "returnDate": "2026-12-20"
         },
         {
           "name": "Isaiah Joe",
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Illness — Joe (illness) is listed as questionable for Friday's game against the Cavaliers.",
-          "returnDate": "2026-12-18"
-        },
-        {
-          "name": "Javonte Green",
-          "position": "G",
-          "status": "Out",
-          "detail": "Groin — Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
           "returnDate": "2026-12-18"
         },
         {
@@ -268,9 +268,9 @@
         {
           "name": "Draymond Green",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Abdomen — Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
-          "returnDate": "2026-12-18"
+          "status": "Out",
+          "detail": "Abdomen — Green (abdomen) has been ruled out for Friday's game against the Raptors.",
+          "returnDate": "2026-12-20"
         },
         {
           "name": "De'Anthony Melton",
@@ -461,8 +461,41 @@
       ]
     },
     {
+      "name": "Miami Heat",
+      "players": [
+        {
+          "name": "Andrew Wiggins",
+          "position": "F",
+          "status": "Out",
+          "detail": "Personal — Wiggins (personal) is out for Friday's game against the Clippers.",
+          "returnDate": "2026-12-20"
+        },
+        {
+          "name": "Davion Mitchell",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Hamstring — Mitchell (bilateral hamstring soreness) is doubtful for Friday's game against the Clippers.",
+          "returnDate": "2026-12-18"
+        }
+      ]
+    },
+    {
       "name": "Milwaukee Bucks",
       "players": [
+        {
+          "name": "Nate Ament",
+          "position": "F",
+          "status": "Out",
+          "detail": "Back — Ament (back) is listed as out for Friday's game against the Suns.",
+          "returnDate": "2026-12-20"
+        },
+        {
+          "name": "Caris LeVert",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — LeVert (left knee soreness) is questionable for Friday's game against Phoenix.",
+          "returnDate": "2026-12-18"
+        },
         {
           "name": "Tyler Herro",
           "position": "G",
@@ -471,25 +504,11 @@
           "returnDate": "2026-12-18"
         },
         {
-          "name": "Kyle Kuzma",
-          "position": "F",
-          "status": "Out",
-          "detail": "Groin — Kuzma (groin) is listed as probable for Friday's game against the Suns.",
-          "returnDate": "2026-12-18"
-        },
-        {
           "name": "Jaime Jaquez Jr.",
           "position": "F",
           "status": "Out",
           "detail": "Ankle — Jaquez (ankle) is listed as out for Friday's game versus Phoenix.",
           "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Nate Ament",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Ament (back) is listed as doubtful for Friday's game against the Suns.",
-          "returnDate": "2026-12-18"
         },
         {
           "name": "Myles Turner",
@@ -507,22 +526,8 @@
           "name": "Terrence Shannon Jr.",
           "position": "G",
           "status": "Out",
-          "detail": "Wrist — Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
-          "returnDate": "2026-12-18"
-        },
-        {
-          "name": "Jonathan Kuminga",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
-          "returnDate": "2026-12-18"
-        },
-        {
-          "name": "Bones Hyland",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Lower Leg — Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
-          "returnDate": "2026-12-18"
+          "detail": "Wrist — Shannon (wrist) has been ruled out for Friday's game against the Lakers.",
+          "returnDate": "2026-12-21"
         },
         {
           "name": "Joan Beringer",
@@ -551,6 +556,13 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
+          "name": "Bryce McGowens",
+          "position": "G",
+          "status": "Out",
+          "detail": "Illness — McGowens (illness) is out for Friday's game against the Kings.",
+          "returnDate": "2026-12-20"
+        },
+        {
           "name": "Bennedict Mathurin",
           "position": "G",
           "status": "Out",
@@ -563,13 +575,6 @@
           "status": "Out",
           "detail": "Achilles — Matkovic (Achilles) has been ruled out for Friday's game against the Kings.",
           "returnDate": "2026-12-26"
-        },
-        {
-          "name": "Bryce McGowens",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Illness — McGowens (illness) is questionable for Friday's game against the Kings.",
-          "returnDate": "2026-12-18"
         },
         {
           "name": "AJ Johnson",
@@ -586,9 +591,16 @@
         {
           "name": "Mohamed Diawara",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Calf — Diawara (calf) has been ruled out for Wednesday's game against the Pelicans.",
-          "returnDate": "2026-12-18"
+          "status": "Out",
+          "detail": "Calf — Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+          "returnDate": "2026-12-21"
+        },
+        {
+          "name": "Miles McBride",
+          "position": "G",
+          "status": "Out",
+          "detail": "Groin — McBride (groin) has been ruled out for Friday's game against the Wizards.",
+          "returnDate": "2026-12-21"
         },
         {
           "name": "Jordan Clarkson",
@@ -596,13 +608,6 @@
           "status": "Out",
           "detail": "Foot — Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
           "returnDate": "2026-12-23"
-        },
-        {
-          "name": "Miles McBride",
-          "position": "G",
-          "status": "Out",
-          "detail": "Groin — McBride (groin) won't play Wednesday in New Orleans.",
-          "returnDate": "2026-12-18"
         }
       ]
     },
@@ -649,6 +654,13 @@
     {
       "name": "Orlando Magic",
       "players": [
+        {
+          "name": "Wendell Carter Jr.",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
+          "returnDate": "2026-12-18"
+        },
         {
           "name": "Noah Penda",
           "position": "F",
@@ -713,7 +725,7 @@
           "position": "G",
           "status": "Out",
           "detail": "Back — Kennard (back) won't play in Friday's game against the Bucks.",
-          "returnDate": "2026-12-20"
+          "returnDate": "2026-12-18"
         },
         {
           "name": "Koa Peat",
@@ -893,6 +905,13 @@
       "name": "Washington Wizards",
       "players": [
         {
+          "name": "Alex Sarr",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Illness — Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
+          "returnDate": "2026-12-18"
+        },
+        {
           "name": "Tristan Vukcevic",
           "position": "F",
           "status": "Out",
@@ -918,23 +937,77 @@
   ],
   "games": [
     {
-      "date": "2026-12-18T00:00Z",
-      "status": "Final",
-      "home": "Indiana Pacers",
-      "away": "Portland Trail Blazers"
+      "date": "2026-12-19T00:00Z",
+      "status": "12/18 - 7:00 PM EST",
+      "home": "Charlotte Hornets",
+      "away": "Oklahoma City Thunder"
     },
     {
-      "date": "2026-12-18T00:00Z",
-      "status": "Final",
-      "home": "Philadelphia 76ers",
-      "away": "Dallas Mavericks"
+      "date": "2026-12-19T00:00Z",
+      "status": "12/18 - 7:00 PM EST",
+      "home": "Washington Wizards",
+      "away": "New York Knicks"
     },
     {
-      "date": "2026-12-18T02:00Z",
-      "status": "Final",
-      "home": "Denver Nuggets",
-      "away": "Atlanta Hawks"
+      "date": "2026-12-19T00:00Z",
+      "status": "12/18 - 7:00 PM EST",
+      "home": "Toronto Raptors",
+      "away": "Golden State Warriors"
+    },
+    {
+      "date": "2026-12-19T00:30Z",
+      "status": "12/18 - 7:30 PM EST",
+      "home": "Boston Celtics",
+      "away": "Utah Jazz"
+    },
+    {
+      "date": "2026-12-19T00:30Z",
+      "status": "12/18 - 7:30 PM EST",
+      "home": "Brooklyn Nets",
+      "away": "Orlando Magic"
+    },
+    {
+      "date": "2026-12-19T00:30Z",
+      "status": "12/18 - 7:30 PM EST",
+      "home": "Detroit Pistons",
+      "away": "Cleveland Cavaliers"
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "status": "12/18 - 8:00 PM EST",
+      "home": "Miami Heat",
+      "away": "LA Clippers"
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "status": "12/18 - 8:00 PM EST",
+      "home": "Memphis Grizzlies",
+      "away": "Houston Rockets"
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "status": "12/18 - 8:00 PM EST",
+      "home": "Milwaukee Bucks",
+      "away": "Phoenix Suns"
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "status": "12/18 - 8:00 PM EST",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers"
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "status": "12/18 - 8:00 PM EST",
+      "home": "New Orleans Pelicans",
+      "away": "Sacramento Kings"
+    },
+    {
+      "date": "2026-12-19T01:00Z",
+      "status": "12/18 - 8:00 PM EST",
+      "home": "San Antonio Spurs",
+      "away": "Chicago Bulls"
     }
   ],
-  "fetchedAt": 1797604339601
+  "fetchedAt": 1797621801009
 }
