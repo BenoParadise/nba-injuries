@@ -4,6 +4,13 @@
       "name": "Atlanta Hawks",
       "players": [
         {
+          "name": "Aaron Wiggins",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Achilles — Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
+          "returnDate": "2026-12-19"
+        },
+        {
           "name": "Mouhamed Gueye",
           "position": "F",
           "status": "Out",
@@ -86,7 +93,7 @@
           "position": "G",
           "status": "Out",
           "detail": "Calf — White (left calf) is out for Friday's game against the Thunder.",
-          "returnDate": "2026-12-18"
+          "returnDate": "2026-12-19"
         },
         {
           "name": "Kon Knueppel",
@@ -134,8 +141,22 @@
         {
           "name": "Tobi Lawal",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Ankle — Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
+          "returnDate": "2026-12-19"
+        },
+        {
+          "name": "Jett Howard",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
+          "returnDate": "2026-12-19"
+        },
+        {
+          "name": "Kyrie Irving",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
           "returnDate": "2026-12-19"
         },
         {
@@ -143,20 +164,6 @@
           "position": "F",
           "status": "Out",
           "detail": "Knee — De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
-          "returnDate": "2026-12-19"
-        },
-        {
-          "name": "Jett Howard",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-          "returnDate": "2026-12-19"
-        },
-        {
-          "name": "Kyrie Irving",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
           "returnDate": "2026-12-19"
         },
         {
@@ -186,23 +193,23 @@
       "name": "Denver Nuggets",
       "players": [
         {
-          "name": "Rui Hachimura",
+          "name": "Derrick Jones Jr.",
           "position": "F",
-          "status": "Out",
-          "detail": "Not Injury Related — Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+          "status": "Day-To-Day",
+          "detail": "Not Injury Related — Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
           "returnDate": "2026-12-19"
         },
         {
-          "name": "Derrick Jones Jr.",
+          "name": "Rui Hachimura",
           "position": "F",
-          "status": "Out",
-          "detail": "Not Injury Related — Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+          "status": "Day-To-Day",
+          "detail": "Not Injury Related — Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
           "returnDate": "2026-12-19"
         },
         {
           "name": "Kris Dunn",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Not Injury Related — Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
           "returnDate": "2026-12-19"
         },
@@ -318,17 +325,17 @@
       "name": "Indiana Pacers",
       "players": [
         {
+          "name": "Tyrese Haliburton",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Leg — Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+          "returnDate": "2026-12-20"
+        },
+        {
           "name": "Johnny Furphy",
           "position": "G",
           "status": "Out",
           "detail": "Knee — Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Tyrese Haliburton",
-          "position": "G",
-          "status": "Out",
-          "detail": "Leg — Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
           "returnDate": "2026-12-20"
         },
         {
@@ -421,7 +428,7 @@
           "position": "C",
           "status": "Day-To-Day",
           "detail": "Toe — Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-          "returnDate": "2026-12-27"
+          "returnDate": "2026-12-19"
         },
         {
           "name": "Ty Jerome",
@@ -569,7 +576,7 @@
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Knee — New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
-          "returnDate": "2026-12-27"
+          "returnDate": "2026-12-20"
         }
       ]
     },
@@ -685,7 +692,7 @@
         {
           "name": "Jabari Walker",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Walker (illness) is out Thursday against Dallas.",
           "returnDate": "2026-12-21"
         },
@@ -912,22 +919,22 @@
   "games": [
     {
       "date": "2026-12-18T00:00Z",
-      "status": "36.2 - 2nd",
+      "status": "Final",
       "home": "Indiana Pacers",
       "away": "Portland Trail Blazers"
     },
     {
       "date": "2026-12-18T00:00Z",
-      "status": "35.4 - 2nd",
+      "status": "Final",
       "home": "Philadelphia 76ers",
       "away": "Dallas Mavericks"
     },
     {
       "date": "2026-12-18T02:00Z",
-      "status": "12/17 - 9:00 PM EST",
+      "status": "Final",
       "home": "Denver Nuggets",
       "away": "Atlanta Hawks"
     }
   ],
-  "fetchedAt": 1797555969158
+  "fetchedAt": 1797579242112
 }
