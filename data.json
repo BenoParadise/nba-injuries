@@ -6,9 +6,9 @@
         {
           "name": "Aaron Wiggins",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Achilles — Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
-          "returnDate": "2026-12-19"
+          "status": "Out",
+          "detail": "Achilles — Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports.",
+          "returnDate": "2026-12-20"
         },
         {
           "name": "Mouhamed Gueye",
@@ -72,9 +72,9 @@
         {
           "name": "Egor Demin",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Illness — Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.",
-          "returnDate": "2026-12-18"
+          "status": "Out",
+          "detail": "Illness — Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports.",
+          "returnDate": "2026-12-20"
         },
         {
           "name": "Nolan Traore",
@@ -92,7 +92,7 @@
           "name": "Coby White",
           "position": "G",
           "status": "Out",
-          "detail": "Calf — White (left calf) is out for Friday's game against the Thunder.",
+          "detail": "Calf — Head coach Charles Lee said that White (calf injury management), who has been ruled out for Friday's game against the Thunder, will play Saturday against Portland, Will Palaszczuk of Sports Radio WFNZ reports.",
           "returnDate": "2026-12-19"
         },
         {
@@ -139,24 +139,17 @@
       "name": "Dallas Mavericks",
       "players": [
         {
-          "name": "Tobi Lawal",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
-          "returnDate": "2026-12-19"
+          "name": "Kyrie Irving",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+          "returnDate": "2026-12-22"
         },
         {
           "name": "Jett Howard",
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Knee — Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-          "returnDate": "2026-12-19"
-        },
-        {
-          "name": "Kyrie Irving",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Knee — Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
           "returnDate": "2026-12-19"
         },
         {
@@ -185,7 +178,7 @@
           "position": "F",
           "status": "Out",
           "detail": "Heel — Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
-          "returnDate": "2026-12-22"
+          "returnDate": "2026-12-19"
         }
       ]
     },
@@ -266,18 +259,18 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "name": "De'Anthony Melton",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — Melton (knee) has been ruled out for Friday's game at Toronto.",
+          "returnDate": "2026-12-20"
+        },
+        {
           "name": "Draymond Green",
           "position": "F",
           "status": "Out",
           "detail": "Abdomen — Green (abdomen) has been ruled out for Friday's game against the Raptors.",
           "returnDate": "2026-12-20"
-        },
-        {
-          "name": "De'Anthony Melton",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Knee — Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",
-          "returnDate": "2026-12-18"
         },
         {
           "name": "Stephen Curry",
@@ -327,9 +320,9 @@
         {
           "name": "Tyrese Haliburton",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Leg — Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-          "returnDate": "2026-12-20"
+          "status": "Out",
+          "detail": "Leg — Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN.",
+          "returnDate": "2027-01-02"
         },
         {
           "name": "Johnny Furphy",
@@ -358,17 +351,17 @@
       "name": "LA Clippers",
       "players": [
         {
+          "name": "Aaron Gordon",
+          "position": "F",
+          "status": "Out",
+          "detail": "Not Injury Related — Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
+          "returnDate": "2026-12-20"
+        },
+        {
           "name": "Zeke Nnaji",
           "position": "F",
           "status": "Out",
           "detail": "Not Injury Related — Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Aaron Gordon",
-          "position": "F",
-          "status": "Out",
-          "detail": "Not Injury Related — Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
           "returnDate": "2026-12-20"
         },
         {
@@ -592,7 +585,14 @@
           "name": "Mohamed Diawara",
           "position": "F",
           "status": "Out",
-          "detail": "Calf — Diawara (calf) has been ruled out for Friday's game against the Wizards.",
+          "detail": "Calf — Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
+          "returnDate": "2026-12-25"
+        },
+        {
+          "name": "Landry Shamet",
+          "position": "G",
+          "status": "Out",
+          "detail": "Calf — Shamet won't play Friday against the Wizards due to a right calf injury.",
           "returnDate": "2026-12-21"
         },
         {
@@ -657,9 +657,9 @@
         {
           "name": "Wendell Carter Jr.",
           "position": "C",
-          "status": "Day-To-Day",
+          "status": "Out",
           "detail": "Ankle — Carter accumulated 11 points (4-6 FG, 3-4 3Pt) and eight rebounds across 21 minutes during Wednesday's 130-112 loss to Cleveland.",
-          "returnDate": "2026-12-18"
+          "returnDate": "2026-12-19"
         },
         {
           "name": "Noah Penda",
@@ -754,17 +754,17 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
-          "name": "Jrue Holiday",
-          "position": "G",
-          "status": "Out",
-          "detail": "Shoulder — Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.",
-          "returnDate": "2026-12-19"
-        },
-        {
           "name": "Yang Hansen",
           "position": "C",
           "status": "Out",
-          "detail": "Ankle — Hansen (ankle) won't play in Thursday's game against the Pacers.",
+          "detail": "Ankle — Hansen (ankle) is questionable for Saturday's game against Charlotte.",
+          "returnDate": "2026-12-19"
+        },
+        {
+          "name": "Jrue Holiday",
+          "position": "G",
+          "status": "Out",
+          "detail": "Shoulder — Holiday (shoulder) is questionable for Saturday's game in Charlotte.",
           "returnDate": "2026-12-19"
         },
         {
@@ -839,18 +839,11 @@
       "name": "Toronto Raptors",
       "players": [
         {
-          "name": "Collin Murray-Boyles",
-          "position": "F",
-          "status": "Out",
-          "detail": "Lower Leg — Murray-Boyles (shin) is questionable for Friday's game against the Warriors.",
-          "returnDate": "2026-12-18"
-        },
-        {
           "name": "Jamison Battle",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Battle (back) is questionable for Friday's game against the Warriors.",
-          "returnDate": "2026-12-18"
+          "status": "Out",
+          "detail": "Back — Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports.",
+          "returnDate": "2026-12-20"
         },
         {
           "name": "Scottie Barnes",
@@ -905,11 +898,11 @@
       "name": "Washington Wizards",
       "players": [
         {
-          "name": "Alex Sarr",
-          "position": "C",
+          "name": "Anthony Davis",
+          "position": "F",
           "status": "Day-To-Day",
-          "detail": "Illness — Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.",
-          "returnDate": "2026-12-18"
+          "detail": "Back — Davis is questionable for Friday's game against the Knicks due to back spasms.",
+          "returnDate": "2026-12-20"
         },
         {
           "name": "Tristan Vukcevic",
@@ -1009,5 +1002,5 @@
       "away": "Chicago Bulls"
     }
   ],
-  "fetchedAt": 1797621801009
+  "fetchedAt": 1797635688917
 }
