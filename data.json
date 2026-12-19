@@ -92,7 +92,7 @@
           "name": "Brandon Miller",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Head — Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.",
+          "detail": "Head — Miller (concussion-like symptoms) is listed as probable for Saturday's game against the Trail Blazers.",
           "returnDate": "2026-12-19"
         },
         {
@@ -189,8 +189,8 @@
           "name": "Derrick Jones Jr.",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Not Injury Related — Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
-          "returnDate": "2026-12-19"
+          "detail": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers.",
+          "returnDate": ""
         },
         {
           "name": "Rui Hachimura",
@@ -205,13 +205,6 @@
           "status": "Out",
           "detail": "Thumb — Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
           "returnDate": "2026-12-21"
-        },
-        {
-          "name": "Kris Dunn",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Not Injury Related — Dunn (trade) is questionable for Saturday's game against the Lakers.",
-          "returnDate": "2026-12-19"
         }
       ]
     },
@@ -622,6 +615,13 @@
       "name": "Oklahoma City Thunder",
       "players": [
         {
+          "name": "Ajay Mitchell",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes.",
+          "returnDate": "2027-10-01"
+        },
+        {
           "name": "Alex Caruso",
           "position": "G",
           "status": "Day-To-Day",
@@ -633,13 +633,6 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Back — Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Ajay Mitchell",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Knee — Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes.",
           "returnDate": "2026-12-20"
         },
         {
@@ -679,7 +672,7 @@
           "name": "Wendell Carter Jr.",
           "position": "C",
           "status": "Day-To-Day",
-          "detail": "Ankle — Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle.",
+          "detail": "Ankle — Carter (ankle) is listed as questionable for Saturday's game in Atlanta.",
           "returnDate": "2026-12-19"
         },
         {
@@ -965,77 +958,29 @@
   ],
   "games": [
     {
-      "date": "2026-12-19T00:00Z",
-      "status": "Final",
+      "date": "2026-12-19T23:00Z",
+      "status": "12/19 - 6:00 PM EST",
       "home": "Charlotte Hornets",
-      "away": "Oklahoma City Thunder"
+      "away": "Portland Trail Blazers"
     },
     {
-      "date": "2026-12-19T00:00Z",
-      "status": "Final",
-      "home": "Washington Wizards",
-      "away": "New York Knicks"
-    },
-    {
-      "date": "2026-12-19T00:00Z",
-      "status": "Final",
-      "home": "Toronto Raptors",
-      "away": "Golden State Warriors"
-    },
-    {
-      "date": "2026-12-19T00:30Z",
-      "status": "Final",
-      "home": "Boston Celtics",
-      "away": "Utah Jazz"
-    },
-    {
-      "date": "2026-12-19T00:30Z",
-      "status": "Final",
-      "home": "Brooklyn Nets",
+      "date": "2026-12-20T00:00Z",
+      "status": "12/19 - 7:00 PM EST",
+      "home": "Atlanta Hawks",
       "away": "Orlando Magic"
     },
     {
-      "date": "2026-12-19T00:30Z",
-      "status": "Final",
-      "home": "Detroit Pistons",
-      "away": "Cleveland Cavaliers"
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "status": "Final",
-      "home": "Miami Heat",
-      "away": "LA Clippers"
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "status": "Final",
-      "home": "Memphis Grizzlies",
-      "away": "Houston Rockets"
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "status": "Final",
-      "home": "Milwaukee Bucks",
-      "away": "Phoenix Suns"
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "status": "Final",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Lakers"
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "status": "Final",
-      "home": "New Orleans Pelicans",
-      "away": "Sacramento Kings"
-    },
-    {
-      "date": "2026-12-19T01:00Z",
-      "status": "Final",
-      "home": "San Antonio Spurs",
+      "date": "2026-12-20T01:00Z",
+      "status": "12/19 - 8:00 PM EST",
+      "home": "Dallas Mavericks",
       "away": "Chicago Bulls"
+    },
+    {
+      "date": "2026-12-20T02:00Z",
+      "status": "12/19 - 9:00 PM EST",
+      "home": "Denver Nuggets",
+      "away": "Los Angeles Lakers"
     }
   ],
-  "fetchedAt": 1797693393995
+  "fetchedAt": 1797708410257
 }
