@@ -89,14 +89,14 @@
         {
           "name": "Noa Essengue",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Pelvis — Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
           "returnDate": "2026-12-21"
         },
         {
           "name": "Jalen Smith",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Calf — Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
           "returnDate": "2026-12-21"
         },
@@ -125,6 +125,13 @@
       "name": "Dallas Mavericks",
       "players": [
         {
+          "name": "Kyrie Irving",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+          "returnDate": "2026-12-22"
+        },
+        {
           "name": "Sergio de Larrea",
           "position": "F",
           "status": "Out",
@@ -143,13 +150,6 @@
           "position": "G",
           "status": "Out",
           "detail": "Knee — Howard (knee) has been ruled out for Saturday's game against the Bulls.",
-          "returnDate": "2026-12-22"
-        },
-        {
-          "name": "Kyrie Irving",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Irving (knee) has been ruled out for Saturday's game against the Bulls.",
           "returnDate": "2026-12-22"
         },
         {
@@ -174,7 +174,7 @@
         {
           "name": "Trevon Brazile",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Thumb — Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
           "returnDate": "2026-12-21"
         }
@@ -377,17 +377,24 @@
       "name": "Los Angeles Lakers",
       "players": [
         {
+          "name": "Adou Thiero",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Face — Thiero (face) is out for Saturday's game against the Nuggets.",
+          "returnDate": "2026-12-21"
+        },
+        {
           "name": "Matisse Thybulle",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Knee — Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
           "returnDate": "2026-12-21"
         },
         {
-          "name": "Adou Thiero",
-          "position": "F",
-          "status": "Out",
-          "detail": "Face — Thiero (face) is out for Saturday's game against the Nuggets.",
+          "name": "Luka Doncic",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Calf — Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
           "returnDate": "2026-12-21"
         },
         {
@@ -396,19 +403,19 @@
           "status": "Out",
           "detail": "Illness — James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports.",
           "returnDate": "2026-12-21"
-        },
-        {
-          "name": "Luka Doncic",
-          "position": "G",
-          "status": "Out",
-          "detail": "Calf — Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-          "returnDate": "2026-12-21"
         }
       ]
     },
     {
       "name": "Memphis Grizzlies",
       "players": [
+        {
+          "name": "Cameron Boozer",
+          "position": "F",
+          "status": "Out",
+          "detail": "Ankle — Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+          "returnDate": "2026-12-21"
+        },
         {
           "name": "Karim Lopez",
           "position": "F",
@@ -424,18 +431,11 @@
           "returnDate": "2026-12-21"
         },
         {
-          "name": "Cameron Boozer",
-          "position": "F",
-          "status": "Out",
-          "detail": "Ankle — Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-          "returnDate": "2026-12-20"
-        },
-        {
           "name": "Lawson Lovering",
           "position": "C",
           "status": "Day-To-Day",
           "detail": "Toe — Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-          "returnDate": "2026-12-19"
+          "returnDate": "2026-12-21"
         },
         {
           "name": "Ty Jerome",
@@ -461,40 +461,21 @@
       ]
     },
     {
-      "name": "Miami Heat",
-      "players": [
-        {
-          "name": "Andrew Wiggins",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Personal — Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Davion Mitchell",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Mitchell (hamstring) is probable for Sunday's game against the Kings.",
-          "returnDate": "2026-12-20"
-        }
-      ]
-    },
-    {
       "name": "Milwaukee Bucks",
       "players": [
         {
           "name": "Nate Ament",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Ament (back) is questionable for Sunday's game against Golden State.",
-          "returnDate": "2026-12-20"
+          "status": "Out",
+          "detail": "Back — Ament (back) has been ruled out for Sunday's game against Golden State.",
+          "returnDate": "2026-12-21"
         },
         {
           "name": "Caris LeVert",
           "position": "G",
-          "status": "Day-To-Day",
+          "status": "Out",
           "detail": "Knee — LeVert (knee) is questionable for Sunday's game versus the Warriors.",
-          "returnDate": "2026-12-20"
+          "returnDate": "2026-12-21"
         },
         {
           "name": "Jaime Jaquez Jr.",
@@ -678,7 +659,7 @@
         {
           "name": "Goga Bitadze",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Shoulder — Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
           "returnDate": "2026-12-21"
         },
@@ -722,6 +703,20 @@
     {
       "name": "Philadelphia 76ers",
       "players": [
+        {
+          "name": "Dominick Barlow",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Illness — Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports.",
+          "returnDate": "2026-12-21"
+        },
+        {
+          "name": "Joel Embiid",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
+          "returnDate": "2026-12-21"
+        },
         {
           "name": "Jabari Walker",
           "position": "F",
@@ -972,29 +967,65 @@
   ],
   "games": [
     {
-      "date": "2026-12-19T23:00Z",
-      "status": "Final/OT",
-      "home": "Charlotte Hornets",
-      "away": "Portland Trail Blazers"
+      "date": "2026-12-20T20:00Z",
+      "status": "12/20 - 3:00 PM EST",
+      "home": "Brooklyn Nets",
+      "away": "Washington Wizards"
     },
     {
-      "date": "2026-12-20T00:00Z",
-      "status": "Final",
+      "date": "2026-12-20T20:30Z",
+      "status": "12/20 - 3:30 PM EST",
+      "home": "Toronto Raptors",
+      "away": "Houston Rockets"
+    },
+    {
+      "date": "2026-12-20T21:00Z",
+      "status": "12/20 - 4:00 PM EST",
+      "home": "Memphis Grizzlies",
+      "away": "Phoenix Suns"
+    },
+    {
+      "date": "2026-12-20T23:00Z",
+      "status": "12/20 - 6:00 PM EST",
+      "home": "Cleveland Cavaliers",
+      "away": "Utah Jazz"
+    },
+    {
+      "date": "2026-12-20T23:00Z",
+      "status": "12/20 - 6:00 PM EST",
+      "home": "Miami Heat",
+      "away": "Sacramento Kings"
+    },
+    {
+      "date": "2026-12-21T00:00Z",
+      "status": "12/20 - 7:00 PM EST",
       "home": "Atlanta Hawks",
-      "away": "Orlando Magic"
+      "away": "Oklahoma City Thunder"
     },
     {
-      "date": "2026-12-20T01:00Z",
-      "status": "Final",
-      "home": "Dallas Mavericks",
-      "away": "Chicago Bulls"
+      "date": "2026-12-21T00:00Z",
+      "status": "12/20 - 7:00 PM EST",
+      "home": "New Orleans Pelicans",
+      "away": "San Antonio Spurs"
     },
     {
-      "date": "2026-12-20T02:00Z",
-      "status": "Final",
-      "home": "Denver Nuggets",
-      "away": "Los Angeles Lakers"
+      "date": "2026-12-21T01:00Z",
+      "status": "12/20 - 8:00 PM EST",
+      "home": "Boston Celtics",
+      "away": "Detroit Pistons"
+    },
+    {
+      "date": "2026-12-21T01:00Z",
+      "status": "12/20 - 8:00 PM EST",
+      "home": "Milwaukee Bucks",
+      "away": "Golden State Warriors"
+    },
+    {
+      "date": "2026-12-21T03:00Z",
+      "status": "12/20 - 10:00 PM EST",
+      "home": "LA Clippers",
+      "away": "Indiana Pacers"
     }
   ],
-  "fetchedAt": 1797775049128
+  "fetchedAt": 1797790101854
 }
