@@ -184,6 +184,13 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "name": "Jalen Duren",
+          "position": "C",
+          "status": "Out",
+          "detail": "Hamstring — Duren (hamstring) has been ruled out for Sunday's game against the Celtics.",
+          "returnDate": "2026-12-22"
+        },
+        {
           "name": "Javonte Green",
           "position": "G",
           "status": "Out",
@@ -195,13 +202,6 @@
           "position": "F",
           "status": "Out",
           "detail": "Ankle — Reed (ankle) is questionable to face the Celtics on Sunday.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Jalen Duren",
-          "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Duren (hamstring) is questionable for Sunday's game in Boston.",
           "returnDate": "2026-12-20"
         },
         {
@@ -227,21 +227,21 @@
           "name": "Gui Santos",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Pelvis — Santos (pelvic contusion) is listed as questionable for Sunday's game versus Milwaukee.",
+          "detail": "Pelvis — Santos (pelvis) has been upgraded to probable for Sunday's game against Milwaukee.",
           "returnDate": "2026-12-20"
+        },
+        {
+          "name": "Draymond Green",
+          "position": "F",
+          "status": "Out",
+          "detail": "Abdomen — Green (abdomen) has been ruled out for Sunday's game against the Bucks.",
+          "returnDate": "2026-12-22"
         },
         {
           "name": "De'Anthony Melton",
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Knee — Melton (knee) is listed as questionable for Sunday's game against the Bucks.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Draymond Green",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Abdomen — Green (abdomen) is questionable to face the Bucks on Sunday.",
           "returnDate": "2026-12-20"
         },
         {
@@ -277,6 +277,13 @@
     {
       "name": "Houston Rockets",
       "players": [
+        {
+          "name": "Jabari Smith Jr.",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Smith (ankle) exited Sunday's game against Toronto, Will Guillory of The Athletic reports.",
+          "returnDate": "2026-12-20"
+        },
         {
           "name": "Steven Adams",
           "position": "C",
@@ -333,21 +340,21 @@
           "name": "Yanic Konan Niederhauser",
           "position": "C",
           "status": "Out",
-          "detail": "Toe — Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers.",
+          "detail": "Toe — Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports.",
+          "returnDate": "2026-12-21"
+        },
+        {
+          "name": "Brandon Ingram",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Head — Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports.",
           "returnDate": "2026-12-20"
         },
         {
           "name": "Isaiah Jackson",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Head — Jackson (head) is listed as questionable for Sunday's game against the Pacers.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Brandon Ingram",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Head — Ingram (head) is questionable for Sunday's game against the Pacers.",
+          "detail": "Head — Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports.",
           "returnDate": "2026-12-20"
         },
         {
@@ -464,17 +471,17 @@
       "name": "Milwaukee Bucks",
       "players": [
         {
+          "name": "Caris LeVert",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — LeVert (knee) has been ruled out for Sunday's game against the Warriors.",
+          "returnDate": "2026-12-21"
+        },
+        {
           "name": "Nate Ament",
           "position": "F",
           "status": "Out",
           "detail": "Back — Ament (back) has been ruled out for Sunday's game against Golden State.",
-          "returnDate": "2026-12-21"
-        },
-        {
-          "name": "Caris LeVert",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — LeVert (knee) is questionable for Sunday's game versus the Warriors.",
           "returnDate": "2026-12-21"
         },
         {
@@ -497,6 +504,13 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "name": "Donte DiVincenzo",
+          "position": "G",
+          "status": "Out",
+          "detail": "Achilles — Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
+          "returnDate": "2027-01-03"
+        },
+        {
           "name": "Terrence Shannon Jr.",
           "position": "G",
           "status": "Out",
@@ -509,13 +523,6 @@
           "status": "Out",
           "detail": "Knee — Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
           "returnDate": "2026-12-25"
-        },
-        {
-          "name": "Donte DiVincenzo",
-          "position": "G",
-          "status": "Out",
-          "detail": "Achilles — DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
-          "returnDate": "2027-01-03"
         },
         {
           "name": "Anthony Edwards",
@@ -659,9 +666,9 @@
         {
           "name": "Goga Bitadze",
           "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Shoulder — Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
-          "returnDate": "2026-12-21"
+          "status": "Out",
+          "detail": "Pectoral — Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
+          "returnDate": "2027-10-01"
         },
         {
           "name": "Noah Penda",
@@ -704,17 +711,17 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
+          "name": "Joel Embiid",
+          "position": "C",
+          "status": "Out",
+          "detail": "Ankle — Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
+          "returnDate": "2026-12-29"
+        },
+        {
           "name": "Dominick Barlow",
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Illness — Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports.",
-          "returnDate": "2026-12-21"
-        },
-        {
-          "name": "Joel Embiid",
-          "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports.",
           "returnDate": "2026-12-21"
         },
         {
@@ -737,11 +744,11 @@
       "name": "Phoenix Suns",
       "players": [
         {
-          "name": "Luke Kennard",
-          "position": "G",
+          "name": "Dillon Brooks",
+          "position": "F",
           "status": "Out",
-          "detail": "Back — Kennard (back) is questionable to play Sunday against the Grizzlies.",
-          "returnDate": "2026-12-20"
+          "detail": "Knee — Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports.",
+          "returnDate": "2026-12-21"
         },
         {
           "name": "Koa Peat",
@@ -756,13 +763,6 @@
           "status": "Out",
           "detail": "Ankle — Gillespie (ankle) has been ruled out for Sunday's game against Memphis.",
           "returnDate": "2026-12-21"
-        },
-        {
-          "name": "Dillon Brooks",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Knee — Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies.",
-          "returnDate": "2026-12-20"
         },
         {
           "name": "Mark Williams",
@@ -855,32 +855,18 @@
       "name": "Toronto Raptors",
       "players": [
         {
-          "name": "Jamison Battle",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Battle (back) is questionable for Sunday's game versus the Rockets.",
-          "returnDate": "2026-12-20"
-        },
-        {
           "name": "Jakob Poeltl",
           "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Oblique — Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Jamal Shead",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Illness — Shead is questionable to play Saturday against the Rockets due to an illness.",
-          "returnDate": "2026-12-20"
+          "status": "Out",
+          "detail": "Oblique — Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports.",
+          "returnDate": "2026-12-22"
         },
         {
           "name": "Scottie Barnes",
           "position": "F",
           "status": "Out",
-          "detail": "Knee — Barnes (knee) is out for Sunday's tilt with the Rockets.",
-          "returnDate": "2026-12-22"
+          "detail": "Knee — Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein.",
+          "returnDate": "2026-12-28"
         },
         {
           "name": "Kawhi Leonard",
@@ -888,13 +874,6 @@
           "status": "Out",
           "detail": "Knee — Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
           "returnDate": "2027-02-26"
-        },
-        {
-          "name": "Kevin McCullar Jr.",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against the Wizards.",
-          "returnDate": "2026-12-20"
         },
         {
           "name": "Trayce Jackson-Davis",
@@ -930,16 +909,9 @@
         {
           "name": "Tre Johnson",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Knee — Johnson is questionable for Sunday's game against the Nets with a right knee contusion.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Anthony Davis",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Davis (back) is questionable for Sunday's game in Brooklyn.",
-          "returnDate": "2026-12-20"
+          "status": "Out",
+          "detail": "Knee — Johnson (knee) has been ruled out for Sunday's game against the Nets.",
+          "returnDate": "2026-12-22"
         },
         {
           "name": "Tristan Vukcevic",
@@ -968,19 +940,19 @@
   "games": [
     {
       "date": "2026-12-20T20:00Z",
-      "status": "12/20 - 3:00 PM EST",
+      "status": "10:41 - 4th",
       "home": "Brooklyn Nets",
       "away": "Washington Wizards"
     },
     {
       "date": "2026-12-20T20:30Z",
-      "status": "12/20 - 3:30 PM EST",
+      "status": "9:38 - 3rd",
       "home": "Toronto Raptors",
       "away": "Houston Rockets"
     },
     {
       "date": "2026-12-20T21:00Z",
-      "status": "12/20 - 4:00 PM EST",
+      "status": "3:04 - 2nd",
       "home": "Memphis Grizzlies",
       "away": "Phoenix Suns"
     },
@@ -1027,5 +999,5 @@
       "away": "Indiana Pacers"
     }
   ],
-  "fetchedAt": 1797790101854
+  "fetchedAt": 1797804107813
 }
