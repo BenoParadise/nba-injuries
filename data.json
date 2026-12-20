@@ -330,32 +330,32 @@
       "name": "LA Clippers",
       "players": [
         {
-          "name": "Zeke Nnaji",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Not Injury Related — Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Aaron Gordon",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Not Injury Related — Gordon, who will not suit up for Friday's game in Miami, is planning to make his Los Angeles debut Sunday against the Pacers, Tomer Azarly of ClutchPoints.com reports.",
-          "returnDate": "2026-12-21"
-        },
-        {
-          "name": "Brandon Ingram",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Head — Ingram won't return to Friday's game against the Heat after suffering a head contusion, Tomer Azarly of ClutchPoints.com reports.",
+          "name": "Yanic Konan Niederhauser",
+          "position": "C",
+          "status": "Out",
+          "detail": "Toe — Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers.",
           "returnDate": "2026-12-20"
         },
         {
           "name": "Isaiah Jackson",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Head — Jackson won't return to Friday's game against the Heat due to a head contusion, Tomer Azarly of ClutchPoints.com reports.",
+          "detail": "Head — Jackson (head) is listed as questionable for Sunday's game against the Pacers.",
           "returnDate": "2026-12-20"
+        },
+        {
+          "name": "Brandon Ingram",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Head — Ingram (head) is questionable for Sunday's game against the Pacers.",
+          "returnDate": "2026-12-20"
+        },
+        {
+          "name": "Aaron Gordon",
+          "position": "F",
+          "status": "Out",
+          "detail": "Not Injury Related — Gordon (reconditioning) is out for Sunday's game against the Pacers.",
+          "returnDate": "2026-12-21"
         },
         {
           "name": "Bradley Beal",
@@ -676,6 +676,13 @@
       "name": "Orlando Magic",
       "players": [
         {
+          "name": "Goga Bitadze",
+          "position": "C",
+          "status": "Out",
+          "detail": "Shoulder — Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
+          "returnDate": "2026-12-21"
+        },
+        {
           "name": "Noah Penda",
           "position": "F",
           "status": "Out",
@@ -966,28 +973,28 @@
   "games": [
     {
       "date": "2026-12-19T23:00Z",
-      "status": "1:50 - OT",
+      "status": "Final/OT",
       "home": "Charlotte Hornets",
       "away": "Portland Trail Blazers"
     },
     {
       "date": "2026-12-20T00:00Z",
-      "status": "7:15 - 3rd",
+      "status": "Final",
       "home": "Atlanta Hawks",
       "away": "Orlando Magic"
     },
     {
       "date": "2026-12-20T01:00Z",
-      "status": "27.7 - 1st",
+      "status": "Final",
       "home": "Dallas Mavericks",
       "away": "Chicago Bulls"
     },
     {
       "date": "2026-12-20T02:00Z",
-      "status": "12/19 - 9:00 PM EST",
+      "status": "Final",
       "home": "Denver Nuggets",
       "away": "Los Angeles Lakers"
     }
   ],
-  "fetchedAt": 1797730457000
+  "fetchedAt": 1797751499821
 }
