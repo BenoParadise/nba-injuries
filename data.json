@@ -278,16 +278,9 @@
         {
           "name": "Braden Smith",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Shoulder — Smith (shoulder) is listed as questionable for Sunday's game against the Clippers.",
-          "returnDate": "2026-12-20"
-        },
-        {
-          "name": "Johnny Furphy",
-          "position": "G",
           "status": "Out",
-          "detail": "Knee — Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers.",
-          "returnDate": "2026-12-20"
+          "detail": "Shoulder — Smith (shoulder) is listed as out for Sunday's game versus the Clippers.",
+          "returnDate": "2026-12-21"
         },
         {
           "name": "Tyrese Haliburton",
@@ -315,6 +308,13 @@
     {
       "name": "LA Clippers",
       "players": [
+        {
+          "name": "Isaiah Jackson",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Illness — Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports.",
+          "returnDate": "2026-12-21"
+        },
         {
           "name": "Yanic Konan Niederhauser",
           "position": "C",
@@ -539,7 +539,7 @@
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Knee — New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
-          "returnDate": "2026-12-20"
+          "returnDate": "2026-12-21"
         }
       ]
     },
@@ -754,6 +754,13 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
+          "name": "Jrue Holiday",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Shoulder — Holiday is questionable for Monday's game against the Nets due to left shoulder soreness.",
+          "returnDate": "2026-12-21"
+        },
+        {
           "name": "Damian Lillard",
           "position": "G",
           "status": "Out",
@@ -798,13 +805,6 @@
     {
       "name": "San Antonio Spurs",
       "players": [
-        {
-          "name": "Tobias Harris",
-          "position": "F",
-          "status": "Out",
-          "detail": "Calf — Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports.",
-          "returnDate": "2026-12-21"
-        },
         {
           "name": "Jayden Quaintance",
           "position": "F",
@@ -947,34 +947,34 @@
     },
     {
       "date": "2026-12-21T00:00Z",
-      "status": "2:57 - 3rd",
+      "status": "Final",
       "home": "Atlanta Hawks",
       "away": "Oklahoma City Thunder"
     },
     {
       "date": "2026-12-21T00:00Z",
-      "status": "4:13 - 3rd",
+      "status": "Final",
       "home": "New Orleans Pelicans",
       "away": "San Antonio Spurs"
     },
     {
       "date": "2026-12-21T01:00Z",
-      "status": "23.2 - 1st",
+      "status": "Final",
       "home": "Boston Celtics",
       "away": "Detroit Pistons"
     },
     {
       "date": "2026-12-21T01:00Z",
-      "status": "7:45 - 2nd",
+      "status": "Final",
       "home": "Milwaukee Bucks",
       "away": "Golden State Warriors"
     },
     {
       "date": "2026-12-21T03:00Z",
-      "status": "12/20 - 10:00 PM EST",
+      "status": "Final",
       "home": "LA Clippers",
       "away": "Indiana Pacers"
     }
   ],
-  "fetchedAt": 1797817433668
+  "fetchedAt": 1797840614676
 }
