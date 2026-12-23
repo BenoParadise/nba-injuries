@@ -231,6 +231,20 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "name": "Al Horford",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Back — Horford (back) is out for Tuesday's game against the Mavericks.",
+          "returnDate": "2026-12-23"
+        },
+        {
+          "name": "Stephen Curry",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Elbow — Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+          "returnDate": "2026-12-23"
+        },
+        {
           "name": "De'Anthony Melton",
           "position": "G",
           "status": "Out",
@@ -238,24 +252,10 @@
           "returnDate": "2026-12-23"
         },
         {
-          "name": "Al Horford",
-          "position": "C",
-          "status": "Out",
-          "detail": "Back — Horford (back) is out for Tuesday's game against the Mavericks.",
-          "returnDate": "2026-12-23"
-        },
-        {
           "name": "Draymond Green",
           "position": "F",
           "status": "Out",
           "detail": "Abdomen — Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
-          "returnDate": "2026-12-23"
-        },
-        {
-          "name": "Stephen Curry",
-          "position": "G",
-          "status": "Out",
-          "detail": "Elbow — Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
           "returnDate": "2026-12-23"
         },
         {
@@ -612,7 +612,7 @@
         {
           "name": "Jaylin Williams",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Back — Williams (back) is out for Tuesday's game against the Pistons.",
           "returnDate": "2026-12-23"
         },
@@ -892,7 +892,7 @@
         {
           "name": "Jakob Poeltl",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Oblique — Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
           "returnDate": "2026-12-23"
         },
@@ -985,5 +985,5 @@
       "away": "Dallas Mavericks"
     }
   ],
-  "fetchedAt": 1798013125739
+  "fetchedAt": 1798042175819
 }
