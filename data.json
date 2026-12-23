@@ -160,25 +160,11 @@
           "returnDate": "2026-12-23"
         },
         {
-          "name": "Naji Marshall",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Shoulder — Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports.",
-          "returnDate": "2026-12-22"
-        },
-        {
           "name": "Jett Howard",
           "position": "G",
           "status": "Out",
           "detail": "Knee — Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
           "returnDate": "2026-12-23"
-        },
-        {
-          "name": "Sergio de Larrea",
-          "position": "F",
-          "status": "Out",
-          "detail": "Knee — De Larrea (knee) is probable for Tuesday's game against the Warriors.",
-          "returnDate": "2026-12-22"
         },
         {
           "name": "Kyrie Irving",
@@ -245,6 +231,13 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "name": "De'Anthony Melton",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+          "returnDate": "2026-12-23"
+        },
+        {
           "name": "Al Horford",
           "position": "C",
           "status": "Out",
@@ -264,13 +257,6 @@
           "status": "Out",
           "detail": "Elbow — Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
           "returnDate": "2026-12-23"
-        },
-        {
-          "name": "De'Anthony Melton",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports.",
-          "returnDate": "2026-12-22"
         },
         {
           "name": "Moses Moody",
@@ -982,22 +968,22 @@
   "games": [
     {
       "date": "2026-12-23T00:00Z",
-      "status": "4:35 - 3rd",
+      "status": "Final",
       "home": "Washington Wizards",
       "away": "Toronto Raptors"
     },
     {
       "date": "2026-12-23T01:00Z",
-      "status": "7:58 - 2nd",
+      "status": "Final",
       "home": "Oklahoma City Thunder",
       "away": "Detroit Pistons"
     },
     {
       "date": "2026-12-23T03:30Z",
-      "status": "12/22 - 10:30 PM EST",
+      "status": "Final",
       "home": "Golden State Warriors",
       "away": "Dallas Mavericks"
     }
   ],
-  "fetchedAt": 1797990806099
+  "fetchedAt": 1798013125739
 }
