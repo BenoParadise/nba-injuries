@@ -330,6 +330,13 @@
       "name": "LA Clippers",
       "players": [
         {
+          "name": "Darius Garland",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+          "returnDate": "2026-12-26"
+        },
+        {
           "name": "Keaton Wagler",
           "position": "G",
           "status": "Out",
@@ -474,13 +481,6 @@
           "status": "Out",
           "detail": "Knee — Edwards (knee) has been ruled out for Monday's game against the Suns.",
           "returnDate": "2026-12-28"
-        },
-        {
-          "name": "Donte DiVincenzo",
-          "position": "G",
-          "status": "Out",
-          "detail": "Achilles — Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-          "returnDate": "2027-01-03"
         },
         {
           "name": "Joan Beringer",
@@ -904,95 +904,35 @@
   ],
   "games": [
     {
-      "date": "2026-12-24T00:00Z",
-      "status": "Final",
-      "home": "Atlanta Hawks",
-      "away": "Detroit Pistons"
-    },
-    {
-      "date": "2026-12-24T00:00Z",
-      "status": "Final",
-      "home": "Orlando Magic",
-      "away": "Charlotte Hornets"
-    },
-    {
-      "date": "2026-12-24T00:00Z",
-      "status": "Final",
-      "home": "Washington Wizards",
-      "away": "Cleveland Cavaliers"
-    },
-    {
-      "date": "2026-12-24T00:30Z",
-      "status": "Final/OT",
-      "home": "Boston Celtics",
-      "away": "Portland Trail Blazers"
-    },
-    {
-      "date": "2026-12-24T00:30Z",
-      "status": "Final",
-      "home": "Brooklyn Nets",
+      "date": "2026-12-25T17:00Z",
+      "status": "12/25 - 12:00 PM EST",
+      "home": "New York Knicks",
       "away": "San Antonio Spurs"
     },
     {
-      "date": "2026-12-24T00:30Z",
-      "status": "Final",
-      "home": "Miami Heat",
-      "away": "Chicago Bulls"
+      "date": "2026-12-25T19:30Z",
+      "status": "12/25 - 2:30 PM EST",
+      "home": "Boston Celtics",
+      "away": "Miami Heat"
     },
     {
-      "date": "2026-12-24T00:30Z",
-      "status": "Final",
-      "home": "New York Knicks",
-      "away": "Utah Jazz"
+      "date": "2026-12-25T22:00Z",
+      "status": "12/25 - 5:00 PM EST",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers"
     },
     {
-      "date": "2026-12-24T00:30Z",
-      "status": "Final",
-      "home": "Philadelphia 76ers",
-      "away": "Houston Rockets"
-    },
-    {
-      "date": "2026-12-24T01:00Z",
-      "status": "Final",
-      "home": "Memphis Grizzlies",
-      "away": "Toronto Raptors"
-    },
-    {
-      "date": "2026-12-24T01:00Z",
-      "status": "Final",
-      "home": "Milwaukee Bucks",
-      "away": "Minnesota Timberwolves"
-    },
-    {
-      "date": "2026-12-24T01:00Z",
-      "status": "Final",
-      "home": "New Orleans Pelicans",
+      "date": "2026-12-26T01:00Z",
+      "status": "12/25 - 8:00 PM EST",
+      "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder"
     },
     {
-      "date": "2026-12-24T02:00Z",
-      "status": "Final",
-      "home": "Phoenix Suns",
-      "away": "Indiana Pacers"
-    },
-    {
-      "date": "2026-12-24T03:00Z",
-      "status": "Final",
-      "home": "Los Angeles Lakers",
+      "date": "2026-12-26T03:30Z",
+      "status": "12/25 - 10:30 PM EST",
+      "home": "Golden State Warriors",
       "away": "Denver Nuggets"
-    },
-    {
-      "date": "2026-12-24T03:00Z",
-      "status": "Final",
-      "home": "Sacramento Kings",
-      "away": "Dallas Mavericks"
-    },
-    {
-      "date": "2026-12-24T03:30Z",
-      "status": "Final",
-      "home": "LA Clippers",
-      "away": "Golden State Warriors"
     }
   ],
-  "fetchedAt": 1798105262969
+  "fetchedAt": 1798131418744
 }
