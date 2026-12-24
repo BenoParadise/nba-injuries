@@ -54,8 +54,8 @@
           "name": "Amari Williams",
           "position": "F",
           "status": "Out",
-          "detail": "Teeth — Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports.",
-          "returnDate": "2026-12-25"
+          "detail": "Teeth — Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
+          "returnDate": "2026-12-28"
         }
       ]
     },
@@ -469,18 +469,18 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
-          "name": "Terrence Shannon Jr.",
-          "position": "G",
-          "status": "Out",
-          "detail": "Wrist — Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
-          "returnDate": "2026-12-25"
-        },
-        {
           "name": "Anthony Edwards",
           "position": "G",
           "status": "Out",
-          "detail": "Knee — Edwards (knee) has been ruled out for Monday's game against the Suns.",
-          "returnDate": "2026-12-28"
+          "detail": "Knee — Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+          "returnDate": "2027-01-18"
+        },
+        {
+          "name": "Terrence Shannon Jr.",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Wrist — Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report.",
+          "returnDate": "2026-12-25"
         },
         {
           "name": "Joan Beringer",
@@ -546,7 +546,7 @@
           "position": "G",
           "status": "Out",
           "detail": "Foot — Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
-          "returnDate": "2026-12-25"
+          "returnDate": "2026-12-27"
         }
       ]
     },
@@ -565,7 +565,7 @@
           "position": "G",
           "status": "Out",
           "detail": "Ankle — Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today.",
-          "returnDate": "2026-12-25"
+          "returnDate": "2026-12-27"
         },
         {
           "name": "Ajay Mitchell",
@@ -664,7 +664,7 @@
         {
           "name": "LeBron James",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Back — James (back) won't play in Wednesday's game against the Rockets.",
           "returnDate": "2026-12-25"
         },
@@ -934,5 +934,5 @@
       "away": "Denver Nuggets"
     }
   ],
-  "fetchedAt": 1798131418744
+  "fetchedAt": 1798148891436
 }
