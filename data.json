@@ -214,6 +214,13 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "name": "Rui Hachimura",
+          "position": "F",
+          "status": "Out",
+          "detail": "Illness — Hachimura (illness) has been ruled out for Friday's game against the Warriors.",
+          "returnDate": "2026-12-27"
+        },
+        {
           "name": "Spencer Jones",
           "position": "F",
           "status": "Out",
@@ -497,6 +504,13 @@
       "name": "Minnesota Timberwolves",
       "players": [
         {
+          "name": "Jonathan Kuminga",
+          "position": "F",
+          "status": "Out",
+          "detail": "Foot — Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+          "returnDate": "2026-12-27"
+        },
+        {
           "name": "Donte DiVincenzo",
           "position": "G",
           "status": "Out",
@@ -523,13 +537,6 @@
           "status": "Out",
           "detail": "Knee — Beringer (knee) has been ruled out for Friday's game against Oklahoma City.",
           "returnDate": "2026-12-27"
-        },
-        {
-          "name": "Jonathan Kuminga",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Foot — Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder.",
-          "returnDate": "2026-12-25"
         },
         {
           "name": "Anthony Edwards",
@@ -702,20 +709,6 @@
           "status": "Out",
           "detail": "Ankle — Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
           "returnDate": "2026-12-29"
-        },
-        {
-          "name": "Adem Bona",
-          "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — Bona (hamstring) is probable for Friday's game against the Lakers.",
-          "returnDate": "2026-12-25"
-        },
-        {
-          "name": "LeBron James",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — James (back) is probable for Friday's game against the Lakers.",
-          "returnDate": "2026-12-25"
         },
         {
           "name": "Ariel Hukporti",
@@ -947,13 +940,13 @@
   "games": [
     {
       "date": "2026-12-25T17:00Z",
-      "status": "12/25 - 12:00 PM EST",
+      "status": "Final",
       "home": "New York Knicks",
       "away": "San Antonio Spurs"
     },
     {
       "date": "2026-12-25T19:30Z",
-      "status": "12/25 - 2:30 PM EST",
+      "status": "6:37 - 4th",
       "home": "Boston Celtics",
       "away": "Miami Heat"
     },
@@ -976,5 +969,5 @@
       "away": "Denver Nuggets"
     }
   ],
-  "fetchedAt": 1798217819621
+  "fetchedAt": 1798235315407
 }
