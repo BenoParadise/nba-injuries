@@ -75,6 +75,13 @@
       "name": "Charlotte Hornets",
       "players": [
         {
+          "name": "Moussa Diabate",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Concussion — Diabate (concussion) is out for Wednesday's game against the Magic.",
+          "returnDate": "2026-12-26"
+        },
+        {
           "name": "Coby White",
           "position": "G",
           "status": "Day-To-Day",
@@ -86,13 +93,6 @@
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Knee — Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
-          "returnDate": "2026-12-26"
-        },
-        {
-          "name": "Moussa Diabate",
-          "position": "F",
-          "status": "Out",
-          "detail": "Concussion — Diabate (concussion) is out for Wednesday's game against the Magic.",
           "returnDate": "2026-12-26"
         },
         {
@@ -108,17 +108,17 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "name": "Patrick Williams",
+          "name": "Noa Essengue",
           "position": "F",
-          "status": "Out",
-          "detail": "Hamstring — Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+          "status": "Day-To-Day",
+          "detail": "Hip — Essengue (hip) has been ruled out for Wednesday's game at Miami.",
           "returnDate": "2026-12-26"
         },
         {
-          "name": "Noa Essengue",
+          "name": "Patrick Williams",
           "position": "F",
-          "status": "Out",
-          "detail": "Hip — Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+          "status": "Day-To-Day",
+          "detail": "Hamstring — Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
           "returnDate": "2026-12-26"
         },
         {
@@ -160,24 +160,24 @@
       "name": "Dallas Mavericks",
       "players": [
         {
-          "name": "Tarik Biberovic",
+          "name": "Tobi Lawal",
           "position": "F",
-          "status": "Out",
-          "detail": "Heel — Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
           "returnDate": "2026-12-26"
         },
         {
           "name": "Naji Marshall",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Shoulder — Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
           "returnDate": "2026-12-26"
         },
         {
-          "name": "Tobi Lawal",
+          "name": "Tarik Biberovic",
           "position": "F",
           "status": "Out",
-          "detail": "Ankle — Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+          "detail": "Heel — Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
           "returnDate": "2026-12-26"
         },
         {
@@ -327,7 +327,7 @@
         {
           "name": "Braden Smith",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
           "returnDate": "2026-12-26"
         },
@@ -358,24 +358,24 @@
       "name": "LA Clippers",
       "players": [
         {
-          "name": "Darius Garland",
-          "position": "G",
+          "name": "Isaiah Jackson",
+          "position": "F",
           "status": "Day-To-Day",
-          "detail": "Ankle — Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+          "detail": "Illness — Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
           "returnDate": "2026-12-26"
         },
         {
           "name": "Keaton Wagler",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Groin — Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
           "returnDate": "2026-12-26"
         },
         {
-          "name": "Isaiah Jackson",
-          "position": "F",
-          "status": "Out",
-          "detail": "Illness — Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+          "name": "Darius Garland",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
           "returnDate": "2026-12-26"
         },
         {
@@ -546,7 +546,7 @@
         {
           "name": "Zion Williamson",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Personal — Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
           "returnDate": "2026-12-26"
         },
@@ -582,13 +582,6 @@
           "status": "Out",
           "detail": "Calf — Shamet (calf) won't play Friday against the Spurs.",
           "returnDate": "2026-12-27"
-        },
-        {
-          "name": "Jordan Clarkson",
-          "position": "G",
-          "status": "Out",
-          "detail": "Foot — Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-          "returnDate": "2026-12-25"
         },
         {
           "name": "Mohamed Diawara",
@@ -652,7 +645,7 @@
         {
           "name": "Jase Richardson",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Concussion — Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
           "returnDate": "2026-12-26"
         },
@@ -704,6 +697,13 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
+          "name": "Joel Embiid",
+          "position": "C",
+          "status": "Out",
+          "detail": "Ankle — Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+          "returnDate": "2026-12-29"
+        },
+        {
           "name": "Adem Bona",
           "position": "C",
           "status": "Day-To-Day",
@@ -716,13 +716,6 @@
           "status": "Day-To-Day",
           "detail": "Back — James (back) is probable for Friday's game against the Lakers.",
           "returnDate": "2026-12-25"
-        },
-        {
-          "name": "Joel Embiid",
-          "position": "C",
-          "status": "Out",
-          "detail": "Ankle — Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
-          "returnDate": "2026-12-29"
         },
         {
           "name": "Ariel Hukporti",
@@ -772,7 +765,7 @@
         {
           "name": "Ja Morant",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Nose — Morant (nose) is out for Wednesday's game against the Celtics.",
           "returnDate": "2026-12-26"
         },
@@ -864,7 +857,7 @@
         {
           "name": "Jamison Battle",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Ankle — Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
           "returnDate": "2026-12-26"
         },
@@ -923,7 +916,7 @@
         {
           "name": "Anthony Davis",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Back — Davis (back) has been ruled out for Wednesday's game against Cleveland.",
           "returnDate": "2026-12-26"
         },
@@ -983,5 +976,5 @@
       "away": "Denver Nuggets"
     }
   ],
-  "fetchedAt": 1798191771829
+  "fetchedAt": 1798217819621
 }
