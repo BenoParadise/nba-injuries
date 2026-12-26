@@ -75,18 +75,18 @@
       "name": "Charlotte Hornets",
       "players": [
         {
+          "name": "Coby White",
+          "position": "G",
+          "status": "Out",
+          "detail": "Groin — White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+          "returnDate": "2026-12-29"
+        },
+        {
           "name": "Grayson Allen",
           "position": "G",
           "status": "Out",
           "detail": "Knee — Allen (knee) has been ruled out for Saturday's game at Atlanta.",
           "returnDate": "2026-12-27"
-        },
-        {
-          "name": "Coby White",
-          "position": "G",
-          "status": "Out",
-          "detail": "Groin — White (groin) has been ruled out for Saturday's game against the Hawks.",
-          "returnDate": "2026-12-29"
         },
         {
           "name": "Moussa Diabate",
@@ -247,17 +247,17 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "name": "Cade Cunningham",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
+          "returnDate": "2027-01-10"
+        },
+        {
           "name": "Jalen Duren",
           "position": "C",
           "status": "Out",
           "detail": "Hamstring — Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
-          "returnDate": "2026-12-27"
-        },
-        {
-          "name": "Cade Cunningham",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
           "returnDate": "2026-12-27"
         },
         {
@@ -436,32 +436,39 @@
       "name": "Milwaukee Bucks",
       "players": [
         {
-          "name": "Nate Ament",
+          "name": "Kyle Kuzma",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.",
-          "returnDate": "2026-12-27"
-        },
-        {
-          "name": "Tyler Herro",
-          "position": "G",
           "status": "Out",
-          "detail": "Back — Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves.",
-          "returnDate": "2026-12-27"
+          "detail": "Abdomen — Kuzma (abdomen) has been ruled out for Sunday's game against the Magic.",
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Caris LeVert",
           "position": "G",
           "status": "Out",
-          "detail": "Knee — LeVert (knee) has been ruled out for Wednesday's game against Minnesota.",
+          "detail": "Knee — LeVert (knee) is probable for Sunday's game against Orlando.",
+          "returnDate": "2026-12-27"
+        },
+        {
+          "name": "Ousmane Dieng",
+          "position": "F",
+          "status": "Out",
+          "detail": "Finger — Dieng (finger) won't play in Sunday's game against the Magic.",
+          "returnDate": "2026-12-29"
+        },
+        {
+          "name": "Kel'el Ware",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Hamstring — Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
           "returnDate": "2026-12-27"
         },
         {
           "name": "Jaime Jaquez Jr.",
           "position": "F",
           "status": "Out",
-          "detail": "Ankle — Jaquez (ankle) is out for Wednesday's game against Minnesota.",
-          "returnDate": "2026-12-27"
+          "detail": "Ankle — Jaquez (ankle) has been ruled out for Sunday's game against the Magic.",
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Myles Turner",
@@ -523,25 +530,25 @@
       "name": "New York Knicks",
       "players": [
         {
-          "name": "Miles McBride",
-          "position": "G",
+          "name": "Mohamed Diawara",
+          "position": "F",
           "status": "Out",
-          "detail": "Groin — McBride (groin) won't play in Friday's game against the Spurs.",
-          "returnDate": "2026-12-27"
+          "detail": "Calf — Diawara (calf) has been ruled out for Sunday's game against the Nets.",
+          "returnDate": "2026-12-30"
         },
         {
           "name": "Landry Shamet",
           "position": "G",
           "status": "Out",
-          "detail": "Calf — Shamet (calf) won't play Friday against the Spurs.",
+          "detail": "Calf — Shamet (calf) is listed as questionable for Sunday's game against the Nets.",
           "returnDate": "2026-12-27"
         },
         {
-          "name": "Mohamed Diawara",
-          "position": "F",
+          "name": "Miles McBride",
+          "position": "G",
           "status": "Out",
-          "detail": "Calf — Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
-          "returnDate": "2026-12-27"
+          "detail": "Groin — McBride (groin) has been ruled out for Sunday's game against Brooklyn.",
+          "returnDate": "2026-12-30"
         }
       ]
     },
@@ -730,9 +737,9 @@
         {
           "name": "Leaky Black",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Black (ankle) is listed as out for Wednesday's game against Dallas.",
-          "returnDate": "2026-12-27"
+          "status": "Out",
+          "detail": "Ankle — Black (ankle) won't play in Sunday's game against the Jazz.",
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Keegan Murray",
@@ -753,6 +760,13 @@
     {
       "name": "San Antonio Spurs",
       "players": [
+        {
+          "name": "Victor Wembanyama",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports.",
+          "returnDate": "2026-12-27"
+        },
         {
           "name": "Maliq Brown",
           "position": "F",
@@ -789,9 +803,9 @@
         {
           "name": "Jamison Battle",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Battle (ankle) is considered questionable for Saturday's game against the Magic.",
-          "returnDate": "2026-12-26"
+          "status": "Out",
+          "detail": "Ankle — Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
+          "returnDate": "2026-12-28"
         },
         {
           "name": "Jakob Poeltl",
@@ -827,32 +841,25 @@
       "name": "Utah Jazz",
       "players": [
         {
-          "name": "Lauri Markkanen",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Calf — Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
-          "returnDate": "2026-12-26"
-        },
-        {
           "name": "Jusuf Nurkic",
           "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Foot — Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
-          "returnDate": "2026-12-26"
+          "status": "Out",
+          "detail": "Foot — Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
+          "returnDate": "2026-12-27"
         },
         {
           "name": "Josh Green",
           "position": "G",
           "status": "Out",
-          "detail": "Ankle — Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+          "detail": "Ankle — Green (ankle) was cleared to return to practice Saturday.",
           "returnDate": "2026-12-30"
         },
         {
           "name": "Darryn Peterson",
           "position": "G",
           "status": "Out",
-          "detail": "Groin — Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-          "returnDate": "2026-12-30"
+          "detail": "Groin — Peterson (adductor) will be re-evaluated in one week.",
+          "returnDate": "2027-01-04"
         }
       ]
     },
@@ -862,14 +869,14 @@
         {
           "name": "Kyshawn George",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Groin — George (groin) has been ruled out for Saturday's game against Portland.",
           "returnDate": "2026-12-27"
         },
         {
           "name": "Anthony Davis",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Back — Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
           "returnDate": "2026-12-27"
         },
@@ -900,25 +907,25 @@
   "games": [
     {
       "date": "2026-12-26T18:00Z",
-      "status": "3:14 - 3rd",
+      "status": "Final",
       "home": "Washington Wizards",
       "away": "Portland Trail Blazers"
     },
     {
       "date": "2026-12-26T20:30Z",
-      "status": "12/26 - 3:30 PM EST",
+      "status": "Final",
       "home": "Atlanta Hawks",
       "away": "Charlotte Hornets"
     },
     {
       "date": "2026-12-26T22:00Z",
-      "status": "12/26 - 5:00 PM EST",
+      "status": "Halftime",
       "home": "Utah Jazz",
       "away": "Indiana Pacers"
     },
     {
       "date": "2026-12-26T23:00Z",
-      "status": "12/26 - 6:00 PM EST",
+      "status": "8:40 - 1st",
       "home": "Brooklyn Nets",
       "away": "New Orleans Pelicans"
     },
@@ -947,5 +954,5 @@
       "away": "Memphis Grizzlies"
     }
   ],
-  "fetchedAt": 1798314588704
+  "fetchedAt": 1798326932484
 }
