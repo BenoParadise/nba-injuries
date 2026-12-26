@@ -75,24 +75,24 @@
       "name": "Charlotte Hornets",
       "players": [
         {
-          "name": "Moussa Diabate",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Concussion — Diabate (concussion) is out for Wednesday's game against the Magic.",
-          "returnDate": "2026-12-26"
-        },
-        {
           "name": "Coby White",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Groin — White won't return to Wednesday's game against the Magic due to a left groin injury.",
-          "returnDate": "2026-12-26"
+          "status": "Out",
+          "detail": "Groin — White (groin) has been ruled out for Saturday's game against the Hawks.",
+          "returnDate": "2026-12-27"
+        },
+        {
+          "name": "Moussa Diabate",
+          "position": "F",
+          "status": "Out",
+          "detail": "Concussion — Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
+          "returnDate": "2026-12-27"
         },
         {
           "name": "Grayson Allen",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Knee — Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes.",
+          "detail": "Knee — Allen (knee) is listed as questionable for Saturday's game against the Hawks.",
           "returnDate": "2026-12-26"
         },
         {
@@ -108,31 +108,31 @@
       "name": "Chicago Bulls",
       "players": [
         {
-          "name": "Noa Essengue",
+          "name": "Caleb Wilson",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Hip — Essengue (hip) has been ruled out for Wednesday's game at Miami.",
+          "status": "Out",
+          "detail": "Hand — Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
           "returnDate": "2026-12-26"
         },
         {
           "name": "Patrick Williams",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Hamstring — Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
-          "returnDate": "2026-12-26"
-        },
-        {
-          "name": "Caleb Wilson",
-          "position": "F",
-          "status": "Out",
-          "detail": "Hand — Wilson (hand) has been ruled out for Wednesday's game against Miami.",
+          "detail": "Hamstring — Williams (hamstring) is listed as questionable for Saturday's game against Detroit.",
           "returnDate": "2026-12-26"
         },
         {
           "name": "Jalen Smith",
           "position": "F",
           "status": "Out",
-          "detail": "Calf — Smith (left calf strain) is out for Wednesday's game against the Heat.",
+          "detail": "Calf — Smith (calf) has been ruled out for Saturday's game against the Pistons.",
+          "returnDate": "2026-12-29"
+        },
+        {
+          "name": "Noa Essengue",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Hip — Essengue (hip) is questionable for Saturday's game against the Pistons.",
           "returnDate": "2026-12-26"
         }
       ]
@@ -163,22 +163,29 @@
           "name": "Tobi Lawal",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Ankle — Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
-          "returnDate": "2026-12-26"
-        },
-        {
-          "name": "Naji Marshall",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Shoulder — Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+          "detail": "Ankle — Lawal (ankle) is questionable for Saturday's game against the Suns.",
           "returnDate": "2026-12-26"
         },
         {
           "name": "Tarik Biberovic",
           "position": "F",
           "status": "Out",
-          "detail": "Heel — Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+          "detail": "Heel — Biberovic (heel) is questionable for Saturday's game against Phoenix.",
           "returnDate": "2026-12-26"
+        },
+        {
+          "name": "Naji Marshall",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Shoulder — Marshall (shoulder) is questionable for Saturday's game against the Suns.",
+          "returnDate": "2026-12-26"
+        },
+        {
+          "name": "Kyrie Irving",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — Irving (knee) has been ruled out for Saturday's game against the Suns.",
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Jett Howard",
@@ -186,13 +193,6 @@
           "status": "Out",
           "detail": "Knee — Howard (knee) has been ruled out for Wednesday's game against the Kings.",
           "returnDate": "2026-12-29"
-        },
-        {
-          "name": "Kyrie Irving",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports.",
-          "returnDate": "2026-12-26"
         },
         {
           "name": "Dereck Lively II",
@@ -250,8 +250,8 @@
           "name": "Jalen Duren",
           "position": "C",
           "status": "Out",
-          "detail": "Hamstring — Duren (right hamstring injury management) is out for Wednesday's game against the Hawks.",
-          "returnDate": "2026-12-26"
+          "detail": "Hamstring — Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
+          "returnDate": "2026-12-27"
         },
         {
           "name": "Cade Cunningham",
@@ -365,25 +365,18 @@
       "name": "LA Clippers",
       "players": [
         {
-          "name": "Isaiah Jackson",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Illness — Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-          "returnDate": "2026-12-26"
-        },
-        {
-          "name": "Keaton Wagler",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Groin — Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-          "returnDate": "2026-12-26"
-        },
-        {
           "name": "Darius Garland",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
-          "returnDate": "2026-12-26"
+          "status": "Out",
+          "detail": "Ankle — Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+          "returnDate": "2026-12-27"
+        },
+        {
+          "name": "Isaiah Jackson",
+          "position": "F",
+          "status": "Out",
+          "detail": "Illness — Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
+          "returnDate": "2026-12-27"
         },
         {
           "name": "Bradley Beal",
@@ -420,8 +413,8 @@
           "name": "Quinten Post",
           "position": "C",
           "status": "Out",
-          "detail": "Ankle — Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
-          "returnDate": "2026-12-26"
+          "detail": "Ankle — Post (ankle) is listed as out for Saturday's game versus the Clippers.",
+          "returnDate": "2026-12-27"
         },
         {
           "name": "Karim Lopez",
@@ -511,13 +504,6 @@
           "returnDate": "2026-12-27"
         },
         {
-          "name": "Donte DiVincenzo",
-          "position": "G",
-          "status": "Out",
-          "detail": "Achilles — DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City.",
-          "returnDate": "2026-12-25"
-        },
-        {
           "name": "Terrence Shannon Jr.",
           "position": "G",
           "status": "Out",
@@ -551,25 +537,18 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
-          "name": "Zion Williamson",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Personal — Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-          "returnDate": "2026-12-26"
-        },
-        {
           "name": "Karlo Matkovic",
           "position": "F",
           "status": "Out",
-          "detail": "Achilles — Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder.",
+          "detail": "Achilles — Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
           "returnDate": "2026-12-26"
         },
         {
           "name": "Bennedict Mathurin",
           "position": "G",
           "status": "Out",
-          "detail": "Foot — Mathurin (foot) won't play in Sunday's game versus San Antonio.",
-          "returnDate": "2026-12-28"
+          "detail": "Foot — Mathurin (foot) is questionable for Saturday's game against the Nets.",
+          "returnDate": "2026-12-26"
         }
       ]
     },
@@ -653,7 +632,7 @@
           "name": "Jase Richardson",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Concussion — Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
+          "detail": "Concussion — Richardson (concussion) is questionable for Saturday's game against the Raptors.",
           "returnDate": "2026-12-26"
         },
         {
@@ -723,6 +702,13 @@
       "name": "Phoenix Suns",
       "players": [
         {
+          "name": "Collin Gillespie",
+          "position": "G",
+          "status": "Out",
+          "detail": "Ankle — Gillespie (ankle) is questionable for Saturday's game against the Mavericks.",
+          "returnDate": "2026-12-26"
+        },
+        {
           "name": "Dillon Brooks",
           "position": "F",
           "status": "Out",
@@ -737,13 +723,6 @@
           "returnDate": "2026-12-30"
         },
         {
-          "name": "Collin Gillespie",
-          "position": "G",
-          "status": "Out",
-          "detail": "Ankle — Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports.",
-          "returnDate": "2026-12-26"
-        },
-        {
           "name": "Mark Williams",
           "position": "C",
           "status": "Out",
@@ -755,13 +734,6 @@
     {
       "name": "Portland Trail Blazers",
       "players": [
-        {
-          "name": "Ja Morant",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Nose — Morant (nose) is out for Wednesday's game against the Celtics.",
-          "returnDate": "2026-12-26"
-        },
         {
           "name": "Damian Lillard",
           "position": "G",
@@ -851,14 +823,14 @@
           "name": "Jamison Battle",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Ankle — Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
+          "detail": "Ankle — Battle (ankle) is considered questionable for Saturday's game against the Magic.",
           "returnDate": "2026-12-26"
         },
         {
           "name": "Jakob Poeltl",
           "position": "C",
           "status": "Out",
-          "detail": "Oblique — Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports.",
+          "detail": "Oblique — Poeltl (oblique) is questionable for Saturday's game against Orlando.",
           "returnDate": "2026-12-26"
         },
         {
@@ -888,6 +860,20 @@
       "name": "Utah Jazz",
       "players": [
         {
+          "name": "Lauri Markkanen",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Calf — Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
+          "returnDate": "2026-12-26"
+        },
+        {
+          "name": "Jusuf Nurkic",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Foot — Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
+          "returnDate": "2026-12-26"
+        },
+        {
           "name": "Josh Green",
           "position": "G",
           "status": "Out",
@@ -910,7 +896,14 @@
           "name": "Anthony Davis",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Back — Davis (back) has been ruled out for Wednesday's game against Cleveland.",
+          "detail": "Back — Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.",
+          "returnDate": "2026-12-26"
+        },
+        {
+          "name": "Kyshawn George",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Groin — George (groin) is questionable for Saturday's game against Portland.",
           "returnDate": "2026-12-26"
         },
         {
@@ -918,7 +911,7 @@
           "position": "F",
           "status": "Out",
           "detail": "Hip — Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
-          "returnDate": "2026-12-26"
+          "returnDate": "2026-12-27"
         },
         {
           "name": "Justin Champagnie",
@@ -946,19 +939,19 @@
     },
     {
       "date": "2026-12-25T19:30Z",
-      "status": "6:37 - 4th",
+      "status": "Final",
       "home": "Boston Celtics",
       "away": "Miami Heat"
     },
     {
       "date": "2026-12-25T22:00Z",
-      "status": "12/25 - 5:00 PM EST",
+      "status": "Final",
       "home": "Los Angeles Lakers",
       "away": "Philadelphia 76ers"
     },
     {
       "date": "2026-12-26T01:00Z",
-      "status": "12/25 - 8:00 PM EST",
+      "status": "5:36 - 2nd",
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder"
     },
@@ -969,5 +962,5 @@
       "away": "Denver Nuggets"
     }
   ],
-  "fetchedAt": 1798235315407
+  "fetchedAt": 1798250195563
 }
