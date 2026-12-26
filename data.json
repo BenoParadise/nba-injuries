@@ -280,20 +280,6 @@
           "returnDate": "2026-12-27"
         },
         {
-          "name": "Draymond Green",
-          "position": "F",
-          "status": "Out",
-          "detail": "Abdomen — Green (abdomen) is probable for Friday's game against the Nuggets.",
-          "returnDate": "2026-12-25"
-        },
-        {
-          "name": "Stephen Curry",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Elbow — Curry (elbow) is questionable for Friday's game against Denver.",
-          "returnDate": "2026-12-25"
-        },
-        {
           "name": "Moses Moody",
           "position": "G",
           "status": "Out",
@@ -331,13 +317,6 @@
     {
       "name": "Indiana Pacers",
       "players": [
-        {
-          "name": "Braden Smith",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Illness — Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-          "returnDate": "2026-12-26"
-        },
         {
           "name": "Tyrese Haliburton",
           "position": "G",
@@ -499,21 +478,28 @@
         {
           "name": "Jonathan Kuminga",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Foot — Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
+          "returnDate": "2026-12-27"
+        },
+        {
+          "name": "Jaylen Clark",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Hamstring — Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
           "returnDate": "2026-12-27"
         },
         {
           "name": "Terrence Shannon Jr.",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Wrist — Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
           "returnDate": "2026-12-27"
         },
         {
           "name": "Bones Hyland",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Ankle — Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
           "returnDate": "2026-12-27"
         },
@@ -951,16 +937,16 @@
     },
     {
       "date": "2026-12-26T01:00Z",
-      "status": "5:36 - 2nd",
+      "status": "Final",
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder"
     },
     {
       "date": "2026-12-26T03:30Z",
-      "status": "12/25 - 10:30 PM EST",
+      "status": "Final",
       "home": "Golden State Warriors",
       "away": "Denver Nuggets"
     }
   ],
-  "fetchedAt": 1798250195563
+  "fetchedAt": 1798272280330
 }
