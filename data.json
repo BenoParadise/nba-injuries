@@ -55,18 +55,6 @@
       ]
     },
     {
-      "name": "Boston Celtics",
-      "players": [
-        {
-          "name": "Amari Williams",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Teeth — Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.",
-          "returnDate": "2026-12-28"
-        }
-      ]
-    },
-    {
       "name": "Brooklyn Nets",
       "players": [
         {
@@ -193,6 +181,13 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "name": "Rui Hachimura",
+          "position": "F",
+          "status": "Out",
+          "detail": "Illness — Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports.",
+          "returnDate": "2026-12-28"
+        },
+        {
           "name": "Spencer Jones",
           "position": "F",
           "status": "Out",
@@ -207,13 +202,6 @@
           "returnDate": "2026-12-28"
         },
         {
-          "name": "Rui Hachimura",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Illness — Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers.",
-          "returnDate": "2026-12-27"
-        },
-        {
           "name": "DeMar DeRozan",
           "position": "G",
           "status": "Out",
@@ -226,18 +214,18 @@
       "name": "Detroit Pistons",
       "players": [
         {
+          "name": "Tolu Smith",
+          "position": "F",
+          "status": "Out",
+          "detail": "Knee — Smith (knee) has been ruled out for Sunday's game against Portland.",
+          "returnDate": "2026-12-30"
+        },
+        {
           "name": "Taurean Prince",
           "position": "F",
           "status": "Out",
           "detail": "Knee — Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
           "returnDate": "2027-01-05"
-        },
-        {
-          "name": "Tolu Smith",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Knee — Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
-          "returnDate": "2026-12-27"
         },
         {
           "name": "John Collins",
@@ -273,13 +261,6 @@
           "returnDate": "2026-12-28"
         },
         {
-          "name": "Stephen Curry",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Elbow — Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management.",
-          "returnDate": "2026-12-27"
-        },
-        {
           "name": "Moses Moody",
           "position": "G",
           "status": "Out",
@@ -306,18 +287,11 @@
       "name": "Indiana Pacers",
       "players": [
         {
-          "name": "T.J. McConnell",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hamstring — McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets.",
-          "returnDate": "2026-12-27"
-        },
-        {
           "name": "Johnny Furphy",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Knee — Furphy (knee) is listed as questionable for Sunday's game against the Nuggets.",
-          "returnDate": "2026-12-27"
+          "status": "Out",
+          "detail": "Knee — Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports.",
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Aaron Nesmith",
@@ -362,9 +336,9 @@
         {
           "name": "Baba Miller",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Foot — Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports.",
-          "returnDate": "2026-12-27"
+          "status": "Out",
+          "detail": "Foot — Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports.",
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Isaiah Jackson",
@@ -409,16 +383,16 @@
         {
           "name": "Cameron Carr",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hip — Carr (hip) is listed as questionable for Sunday's game against the Grizzlies.",
-          "returnDate": "2026-12-27"
+          "status": "Out",
+          "detail": "Hip — Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Luka Doncic",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Quadriceps — Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis.",
-          "returnDate": "2026-12-27"
+          "status": "Out",
+          "detail": "Quadriceps — Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
+          "returnDate": "2026-12-29"
         }
       ]
     },
@@ -426,11 +400,11 @@
       "name": "Memphis Grizzlies",
       "players": [
         {
-          "name": "Scotty Pippen Jr.",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Back — Pippen (back) is listed as questionable for Sunday's game against the Lakers.",
-          "returnDate": "2026-12-27"
+          "name": "Kris Murray",
+          "position": "F",
+          "status": "Out",
+          "detail": "Back — Murray (back) is out for Sunday's game against the Lakers.",
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Quinten Post",
@@ -438,13 +412,6 @@
           "status": "Out",
           "detail": "Ankle — Post (ankle) has been ruled out for Sunday's game against the Lakers.",
           "returnDate": "2026-12-29"
-        },
-        {
-          "name": "Kris Murray",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Murray (back) is listed as questionable for Sunday's game against the Lakers.",
-          "returnDate": "2026-12-27"
         },
         {
           "name": "Karim Lopez",
@@ -541,13 +508,6 @@
           "returnDate": "2026-12-28"
         },
         {
-          "name": "Jonathan Kuminga",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Foot — Kuminga (foot) is questionable for Sunday's game against Golden State.",
-          "returnDate": "2026-12-27"
-        },
-        {
           "name": "Jaylen Clark",
           "position": "G",
           "status": "Out",
@@ -595,8 +555,22 @@
         {
           "name": "Isaiah Hartenstein",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Back — Hartenstein (back) has been ruled out for Sunday's game against the Rockets.",
+          "returnDate": "2026-12-29"
+        },
+        {
+          "name": "Shai Gilgeous-Alexander",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
+          "returnDate": "2026-12-29"
+        },
+        {
+          "name": "Alex Caruso",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
           "returnDate": "2026-12-29"
         },
         {
@@ -604,20 +578,6 @@
           "position": "F",
           "status": "Out",
           "detail": "Illness — Williams (illness) won't play in Sunday's game against the Rockets.",
-          "returnDate": "2026-12-29"
-        },
-        {
-          "name": "Alex Caruso",
-          "position": "G",
-          "status": "Out",
-          "detail": "Ankle — Caruso is out for Sunday's game against the Rockets due to left ankle soreness.",
-          "returnDate": "2026-12-29"
-        },
-        {
-          "name": "Shai Gilgeous-Alexander",
-          "position": "G",
-          "status": "Out",
-          "detail": "Ankle — Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets.",
           "returnDate": "2026-12-29"
         },
         {
@@ -666,13 +626,6 @@
           "status": "Out",
           "detail": "Concussion — Richardson (concussion) has been ruled out for Sunday's game against the Bucks.",
           "returnDate": "2026-12-29"
-        },
-        {
-          "name": "Kevin Porter Jr.",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Hip — Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
-          "returnDate": "2026-12-27"
         },
         {
           "name": "Franz Wagner",
@@ -727,13 +680,6 @@
           "status": "Out",
           "detail": "Back — James (back) has been ruled out for Sunday's game against the Clippers.",
           "returnDate": "2026-12-29"
-        },
-        {
-          "name": "Joel Embiid",
-          "position": "C",
-          "status": "Out",
-          "detail": "Ankle — Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
-          "returnDate": "2026-12-27"
         },
         {
           "name": "Ariel Hukporti",
@@ -840,13 +786,6 @@
           "returnDate": "2026-12-29"
         },
         {
-          "name": "Stephon Castle",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Biceps — Castle (biceps) is listed as questionable for Sunday's game against the Hawks.",
-          "returnDate": "2026-12-27"
-        },
-        {
           "name": "Victor Wembanyama",
           "position": "F",
           "status": "Out",
@@ -920,6 +859,13 @@
       "name": "Utah Jazz",
       "players": [
         {
+          "name": "Josh Okogie",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Back — Okogie will not return to Sunday's game against the Kings due to a back injury.",
+          "returnDate": "2026-12-30"
+        },
+        {
           "name": "Jusuf Nurkic",
           "position": "C",
           "status": "Out",
@@ -946,18 +892,18 @@
       "name": "Washington Wizards",
       "players": [
         {
+          "name": "Will Riley",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Head — Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports.",
+          "returnDate": "2026-12-30"
+        },
+        {
           "name": "Tristan Vukcevic",
           "position": "F",
           "status": "Out",
           "detail": "Hip — Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
           "returnDate": "2027-01-05"
-        },
-        {
-          "name": "Will Riley",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Head — Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
-          "returnDate": "2026-12-27"
         },
         {
           "name": "Kyshawn George",
@@ -986,61 +932,61 @@
   "games": [
     {
       "date": "2026-12-27T20:30Z",
-      "status": "Halftime",
+      "status": "Final",
       "home": "Houston Rockets",
       "away": "Oklahoma City Thunder"
     },
     {
       "date": "2026-12-27T23:00Z",
-      "status": "12/27 - 6:00 PM EST",
+      "status": "Final",
       "home": "Cleveland Cavaliers",
       "away": "Washington Wizards"
     },
     {
       "date": "2026-12-27T23:00Z",
-      "status": "12/27 - 6:00 PM EST",
+      "status": "Final",
       "home": "Miami Heat",
       "away": "Charlotte Hornets"
     },
     {
       "date": "2026-12-27T23:00Z",
-      "status": "12/27 - 6:00 PM EST",
+      "status": "Final",
       "home": "New York Knicks",
       "away": "Brooklyn Nets"
     },
     {
       "date": "2026-12-27T23:00Z",
-      "status": "12/27 - 6:00 PM EST",
+      "status": "Final",
       "home": "Orlando Magic",
       "away": "Milwaukee Bucks"
     },
     {
       "date": "2026-12-27T23:00Z",
-      "status": "12/27 - 6:00 PM EST",
+      "status": "Final",
       "home": "Sacramento Kings",
       "away": "Utah Jazz"
     },
     {
       "date": "2026-12-28T00:00Z",
-      "status": "12/27 - 7:00 PM EST",
+      "status": "3:36 - 3rd",
       "home": "Detroit Pistons",
       "away": "Portland Trail Blazers"
     },
     {
       "date": "2026-12-28T00:00Z",
-      "status": "12/27 - 7:00 PM EST",
+      "status": "9:30 - 4th",
       "home": "San Antonio Spurs",
       "away": "Atlanta Hawks"
     },
     {
       "date": "2026-12-28T01:00Z",
-      "status": "12/27 - 8:00 PM EST",
+      "status": "8:00 - 2nd",
       "home": "Denver Nuggets",
       "away": "Indiana Pacers"
     },
     {
       "date": "2026-12-28T01:30Z",
-      "status": "12/27 - 8:30 PM EST",
+      "status": "7:35 - 1st",
       "home": "Golden State Warriors",
       "away": "Minnesota Timberwolves"
     },
@@ -1057,5 +1003,5 @@
       "away": "Memphis Grizzlies"
     }
   ],
-  "fetchedAt": 1798407850967
+  "fetchedAt": 1798422678340
 }
