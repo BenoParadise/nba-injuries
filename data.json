@@ -254,11 +254,32 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "name": "Draymond Green",
+          "position": "F",
+          "status": "Out",
+          "detail": "Rest — Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+          "returnDate": "2026-12-30"
+        },
+        {
           "name": "De'Anthony Melton",
           "position": "G",
           "status": "Out",
-          "detail": "Knee — Melton (knee) has been ruled out for Sunday's game against the Timberwolves.",
-          "returnDate": "2026-12-28"
+          "detail": "Knee — Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
+          "returnDate": "2026-12-30"
+        },
+        {
+          "name": "Al Horford",
+          "position": "C",
+          "status": "Out",
+          "detail": "Rest — Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+          "returnDate": "2026-12-30"
+        },
+        {
+          "name": "Stephen Curry",
+          "position": "G",
+          "status": "Out",
+          "detail": "Knee — Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports.",
+          "returnDate": "2026-12-30"
         },
         {
           "name": "Moses Moody",
@@ -425,7 +446,7 @@
           "position": "C",
           "status": "Day-To-Day",
           "detail": "Toe — Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-          "returnDate": "2026-12-27"
+          "returnDate": "2026-12-28"
         },
         {
           "name": "Ty Jerome",
@@ -486,6 +507,13 @@
     {
       "name": "Minnesota Timberwolves",
       "players": [
+        {
+          "name": "Jonathan Kuminga",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Shoulder — Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury.",
+          "returnDate": "2026-12-28"
+        },
         {
           "name": "Terrence Shannon Jr.",
           "position": "G",
@@ -720,6 +748,13 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
+          "name": "Donovan Clingan",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Clingan will not return to Sunday's game against the Pistons due to a right ankle injury.",
+          "returnDate": "2026-12-29"
+        },
+        {
           "name": "Robert Williams III",
           "position": "C",
           "status": "Out",
@@ -797,7 +832,7 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Lower Leg — Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-          "returnDate": "2026-12-27"
+          "returnDate": "2026-12-29"
         },
         {
           "name": "Jayden Quaintance",
@@ -968,40 +1003,40 @@
     },
     {
       "date": "2026-12-28T00:00Z",
-      "status": "3:36 - 3rd",
+      "status": "Final",
       "home": "Detroit Pistons",
       "away": "Portland Trail Blazers"
     },
     {
       "date": "2026-12-28T00:00Z",
-      "status": "9:30 - 4th",
+      "status": "Final",
       "home": "San Antonio Spurs",
       "away": "Atlanta Hawks"
     },
     {
       "date": "2026-12-28T01:00Z",
-      "status": "8:00 - 2nd",
+      "status": "Final",
       "home": "Denver Nuggets",
       "away": "Indiana Pacers"
     },
     {
       "date": "2026-12-28T01:30Z",
-      "status": "7:35 - 1st",
+      "status": "Final",
       "home": "Golden State Warriors",
       "away": "Minnesota Timberwolves"
     },
     {
       "date": "2026-12-28T02:00Z",
-      "status": "12/27 - 9:00 PM EST",
+      "status": "Final",
       "home": "LA Clippers",
       "away": "Philadelphia 76ers"
     },
     {
       "date": "2026-12-28T02:00Z",
-      "status": "12/27 - 9:00 PM EST",
+      "status": "Final",
       "home": "Los Angeles Lakers",
       "away": "Memphis Grizzlies"
     }
   ],
-  "fetchedAt": 1798422678340
+  "fetchedAt": 1798448722784
 }
