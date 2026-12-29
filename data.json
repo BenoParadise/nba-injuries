@@ -181,6 +181,13 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "name": "Derrick Jones Jr.",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Groin — Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
+          "returnDate": "2026-12-31"
+        },
+        {
           "name": "Rui Hachimura",
           "position": "F",
           "status": "Out",
@@ -246,6 +253,13 @@
     {
       "name": "Golden State Warriors",
       "players": [
+        {
+          "name": "Will Richard",
+          "position": "G",
+          "status": "Out",
+          "detail": "Back — Richard won't return to Monday's game against the Suns due to lower back soreness.",
+          "returnDate": "2026-12-30"
+        },
         {
           "name": "Stephen Curry",
           "position": "G",
@@ -425,7 +439,7 @@
           "position": "C",
           "status": "Day-To-Day",
           "detail": "Toe — Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-          "returnDate": "2026-12-28"
+          "returnDate": "2026-12-30"
         },
         {
           "name": "Ty Jerome",
@@ -917,22 +931,22 @@
     },
     {
       "date": "2026-12-29T01:00Z",
-      "status": "7:04 - 4th",
+      "status": "Final",
       "home": "Boston Celtics",
       "away": "Cleveland Cavaliers"
     },
     {
       "date": "2026-12-29T02:00Z",
-      "status": "Halftime",
+      "status": "Final",
       "home": "Phoenix Suns",
       "away": "Golden State Warriors"
     },
     {
       "date": "2026-12-29T03:30Z",
-      "status": "12/28 - 10:30 PM EST",
+      "status": "Final",
       "home": "Denver Nuggets",
       "away": "Minnesota Timberwolves"
     }
   ],
-  "fetchedAt": 1798514489352
+  "fetchedAt": 1798545172024
 }
