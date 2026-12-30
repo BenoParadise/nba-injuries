@@ -274,8 +274,8 @@
           "name": "Tari Eason",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Thigh — Eason (thigh) is questionable for Tuesday's game against the Lakers.",
-          "returnDate": "2026-12-29"
+          "detail": "Thigh — Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
+          "returnDate": "2026-12-30"
         }
       ]
     },
@@ -335,16 +335,9 @@
       "name": "Los Angeles Lakers",
       "players": [
         {
-          "name": "Luka Doncic",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Quadriceps — Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.",
-          "returnDate": "2026-12-29"
-        },
-        {
           "name": "Cameron Carr",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Hip — Carr (hip) is out for Tuesday's game against the Rockets.",
           "returnDate": "2026-12-31"
         }
@@ -410,8 +403,15 @@
         {
           "name": "Ryan Rollins",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Back — Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder.",
+          "returnDate": "2026-12-31"
+        },
+        {
+          "name": "Kyle Kuzma",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Abdomen — Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
           "returnDate": "2026-12-31"
         },
         {
@@ -420,13 +420,6 @@
           "status": "Out",
           "detail": "Ankle — Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder.",
           "returnDate": "2027-01-05"
-        },
-        {
-          "name": "Kyle Kuzma",
-          "position": "F",
-          "status": "Out",
-          "detail": "Abdomen — Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder.",
-          "returnDate": "2026-12-31"
         },
         {
           "name": "Myles Turner",
@@ -629,23 +622,9 @@
         {
           "name": "Jaylen Brown",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Hamstring — Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
           "returnDate": "2026-12-30"
-        },
-        {
-          "name": "Joel Embiid",
-          "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
-          "returnDate": "2026-12-29"
-        },
-        {
-          "name": "LeBron James",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — James (back) is listed as questionable for Tuesday's game against the Kings.",
-          "returnDate": "2026-12-29"
         },
         {
           "name": "Ariel Hukporti",
@@ -686,13 +665,6 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
-          "name": "Donovan Clingan",
-          "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.",
-          "returnDate": "2026-12-29"
-        },
-        {
           "name": "Vit Krejci",
           "position": "G",
           "status": "Out",
@@ -711,6 +683,13 @@
     {
       "name": "Sacramento Kings",
       "players": [
+        {
+          "name": "Gabe Vincent",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports.",
+          "returnDate": "2026-12-31"
+        },
         {
           "name": "Leaky Black",
           "position": "F",
@@ -898,58 +877,58 @@
   "games": [
     {
       "date": "2026-12-30T00:00Z",
-      "status": "1:27 - 2nd",
+      "status": "Final",
       "home": "Atlanta Hawks",
       "away": "Chicago Bulls"
     },
     {
       "date": "2026-12-30T00:00Z",
-      "status": "5:34 - 2nd",
+      "status": "Final",
       "home": "Charlotte Hornets",
       "away": "Orlando Magic"
     },
     {
       "date": "2026-12-30T00:00Z",
-      "status": "2:03 - 2nd",
+      "status": "Final",
       "home": "Indiana Pacers",
       "away": "LA Clippers"
     },
     {
       "date": "2026-12-30T01:00Z",
-      "status": "12/29 - 8:00 PM EST",
+      "status": "Final",
       "home": "Dallas Mavericks",
       "away": "Miami Heat"
     },
     {
       "date": "2026-12-30T01:00Z",
-      "status": "12/29 - 8:00 PM EST",
+      "status": "Final",
       "home": "Memphis Grizzlies",
       "away": "San Antonio Spurs"
     },
     {
       "date": "2026-12-30T01:00Z",
-      "status": "12/29 - 8:00 PM EST",
+      "status": "Final",
       "home": "Oklahoma City Thunder",
       "away": "Milwaukee Bucks"
     },
     {
       "date": "2026-12-30T03:00Z",
-      "status": "12/29 - 10:00 PM EST",
+      "status": "Final",
       "home": "Portland Trail Blazers",
       "away": "Brooklyn Nets"
     },
     {
       "date": "2026-12-30T03:00Z",
-      "status": "12/29 - 10:00 PM EST",
+      "status": "Final",
       "home": "Sacramento Kings",
       "away": "Philadelphia 76ers"
     },
     {
       "date": "2026-12-30T03:30Z",
-      "status": "12/29 - 10:30 PM EST",
+      "status": "Final",
       "home": "Los Angeles Lakers",
       "away": "Houston Rockets"
     }
   ],
-  "fetchedAt": 1798592507880
+  "fetchedAt": 1798620659477
 }
