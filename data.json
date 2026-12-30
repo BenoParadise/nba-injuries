@@ -118,6 +118,13 @@
       "name": "Dallas Mavericks",
       "players": [
         {
+          "name": "Cooper Flagg",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Arm — Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+          "returnDate": "2027-01-01"
+        },
+        {
           "name": "Tobi Lawal",
           "position": "F",
           "status": "Out",
@@ -190,6 +197,13 @@
     {
       "name": "Detroit Pistons",
       "players": [
+        {
+          "name": "Ugonna Onyenso",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Knee — Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+          "returnDate": "2026-12-31"
+        },
         {
           "name": "Tolu Smith",
           "position": "F",
@@ -349,7 +363,7 @@
         {
           "name": "Kris Murray",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Back — Murray (back) has been ruled out for Tuesday's game against the Spurs.",
           "returnDate": "2027-01-03"
         },
@@ -511,7 +525,7 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Hamstring — Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
-          "returnDate": "2026-12-29"
+          "returnDate": "2027-01-01"
         },
         {
           "name": "Mohamed Diawara",
@@ -573,6 +587,13 @@
       "name": "Orlando Magic",
       "players": [
         {
+          "name": "Noah Penda",
+          "position": "F",
+          "status": "Out",
+          "detail": "Hamstring — Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
+          "returnDate": "2027-01-12"
+        },
+        {
           "name": "Jonathan Isaac",
           "position": "F",
           "status": "Out",
@@ -599,13 +620,6 @@
           "status": "Out",
           "detail": "Pectoral — Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",
           "returnDate": "2027-10-01"
-        },
-        {
-          "name": "Noah Penda",
-          "position": "F",
-          "status": "Out",
-          "detail": "Hamstring — Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
-          "returnDate": "2027-01-12"
         },
         {
           "name": "Izaiyah Nelson",
@@ -665,6 +679,13 @@
       "name": "Portland Trail Blazers",
       "players": [
         {
+          "name": "Chris Youngblood",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
+          "returnDate": "2026-12-31"
+        },
+        {
           "name": "Vit Krejci",
           "position": "G",
           "status": "Out",
@@ -721,7 +742,7 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Lower Leg — Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-          "returnDate": "2026-12-29"
+          "returnDate": "2026-12-31"
         },
         {
           "name": "Jayden Quaintance",
@@ -816,6 +837,13 @@
       "name": "Washington Wizards",
       "players": [
         {
+          "name": "Felix Okpara",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Foot — Okpara (illness) is available for Friday's game against Toronto.",
+          "returnDate": "2026-12-30"
+        },
+        {
           "name": "Kyshawn George",
           "position": "F",
           "status": "Day-To-Day",
@@ -876,59 +904,41 @@
   ],
   "games": [
     {
-      "date": "2026-12-30T00:00Z",
-      "status": "Final",
-      "home": "Atlanta Hawks",
-      "away": "Chicago Bulls"
+      "date": "2026-12-31T00:00Z",
+      "status": "12/30 - 7:00 PM EST",
+      "home": "Detroit Pistons",
+      "away": "New Orleans Pelicans"
     },
     {
-      "date": "2026-12-30T00:00Z",
-      "status": "Final",
-      "home": "Charlotte Hornets",
-      "away": "Orlando Magic"
+      "date": "2026-12-31T00:30Z",
+      "status": "12/30 - 7:30 PM EST",
+      "home": "Toronto Raptors",
+      "away": "Washington Wizards"
     },
     {
-      "date": "2026-12-30T00:00Z",
-      "status": "Final",
-      "home": "Indiana Pacers",
-      "away": "LA Clippers"
+      "date": "2026-12-31T01:00Z",
+      "status": "12/30 - 8:00 PM EST",
+      "home": "Chicago Bulls",
+      "away": "Boston Celtics"
     },
     {
-      "date": "2026-12-30T01:00Z",
-      "status": "Final",
-      "home": "Dallas Mavericks",
-      "away": "Miami Heat"
-    },
-    {
-      "date": "2026-12-30T01:00Z",
-      "status": "Final",
-      "home": "Memphis Grizzlies",
-      "away": "San Antonio Spurs"
-    },
-    {
-      "date": "2026-12-30T01:00Z",
-      "status": "Final",
-      "home": "Oklahoma City Thunder",
-      "away": "Milwaukee Bucks"
-    },
-    {
-      "date": "2026-12-30T03:00Z",
-      "status": "Final",
-      "home": "Portland Trail Blazers",
-      "away": "Brooklyn Nets"
-    },
-    {
-      "date": "2026-12-30T03:00Z",
-      "status": "Final",
-      "home": "Sacramento Kings",
+      "date": "2026-12-31T02:00Z",
+      "status": "12/30 - 9:00 PM EST",
+      "home": "Phoenix Suns",
       "away": "Philadelphia 76ers"
     },
     {
-      "date": "2026-12-30T03:30Z",
-      "status": "Final",
-      "home": "Los Angeles Lakers",
+      "date": "2026-12-31T02:00Z",
+      "status": "12/30 - 9:00 PM EST",
+      "home": "Utah Jazz",
+      "away": "New York Knicks"
+    },
+    {
+      "date": "2026-12-31T03:00Z",
+      "status": "12/30 - 10:00 PM EST",
+      "home": "Golden State Warriors",
       "away": "Houston Rockets"
     }
   ],
-  "fetchedAt": 1798620659477
+  "fetchedAt": 1798648988434
 }
