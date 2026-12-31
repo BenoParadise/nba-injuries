@@ -46,7 +46,7 @@
         {
           "name": "Devin Carter",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Wrist — Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
           "returnDate": "2027-01-01"
         }
@@ -231,17 +231,31 @@
       "name": "Golden State Warriors",
       "players": [
         {
+          "name": "Gary Payton II",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — Payton (knee) is out for Wednesday's game against the Rockets.",
+          "returnDate": "2027-01-02"
+        },
+        {
+          "name": "Anthony Davis",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Not Injury Related — Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
+          "returnDate": "2027-01-02"
+        },
+        {
           "name": "Stephen Curry",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Knee — Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
           "returnDate": "2027-01-02"
         },
         {
-          "name": "Gary Payton II",
+          "name": "Brandin Podziemski",
           "position": "G",
-          "status": "Out",
-          "detail": "Knee — Payton (knee) is out for Wednesday's game against the Rockets.",
+          "status": "Day-To-Day",
+          "detail": "Hip — Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.",
           "returnDate": "2027-01-02"
         },
         {
@@ -249,13 +263,6 @@
           "position": "G",
           "status": "Out",
           "detail": "Knee — Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
-          "returnDate": "2027-01-02"
-        },
-        {
-          "name": "Anthony Davis",
-          "position": "F",
-          "status": "Out",
-          "detail": "Not Injury Related — Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
           "returnDate": "2027-01-02"
         },
         {
@@ -271,23 +278,23 @@
       "name": "Houston Rockets",
       "players": [
         {
-          "name": "Tari Eason",
-          "position": "F",
-          "status": "Out",
-          "detail": "Thigh — Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
+          "name": "Fred VanVleet",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Knee — VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
           "returnDate": "2027-01-01"
         },
         {
-          "name": "Fred VanVleet",
-          "position": "G",
-          "status": "Out",
-          "detail": "Knee — VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
+          "name": "Tari Eason",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Thigh — Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports.",
           "returnDate": "2027-01-01"
         },
         {
           "name": "Kevin Durant",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Rest — Durant (rest) is out for Wednesday's game against the Warriors.",
           "returnDate": "2027-01-01"
         },
@@ -407,7 +414,7 @@
           "position": "C",
           "status": "Day-To-Day",
           "detail": "Toe — Lovering will come off the bench in Tuesday's tilt with the 76ers.",
-          "returnDate": "2026-12-30"
+          "returnDate": "2027-01-02"
         },
         {
           "name": "Ty Jerome",
@@ -518,14 +525,14 @@
         {
           "name": "Michael Porter Jr.",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
           "returnDate": "2026-12-31"
         },
         {
           "name": "Saddiq Bey",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Bey (illness) has been ruled out for Wednesday's game against Detroit.",
           "returnDate": "2026-12-31"
         }
@@ -648,17 +655,24 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
-          "name": "Joel Embiid",
-          "position": "C",
-          "status": "Out",
-          "detail": "Ankle — Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+          "name": "VJ Edgecombe",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Back — Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix.",
           "returnDate": "2027-01-01"
         },
         {
           "name": "LeBron James",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Back — James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+          "returnDate": "2027-01-01"
+        },
+        {
+          "name": "Joel Embiid",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
           "returnDate": "2027-01-01"
         },
         {
@@ -801,7 +815,7 @@
         {
           "name": "Immanuel Quickley",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Finger — Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports.",
           "returnDate": "2027-01-01"
         },
@@ -834,7 +848,7 @@
         {
           "name": "Jaxson Hayes",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Knee — Hayes (knee) has been ruled out for Wednesday's game against the Knicks.",
           "returnDate": "2027-01-01"
         },
@@ -865,18 +879,18 @@
       "name": "Washington Wizards",
       "players": [
         {
+          "name": "Will Riley",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Head — Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+          "returnDate": "2027-01-01"
+        },
+        {
           "name": "Draymond Green",
           "position": "PF",
           "status": "Out",
           "detail": "Not Injury Related — Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
           "returnDate": "2027-01-05"
-        },
-        {
-          "name": "Will Riley",
-          "position": "G",
-          "status": "Out",
-          "detail": "Head — Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
-          "returnDate": "2027-01-01"
         },
         {
           "name": "Kyshawn George",
@@ -945,28 +959,28 @@
     },
     {
       "date": "2026-12-31T01:00Z",
-      "status": "3:23 - 4th",
+      "status": "Final",
       "home": "Chicago Bulls",
       "away": "Boston Celtics"
     },
     {
       "date": "2026-12-31T02:00Z",
-      "status": "Halftime",
+      "status": "Final",
       "home": "Phoenix Suns",
       "away": "Philadelphia 76ers"
     },
     {
       "date": "2026-12-31T02:00Z",
-      "status": "Halftime",
+      "status": "Final",
       "home": "Utah Jazz",
       "away": "New York Knicks"
     },
     {
       "date": "2026-12-31T03:00Z",
-      "status": "8:44 - 1st",
+      "status": "Final",
       "home": "Golden State Warriors",
       "away": "Houston Rockets"
     }
   ],
-  "fetchedAt": 1798687015327
+  "fetchedAt": 1798717633198
 }
