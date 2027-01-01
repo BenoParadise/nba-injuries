@@ -134,6 +134,13 @@
       "name": "Cleveland Cavaliers",
       "players": [
         {
+          "name": "Ernest Udeh Jr.",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Personal",
+          "returnDate": "2027-01-02"
+        },
+        {
           "name": "Jaylon Tyson",
           "position": "G",
           "status": "Out",
@@ -251,7 +258,7 @@
           "position": "C",
           "status": "Day-To-Day",
           "detail": "Knee — Onyenso agreed to a two-way contract with the Pistons on Thursday.",
-          "returnDate": "2026-12-31"
+          "returnDate": "2027-01-02"
         },
         {
           "name": "John Collins",
@@ -294,13 +301,6 @@
           "returnDate": "2027-01-02"
         },
         {
-          "name": "Anthony Davis",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Not Injury Related — Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
-          "returnDate": "2027-01-02"
-        },
-        {
           "name": "Stephen Curry",
           "position": "G",
           "status": "Day-To-Day",
@@ -326,6 +326,13 @@
     {
       "name": "Houston Rockets",
       "players": [
+        {
+          "name": "Marcus Smart",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Illness — Smart is questionable for Friday's game against the Mavericks due to an illness.",
+          "returnDate": "2027-01-01"
+        },
         {
           "name": "Tari Eason",
           "position": "F",
@@ -786,7 +793,7 @@
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Ankle — Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
-          "returnDate": "2026-12-31"
+          "returnDate": "2027-01-06"
         },
         {
           "name": "Vit Krejci",
@@ -841,6 +848,27 @@
       "name": "San Antonio Spurs",
       "players": [
         {
+          "name": "Julian Champagnie",
+          "position": "F",
+          "status": "Out",
+          "detail": "Rest — Champagnie is out for Friday's game against the Wizards due to rest.",
+          "returnDate": "2027-01-03"
+        },
+        {
+          "name": "Keldon Johnson",
+          "position": "F",
+          "status": "Out",
+          "detail": "Hamstring — Johnson (hamstring) is out for Friday's game against the Wizards.",
+          "returnDate": "2027-01-06"
+        },
+        {
+          "name": "Stephon Castle",
+          "position": "G",
+          "status": "Out",
+          "detail": "Rest — Castle is out for Friday's game against the Wizards due to rest.",
+          "returnDate": "2027-01-03"
+        },
+        {
           "name": "Jayden Quaintance",
           "position": "F",
           "status": "Out",
@@ -848,18 +876,11 @@
           "returnDate": "2027-01-07"
         },
         {
-          "name": "Keldon Johnson",
-          "position": "F",
-          "status": "Out",
-          "detail": "Hamstring — Johnson (hamstring) won't play Thursday against the Hornets.",
-          "returnDate": "2027-01-06"
-        },
-        {
           "name": "Maliq Brown",
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Lower Leg — Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-          "returnDate": "2026-12-31"
+          "returnDate": "2027-01-03"
         },
         {
           "name": "De'Aaron Fox",
@@ -1035,59 +1056,41 @@
   ],
   "games": [
     {
-      "date": "2026-12-31T18:00Z",
-      "status": "Final",
-      "home": "Charlotte Hornets",
+      "date": "2027-01-01T22:00Z",
+      "status": "1/1 - 5:00 PM EST",
+      "home": "Washington Wizards",
       "away": "San Antonio Spurs"
     },
     {
-      "date": "2026-12-31T20:00Z",
-      "status": "Final",
-      "home": "Atlanta Hawks",
-      "away": "Milwaukee Bucks"
-    },
-    {
-      "date": "2026-12-31T20:00Z",
-      "status": "Final",
-      "home": "Cleveland Cavaliers",
-      "away": "LA Clippers"
-    },
-    {
-      "date": "2026-12-31T20:00Z",
-      "status": "Final",
-      "home": "Indiana Pacers",
+      "date": "2027-01-02T00:30Z",
+      "status": "1/1 - 7:30 PM EST",
+      "home": "Detroit Pistons",
       "away": "Orlando Magic"
     },
     {
-      "date": "2026-12-31T21:00Z",
-      "status": "Final",
-      "home": "Minnesota Timberwolves",
-      "away": "Denver Nuggets"
+      "date": "2027-01-02T00:30Z",
+      "status": "1/1 - 7:30 PM EST",
+      "home": "Toronto Raptors",
+      "away": "LA Clippers"
     },
     {
-      "date": "2026-12-31T23:00Z",
-      "status": "Final",
-      "home": "Sacramento Kings",
-      "away": "Brooklyn Nets"
+      "date": "2027-01-02T01:00Z",
+      "status": "1/1 - 8:00 PM EST",
+      "home": "Milwaukee Bucks",
+      "away": "Philadelphia 76ers"
     },
     {
-      "date": "2027-01-01T01:00Z",
-      "status": "Final",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers"
+      "date": "2027-01-02T01:30Z",
+      "status": "1/1 - 8:30 PM EST",
+      "home": "Houston Rockets",
+      "away": "Dallas Mavericks"
     },
     {
-      "date": "2027-01-01T01:00Z",
-      "status": "Final",
-      "home": "Oklahoma City Thunder",
-      "away": "Miami Heat"
-    },
-    {
-      "date": "2027-01-01T02:00Z",
-      "status": "Final",
-      "home": "Phoenix Suns",
-      "away": "New York Knicks"
+      "date": "2027-01-02T02:30Z",
+      "status": "1/1 - 9:30 PM EST",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics"
     }
   ],
-  "fetchedAt": 1798794254070
+  "fetchedAt": 1798825853385
 }
