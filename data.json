@@ -214,17 +214,17 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "name": "Derrick Jones Jr.",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Groin — Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+          "returnDate": "2027-01-02"
+        },
+        {
           "name": "Rui Hachimura",
           "position": "F",
           "status": "Out",
           "detail": "Illness — Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
-          "returnDate": "2027-01-02"
-        },
-        {
-          "name": "Derrick Jones Jr.",
-          "position": "F",
-          "status": "Out",
-          "detail": "Groin — Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
           "returnDate": "2027-01-02"
         },
         {
@@ -473,7 +473,7 @@
         {
           "name": "Tim Hardaway Jr.",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
           "returnDate": "2027-01-02"
         }
@@ -563,24 +563,24 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
-          "name": "Herbert Jones",
+          "name": "Zion Williamson",
           "position": "F",
-          "status": "Out",
-          "detail": "Ankle — Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
+          "status": "Day-To-Day",
+          "detail": "Back — Williamson (lower back pain) is out for Thursday's game against the Lakers.",
           "returnDate": "2027-01-02"
         },
         {
           "name": "Michael Porter Jr.",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Porter (illness) has been ruled out for Thursday's game against the Lakers.",
           "returnDate": "2027-01-02"
         },
         {
-          "name": "Zion Williamson",
+          "name": "Herbert Jones",
           "position": "F",
-          "status": "Out",
-          "detail": "Back — Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
           "returnDate": "2027-01-02"
         }
       ]
@@ -589,17 +589,24 @@
       "name": "New York Knicks",
       "players": [
         {
+          "name": "OG Anunoby",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Toe — Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+          "returnDate": "2027-01-02"
+        },
+        {
           "name": "Landry Shamet",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Calf — Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
           "returnDate": "2027-01-02"
         },
         {
-          "name": "OG Anunoby",
-          "position": "F",
-          "status": "Out",
-          "detail": "Toe — Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
+          "name": "Jordan Clarkson",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Foot — Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
           "returnDate": "2027-01-02"
         },
         {
@@ -745,8 +752,8 @@
           "name": "Dejounte Murray",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Illness — Murray (illness) is listed as questionable for Thursday's game versus the Knicks.",
-          "returnDate": "2026-12-31"
+          "detail": "Illness — Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
+          "returnDate": "2027-01-02"
         },
         {
           "name": "Koa Peat",
@@ -801,16 +808,9 @@
       "name": "Sacramento Kings",
       "players": [
         {
-          "name": "Domantas Sabonis",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Face — Sabonis racked up five points (2-10 FG, 1-2 FT), 11 rebounds and two assists over 20 minutes during Tuesday's 128-85 loss to the 76ers.",
-          "returnDate": "2026-12-31"
-        },
-        {
           "name": "De'Andre Hunter",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Hip — Hunter (right hip soreness) is out for Thursday's game against the Nets.",
           "returnDate": "2027-01-02"
         },
@@ -1066,28 +1066,28 @@
     },
     {
       "date": "2026-12-31T23:00Z",
-      "status": "9:05 - 4th",
+      "status": "Final",
       "home": "Sacramento Kings",
       "away": "Brooklyn Nets"
     },
     {
       "date": "2027-01-01T01:00Z",
-      "status": "12/31 - 8:00 PM EST",
+      "status": "Final",
       "home": "New Orleans Pelicans",
       "away": "Los Angeles Lakers"
     },
     {
       "date": "2027-01-01T01:00Z",
-      "status": "12/31 - 8:00 PM EST",
+      "status": "Final",
       "home": "Oklahoma City Thunder",
       "away": "Miami Heat"
     },
     {
       "date": "2027-01-01T02:00Z",
-      "status": "12/31 - 9:00 PM EST",
+      "status": "Final",
       "home": "Phoenix Suns",
       "away": "New York Knicks"
     }
   ],
-  "fetchedAt": 1798765385079
+  "fetchedAt": 1798794254070
 }
