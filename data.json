@@ -4,6 +4,13 @@
       "name": "Atlanta Hawks",
       "players": [
         {
+          "name": "Corey Kispert",
+          "position": "F",
+          "status": "Out",
+          "detail": "Personal — Kispert (personal) has been ruled out for Saturday's game against Dallas.",
+          "returnDate": "2027-01-04"
+        },
+        {
           "name": "Jock Landale",
           "position": "C",
           "status": "Out",
@@ -96,6 +103,13 @@
       "name": "Charlotte Hornets",
       "players": [
         {
+          "name": "Ryan Kalkbrenner",
+          "position": "C",
+          "status": "Out",
+          "detail": "Thigh — Kalkbrenner (thigh) has been ruled out for Saturday's game against the Cavaliers.",
+          "returnDate": "2027-01-03"
+        },
+        {
           "name": "Kon Knueppel",
           "position": "G",
           "status": "Out",
@@ -114,6 +128,13 @@
     {
       "name": "Chicago Bulls",
       "players": [
+        {
+          "name": "Dailyn Swain",
+          "position": "G",
+          "status": "Out",
+          "detail": "Ankle — Swain was recalled from the G League's Windy City Bulls on Saturday.",
+          "returnDate": "2027-01-04"
+        },
         {
           "name": "Josh Giddey",
           "position": "G",
@@ -141,18 +162,18 @@
       "name": "Cleveland Cavaliers",
       "players": [
         {
-          "name": "Jaylon Tyson",
-          "position": "G",
+          "name": "Jarrett Allen",
+          "position": "C",
           "status": "Out",
-          "detail": "Ankle — Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.",
+          "detail": "Knee — Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.",
           "returnDate": "2027-01-02"
         },
         {
-          "name": "Jarrett Allen",
-          "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Knee — Allen (right knee injury management) is questionable for Saturday's game against the Hornets.",
-          "returnDate": "2027-01-02"
+          "name": "Craig Porter Jr.",
+          "position": "G",
+          "status": "Out",
+          "detail": "Illness — Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports.",
+          "returnDate": "2027-01-03"
         },
         {
           "name": "Ernest Udeh Jr.",
@@ -393,17 +414,17 @@
       "name": "LA Clippers",
       "players": [
         {
+          "name": "Jalen Pickett",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Calf — Pickett (calf) closed with 11 points (4-6 FG, 3-4 3Pt) in 12 minutes during Friday's 130-95 loss to the Raptors.",
+          "returnDate": "2027-01-03"
+        },
+        {
           "name": "Baba Miller",
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Foot — Miller (foot) is out for Friday's game against Toronto.",
-          "returnDate": "2027-01-03"
-        },
-        {
-          "name": "Jalen Pickett",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Calf — Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
           "returnDate": "2027-01-03"
         },
         {
@@ -602,39 +623,6 @@
       ]
     },
     {
-      "name": "New Orleans Pelicans",
-      "players": [
-        {
-          "name": "Herbert Jones",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Jones (ankle) is listed as questionable for Saturday's game against the Heat.",
-          "returnDate": "2027-01-02"
-        },
-        {
-          "name": "Saddiq Bey",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Illness — Bey (illness) is listed as probable for Saturday's game versus Miami.",
-          "returnDate": "2027-01-02"
-        },
-        {
-          "name": "Zion Williamson",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Back — Williamson (back) is listed as probable for Saturday's game against the Heat.",
-          "returnDate": "2027-01-02"
-        },
-        {
-          "name": "Michael Porter Jr.",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Illness — Porter (illness) is listed as questionable for Saturday's game against Miami.",
-          "returnDate": "2027-01-02"
-        }
-      ]
-    },
-    {
       "name": "New York Knicks",
       "players": [
         {
@@ -677,7 +665,7 @@
           "position": "F",
           "status": "Day-To-Day",
           "detail": "Hamstring — Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
-          "returnDate": "2027-01-01"
+          "returnDate": "2027-01-03"
         }
       ]
     },
@@ -1077,41 +1065,65 @@
   ],
   "games": [
     {
-      "date": "2027-01-01T22:00Z",
-      "status": "Final",
-      "home": "Washington Wizards",
-      "away": "San Antonio Spurs"
+      "date": "2027-01-02T18:00Z",
+      "status": "1/2 - 1:00 PM EST",
+      "home": "Charlotte Hornets",
+      "away": "Cleveland Cavaliers"
     },
     {
-      "date": "2027-01-02T00:30Z",
-      "status": "Final",
-      "home": "Detroit Pistons",
-      "away": "Orlando Magic"
+      "date": "2027-01-02T22:00Z",
+      "status": "1/2 - 5:00 PM EST",
+      "home": "Denver Nuggets",
+      "away": "New York Knicks"
     },
     {
-      "date": "2027-01-02T00:30Z",
-      "status": "Final",
-      "home": "Toronto Raptors",
-      "away": "LA Clippers"
+      "date": "2027-01-03T00:00Z",
+      "status": "1/2 - 7:00 PM EST",
+      "home": "Indiana Pacers",
+      "away": "Minnesota Timberwolves"
     },
     {
-      "date": "2027-01-02T01:00Z",
-      "status": "Final",
-      "home": "Milwaukee Bucks",
-      "away": "Philadelphia 76ers"
+      "date": "2027-01-03T00:00Z",
+      "status": "1/2 - 7:00 PM EST",
+      "home": "New Orleans Pelicans",
+      "away": "Miami Heat"
     },
     {
-      "date": "2027-01-02T01:30Z",
-      "status": "Final",
-      "home": "Houston Rockets",
+      "date": "2027-01-03T00:30Z",
+      "status": "1/2 - 7:30 PM EST",
+      "home": "Atlanta Hawks",
       "away": "Dallas Mavericks"
     },
     {
-      "date": "2027-01-02T02:30Z",
-      "status": "Final",
-      "home": "Utah Jazz",
+      "date": "2027-01-03T01:00Z",
+      "status": "1/2 - 8:00 PM EST",
+      "home": "Chicago Bulls",
+      "away": "Los Angeles Lakers"
+    },
+    {
+      "date": "2027-01-03T01:00Z",
+      "status": "1/2 - 8:00 PM EST",
+      "home": "Oklahoma City Thunder",
+      "away": "Utah Jazz"
+    },
+    {
+      "date": "2027-01-03T01:30Z",
+      "status": "1/2 - 8:30 PM EST",
+      "home": "Golden State Warriors",
+      "away": "Brooklyn Nets"
+    },
+    {
+      "date": "2027-01-03T02:00Z",
+      "status": "1/2 - 9:00 PM EST",
+      "home": "Phoenix Suns",
+      "away": "Sacramento Kings"
+    },
+    {
+      "date": "2027-01-03T03:00Z",
+      "status": "1/2 - 10:00 PM EST",
+      "home": "Portland Trail Blazers",
       "away": "Boston Celtics"
     }
   ],
-  "fetchedAt": 1798890728117
+  "fetchedAt": 1798911845490
 }
