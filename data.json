@@ -89,13 +89,6 @@
       "name": "Charlotte Hornets",
       "players": [
         {
-          "name": "Grant Williams",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Personal — Williams (personal) has been ruled out for Thursday's game against the Spurs.",
-          "returnDate": "2027-01-02"
-        },
-        {
           "name": "Kon Knueppel",
           "position": "G",
           "status": "Out",
@@ -174,32 +167,32 @@
       "name": "Dallas Mavericks",
       "players": [
         {
-          "name": "Tobi Lawal",
+          "name": "Caleb Martin",
           "position": "F",
           "status": "Out",
-          "detail": "Ankle — Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
+          "detail": "Ankle — Martin (ankle) has been ruled out for Friday's game against Houston.",
+          "returnDate": "2027-01-02"
+        },
+        {
+          "name": "Daniel Gafford",
+          "position": "F",
+          "status": "Out",
+          "detail": "Knee — Gafford (knee) is listed as out for Friday's game against the Rockets.",
           "returnDate": "2027-01-02"
         },
         {
           "name": "Cooper Flagg",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Arm — Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
-          "returnDate": "2027-01-01"
+          "status": "Out",
+          "detail": "Arm — Flagg (arm) won't play in Friday's game against Houston.",
+          "returnDate": "2027-01-02"
         },
         {
-          "name": "Caleb Martin",
+          "name": "Tobi Lawal",
           "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Ankle — Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-          "returnDate": "2027-01-01"
-        },
-        {
-          "name": "Daniel Gafford",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Knee — Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-          "returnDate": "2027-01-01"
+          "status": "Out",
+          "detail": "Ankle — Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
+          "returnDate": "2027-01-02"
         },
         {
           "name": "Kyrie Irving",
@@ -235,10 +228,17 @@
       "name": "Denver Nuggets",
       "players": [
         {
+          "name": "Kris Dunn",
+          "position": "G",
+          "status": "Suspension",
+          "detail": "Suspension — Dunn (suspension) won't play in Saturday's game versus the Knicks.",
+          "returnDate": "2027-01-03"
+        },
+        {
           "name": "Derrick Jones Jr.",
           "position": "F",
           "status": "Out",
-          "detail": "Groin — Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+          "detail": "Groin — Jones (adductor) is listed as out for Saturday's game versus the Knicks.",
           "returnDate": "2027-01-03"
         },
         {
@@ -247,13 +247,6 @@
           "status": "Out",
           "detail": "Illness — Hachimura (illness) is listed as out for Saturday's game versus New York.",
           "returnDate": "2027-01-03"
-        },
-        {
-          "name": "Trevon Brazile",
-          "position": "F",
-          "status": "Out",
-          "detail": "Thumb — Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
-          "returnDate": "2027-01-05"
         },
         {
           "name": "Spencer Jones",
@@ -267,6 +260,13 @@
     {
       "name": "Detroit Pistons",
       "players": [
+        {
+          "name": "Paul Reed",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Head — Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.",
+          "returnDate": "2027-01-03"
+        },
         {
           "name": "Ugonna Onyenso",
           "position": "C",
@@ -301,32 +301,32 @@
       "name": "Golden State Warriors",
       "players": [
         {
-          "name": "Brandin Podziemski",
+          "name": "De'Anthony Melton",
           "position": "G",
           "status": "Out",
-          "detail": "Oblique — Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
-          "returnDate": "2027-01-15"
+          "detail": "Knee — Melton (knee) has been ruled out for Saturday's game against Brooklyn.",
+          "returnDate": "2027-01-06"
         },
         {
           "name": "Gary Payton II",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Knee — Payton (knee) is out for Wednesday's game against the Rockets.",
-          "returnDate": "2027-01-02"
+          "status": "Out",
+          "detail": "Knee — Payton (knee) has been ruled out for Saturday's game against the Nets.",
+          "returnDate": "2027-01-06"
         },
         {
           "name": "Stephen Curry",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Knee — Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
+          "detail": "Knee — Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports.",
           "returnDate": "2027-01-02"
         },
         {
-          "name": "De'Anthony Melton",
+          "name": "Brandin Podziemski",
           "position": "G",
           "status": "Out",
-          "detail": "Knee — Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
-          "returnDate": "2027-01-02"
+          "detail": "Oblique — Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
+          "returnDate": "2027-01-15"
         },
         {
           "name": "Jimmy Butler III",
@@ -343,16 +343,9 @@
         {
           "name": "Marcus Smart",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Illness — Smart is questionable for Friday's game against the Mavericks due to an illness.",
-          "returnDate": "2027-01-01"
-        },
-        {
-          "name": "Tari Eason",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Thigh — Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
-          "returnDate": "2027-01-01"
+          "status": "Out",
+          "detail": "Illness — Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
+          "returnDate": "2027-01-03"
         },
         {
           "name": "Julian Phillips",
@@ -393,6 +386,13 @@
       "name": "LA Clippers",
       "players": [
         {
+          "name": "Jalen Pickett",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Calf — Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
+          "returnDate": "2027-01-03"
+        },
+        {
           "name": "Baba Miller",
           "position": "F",
           "status": "Out",
@@ -428,8 +428,8 @@
         {
           "name": "Walker Kessler",
           "position": "C",
-          "status": "Out",
-          "detail": "Illness — Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports.",
+          "status": "Day-To-Day",
+          "detail": "Illness — Kessler (illness) is listed as questionable for Saturday's game in Chicago.",
           "returnDate": "2027-01-02"
         },
         {
@@ -499,6 +499,13 @@
       "name": "Miami Heat",
       "players": [
         {
+          "name": "Pelle Larsson",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Larsson (ankle) is listed as probable for Saturday's game against the Pelicans.",
+          "returnDate": "2027-01-02"
+        },
+        {
           "name": "Tim Hardaway Jr.",
           "position": "G",
           "status": "Day-To-Day",
@@ -513,9 +520,9 @@
         {
           "name": "Ryan Rollins",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Back — Rollins (lumbar spine spasm) is questionable for Friday's game against the 76ers.",
-          "returnDate": "2027-01-01"
+          "status": "Out",
+          "detail": "Back — Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.",
+          "returnDate": "2027-01-03"
         },
         {
           "name": "Kyle Kuzma",
@@ -591,24 +598,31 @@
       "name": "New Orleans Pelicans",
       "players": [
         {
-          "name": "Michael Porter Jr.",
+          "name": "Herbert Jones",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Illness — Porter (illness) is listed as questionable for Saturday's game against Miami.",
+          "detail": "Ankle — Jones (ankle) is listed as questionable for Saturday's game against the Heat.",
+          "returnDate": "2027-01-02"
+        },
+        {
+          "name": "Saddiq Bey",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Illness — Bey (illness) is listed as probable for Saturday's game versus Miami.",
           "returnDate": "2027-01-02"
         },
         {
           "name": "Zion Williamson",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Back — Williamson (lower back pain) is out for Thursday's game against the Lakers.",
+          "detail": "Back — Williamson (back) is listed as probable for Saturday's game against the Heat.",
           "returnDate": "2027-01-02"
         },
         {
-          "name": "Herbert Jones",
+          "name": "Michael Porter Jr.",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Ankle — Jones (ankle) has been ruled out for Thursday's game against the Lakers.",
+          "detail": "Illness — Porter (illness) is listed as questionable for Saturday's game against Miami.",
           "returnDate": "2027-01-02"
         }
       ]
@@ -617,24 +631,24 @@
       "name": "New York Knicks",
       "players": [
         {
-          "name": "OG Anunoby",
-          "position": "F",
-          "status": "Day-To-Day",
-          "detail": "Toe — Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
-          "returnDate": "2027-01-02"
-        },
-        {
           "name": "Landry Shamet",
           "position": "G",
           "status": "Day-To-Day",
-          "detail": "Calf — Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
+          "detail": "Shoulder — Shamet (shoulder) is listed as doubtful for Saturday's game against the Nuggets.",
           "returnDate": "2027-01-02"
         },
         {
           "name": "Jordan Clarkson",
           "position": "G",
+          "status": "Out",
+          "detail": "Foot — Clarkson (foot) is out for Saturday's game versus the Nuggets.",
+          "returnDate": "2027-01-04"
+        },
+        {
+          "name": "OG Anunoby",
+          "position": "F",
           "status": "Day-To-Day",
-          "detail": "Foot — Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
+          "detail": "Toe — Anunoby (toe) is listed as questionable for Saturday's game versus Denver.",
           "returnDate": "2027-01-02"
         },
         {
@@ -753,16 +767,16 @@
         {
           "name": "Kentavious Caldwell-Pope",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Toe — Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-          "returnDate": "2027-01-01"
+          "status": "Out",
+          "detail": "Toe — Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+          "returnDate": "2027-01-04"
         },
         {
           "name": "VJ Edgecombe",
           "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Back — Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.",
-          "returnDate": "2027-01-01"
+          "status": "Out",
+          "detail": "Back — Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+          "returnDate": "2027-01-04"
         },
         {
           "name": "Ariel Hukporti",
@@ -776,13 +790,6 @@
     {
       "name": "Phoenix Suns",
       "players": [
-        {
-          "name": "Dejounte Murray",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Illness — Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
-          "returnDate": "2027-01-02"
-        },
         {
           "name": "Koa Peat",
           "position": "F",
@@ -809,6 +816,13 @@
     {
       "name": "Portland Trail Blazers",
       "players": [
+        {
+          "name": "Ja Morant",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Illness — Morant (illness) is listed as questionable for Saturday's game versus Boston.",
+          "returnDate": "2027-01-02"
+        },
         {
           "name": "Chris Youngblood",
           "position": "G",
@@ -839,7 +853,7 @@
           "name": "De'Andre Hunter",
           "position": "F",
           "status": "Day-To-Day",
-          "detail": "Hip — Hunter (right hip soreness) is out for Thursday's game against the Nets.",
+          "detail": "Hip — Hunter (hip) is listed as questionable for Saturday's game against the Suns.",
           "returnDate": "2027-01-02"
         },
         {
@@ -871,8 +885,15 @@
         {
           "name": "Julian Champagnie",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Rest — Champagnie is out for Friday's game against the Wizards due to rest.",
+          "returnDate": "2027-01-03"
+        },
+        {
+          "name": "Stephon Castle",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Rest — Castle is out for Friday's game against the Wizards due to rest.",
           "returnDate": "2027-01-03"
         },
         {
@@ -881,13 +902,6 @@
           "status": "Out",
           "detail": "Hamstring — Johnson (hamstring) is out for Friday's game against the Wizards.",
           "returnDate": "2027-01-06"
-        },
-        {
-          "name": "Stephon Castle",
-          "position": "G",
-          "status": "Out",
-          "detail": "Rest — Castle is out for Friday's game against the Wizards due to rest.",
-          "returnDate": "2027-01-03"
         },
         {
           "name": "Jayden Quaintance",
@@ -918,16 +932,9 @@
         {
           "name": "Jakob Poeltl",
           "position": "C",
-          "status": "Day-To-Day",
-          "detail": "Ribs — Poeltl (rib) is listed as questionable for Friday's game against the Clippers.",
-          "returnDate": "2027-01-01"
-        },
-        {
-          "name": "Immanuel Quickley",
-          "position": "G",
-          "status": "Day-To-Day",
-          "detail": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-          "returnDate": ""
+          "status": "Out",
+          "detail": "Ribs — Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+          "returnDate": "2027-01-03"
         },
         {
           "name": "Scottie Barnes",
@@ -1012,7 +1019,7 @@
         {
           "name": "Will Riley",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Head — Riley (head) is listed as out for Friday's game against the Spurs.",
           "returnDate": "2027-01-03"
         },
@@ -1071,40 +1078,40 @@
   "games": [
     {
       "date": "2027-01-01T22:00Z",
-      "status": "43.9 - 2nd",
+      "status": "Final",
       "home": "Washington Wizards",
       "away": "San Antonio Spurs"
     },
     {
       "date": "2027-01-02T00:30Z",
-      "status": "1/1 - 7:30 PM EST",
+      "status": "Final",
       "home": "Detroit Pistons",
       "away": "Orlando Magic"
     },
     {
       "date": "2027-01-02T00:30Z",
-      "status": "1/1 - 7:30 PM EST",
+      "status": "Final",
       "home": "Toronto Raptors",
       "away": "LA Clippers"
     },
     {
       "date": "2027-01-02T01:00Z",
-      "status": "1/1 - 8:00 PM EST",
+      "status": "Final",
       "home": "Milwaukee Bucks",
       "away": "Philadelphia 76ers"
     },
     {
       "date": "2027-01-02T01:30Z",
-      "status": "1/1 - 8:30 PM EST",
+      "status": "Final",
       "home": "Houston Rockets",
       "away": "Dallas Mavericks"
     },
     {
       "date": "2027-01-02T02:30Z",
-      "status": "1/1 - 9:30 PM EST",
+      "status": "5:00 - 3rd",
       "home": "Utah Jazz",
       "away": "Boston Celtics"
     }
   ],
-  "fetchedAt": 1798844568829
+  "fetchedAt": 1798863249129
 }
