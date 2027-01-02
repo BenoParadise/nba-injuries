@@ -51,24 +51,31 @@
       "name": "Boston Celtics",
       "players": [
         {
-          "name": "Devin Carter",
-          "position": "G",
-          "status": "Out",
-          "detail": "Wrist — Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
-          "returnDate": "2027-01-02"
-        },
-        {
-          "name": "Mitchell Robinson",
-          "position": "C",
-          "status": "Out",
-          "detail": "Rest — Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+          "name": "Paul George",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Arm — George stated his arm feels \"fine\" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports.",
           "returnDate": "2027-01-02"
         },
         {
           "name": "Jayson Tatum",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Rest — Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+          "returnDate": "2027-01-02"
+        },
+        {
+          "name": "Mitchell Robinson",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Rest — Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+          "returnDate": "2027-01-02"
+        },
+        {
+          "name": "Devin Carter",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Wrist — Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
           "returnDate": "2027-01-02"
         }
       ]
@@ -167,23 +174,23 @@
       "name": "Dallas Mavericks",
       "players": [
         {
-          "name": "Caleb Martin",
+          "name": "Daniel Gafford",
           "position": "F",
-          "status": "Out",
-          "detail": "Ankle — Martin (ankle) has been ruled out for Friday's game against Houston.",
+          "status": "Day-To-Day",
+          "detail": "Knee — Gafford (knee) is listed as out for Friday's game against the Rockets.",
           "returnDate": "2027-01-02"
         },
         {
-          "name": "Daniel Gafford",
+          "name": "Caleb Martin",
           "position": "F",
-          "status": "Out",
-          "detail": "Knee — Gafford (knee) is listed as out for Friday's game against the Rockets.",
+          "status": "Day-To-Day",
+          "detail": "Ankle — Martin (ankle) has been ruled out for Friday's game against Houston.",
           "returnDate": "2027-01-02"
         },
         {
           "name": "Cooper Flagg",
           "position": "F",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Arm — Flagg (arm) won't play in Friday's game against Houston.",
           "returnDate": "2027-01-02"
         },
@@ -343,7 +350,7 @@
         {
           "name": "Marcus Smart",
           "position": "G",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Illness — Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
           "returnDate": "2027-01-03"
         },
@@ -386,17 +393,17 @@
       "name": "LA Clippers",
       "players": [
         {
+          "name": "Baba Miller",
+          "position": "F",
+          "status": "Day-To-Day",
+          "detail": "Foot — Miller (foot) is out for Friday's game against Toronto.",
+          "returnDate": "2027-01-03"
+        },
+        {
           "name": "Jalen Pickett",
           "position": "G",
           "status": "Day-To-Day",
           "detail": "Calf — Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
-          "returnDate": "2027-01-03"
-        },
-        {
-          "name": "Baba Miller",
-          "position": "F",
-          "status": "Out",
-          "detail": "Foot — Miller (foot) is out for Friday's game against Toronto.",
           "returnDate": "2027-01-03"
         },
         {
@@ -765,17 +772,17 @@
       "name": "Philadelphia 76ers",
       "players": [
         {
-          "name": "Kentavious Caldwell-Pope",
+          "name": "VJ Edgecombe",
           "position": "G",
-          "status": "Out",
-          "detail": "Toe — Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+          "status": "Day-To-Day",
+          "detail": "Back — Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
           "returnDate": "2027-01-04"
         },
         {
-          "name": "VJ Edgecombe",
+          "name": "Kentavious Caldwell-Pope",
           "position": "G",
-          "status": "Out",
-          "detail": "Back — Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+          "status": "Day-To-Day",
+          "detail": "Toe — Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
           "returnDate": "2027-01-04"
         },
         {
@@ -932,7 +939,7 @@
         {
           "name": "Jakob Poeltl",
           "position": "C",
-          "status": "Out",
+          "status": "Day-To-Day",
           "detail": "Ribs — Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
           "returnDate": "2027-01-03"
         },
@@ -963,25 +970,25 @@
       "name": "Utah Jazz",
       "players": [
         {
+          "name": "Jaxson Hayes",
+          "position": "C",
+          "status": "Day-To-Day",
+          "detail": "Knee — Hayes (knee) has been ruled out for Friday's game against the Celtics.",
+          "returnDate": "2027-01-02"
+        },
+        {
+          "name": "Ace Bailey",
+          "position": "G",
+          "status": "Day-To-Day",
+          "detail": "Hip — Bailey (hip) won't play in Friday's game against the Celtics.",
+          "returnDate": "2027-01-02"
+        },
+        {
           "name": "Josh Green",
           "position": "G",
           "status": "Out",
           "detail": "Ankle — Green (ankle) has been ruled out for Friday's game against the Celtics.",
           "returnDate": "2027-01-04"
-        },
-        {
-          "name": "Ace Bailey",
-          "position": "G",
-          "status": "Out",
-          "detail": "Hip — Bailey (hip) won't play in Friday's game against the Celtics.",
-          "returnDate": "2027-01-02"
-        },
-        {
-          "name": "Jaxson Hayes",
-          "position": "C",
-          "status": "Out",
-          "detail": "Knee — Hayes (knee) has been ruled out for Friday's game against the Celtics.",
-          "returnDate": "2027-01-02"
         },
         {
           "name": "Jusuf Nurkic",
@@ -1028,13 +1035,6 @@
           "position": "PF",
           "status": "Out",
           "detail": "Not Injury Related — The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",
-          "returnDate": "2027-01-05"
-        },
-        {
-          "name": "Tristan Vukcevic",
-          "position": "F",
-          "status": "Out",
-          "detail": "Hip — Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",
           "returnDate": "2027-01-05"
         },
         {
@@ -1108,10 +1108,10 @@
     },
     {
       "date": "2027-01-02T02:30Z",
-      "status": "5:00 - 3rd",
+      "status": "Final",
       "home": "Utah Jazz",
       "away": "Boston Celtics"
     }
   ],
-  "fetchedAt": 1798863249129
+  "fetchedAt": 1798890728117
 }
